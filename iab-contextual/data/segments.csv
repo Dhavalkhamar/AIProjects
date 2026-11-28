@@ -1,0 +1,31 @@
+segment_id,path,mode,boundary_group,why
+810,Purchase Intent > Automotive Ownership > New Vehicles > SUV,intent,new-vs-preowned,New SUV shoppers; paired with 833
+833,Purchase Intent > Automotive Ownership > Pre-Owned Vehicles > SUV,intent,new-vs-preowned,Pre-owned SUV shoppers; same leaf name as 810
+824,Purchase Intent > Automotive Ownership > New Vehicles > Green Vehicles,intent,new-vs-preowned,New green/EV shoppers; paired with 847
+847,Purchase Intent > Automotive Ownership > Pre-Owned Vehicles > Green Vehicles,intent,new-vs-preowned,Pre-owned green/EV shoppers
+819,Purchase Intent > Automotive Ownership > New Vehicles > Pickup Trucks,intent,new-vs-preowned,New pickup shoppers; paired with 842
+842,Purchase Intent > Automotive Ownership > Pre-Owned Vehicles > Pickup Trucks,intent,new-vs-preowned,Pre-owned pickup shoppers
+825,Purchase Intent > Automotive Ownership > New Vehicles > Luxury Cars,intent,auto-intent,New luxury car shoppers
+827,Purchase Intent > Automotive Ownership > New Vehicles > Motorbikes,intent,auto-intent,New motorbike shoppers
+860,Purchase Intent > Automotive Products > Automotive Parts and Accessories > Automotive Tires,intent,auto-products-services,Tyre buyers
+857,Purchase Intent > Automotive Products > Automotive Parts and Accessories > Car Seats,intent,auto-products-services,Child car seat buyers
+863,Purchase Intent > Automotive Services > Auto Towing and Repair,intent,auto-products-services,Towing and repair seekers
+862,Purchase Intent > Automotive Services > Auto Rental,intent,auto-rental-duplicate,Auto Rental under Automotive Services; same concept as 1652
+1652,Purchase Intent > Travel and Tourism > Auto Rental,intent,auto-rental-duplicate,Auto Rental under Travel; same concept as 862
+1651,Purchase Intent > Travel and Tourism > Air Travel,intent,travel-intent,Flight shoppers
+1661,Purchase Intent > Travel and Tourism > Cruise Travel,intent,travel-intent,Cruise shoppers
+1666,Purchase Intent > Travel and Tourism > Hotels and Resorts,intent,travel-intent,Hotel and resort shoppers
+1663,Purchase Intent > Travel and Tourism > Family Travel,intent,travel-intent,Family trip planners
+1655,Purchase Intent > Travel and Tourism > Budget Travel,intent,travel-intent,Budget travel shoppers
+1671,Purchase Intent > Travel and Tourism > Sightseeing Tours and Activities,intent,travel-intent,Tours and activities bookers
+1675,Purchase Intent > Travel and Tourism > Travel Insurance,intent,travel-intent,Travel insurance shoppers
+1670,Purchase Intent > Travel and Tourism > Road Trips,intent,intent-vs-interest,Road trip planners (intent); paired with 731
+731,Interest > Travel > Road Trips,topical,intent-vs-interest,Road trip enthusiasts (interest)
+1659,Purchase Intent > Travel and Tourism > Camping,intent,intent-vs-interest,Camping bookers (intent); paired with 725
+725,Interest > Travel > Camping,topical,intent-vs-interest,Camping enthusiasts (interest)
+253,Interest > Automotive > Green Vehicles,topical,intent-vs-interest,Green vehicle enthusiasts (interest); vs 824/847
+248,Interest > Automotive > Car Culture,topical,auto-interest,Car culture
+249,Interest > Automotive > Classic Cars,topical,auto-interest,Classic cars
+246,Interest > Automotive > Auto Technology,topical,auto-interest,Auto technology
+727,Interest > Travel > Europe Travel,topical,travel-interest,Europe travel
+720,Interest > Travel > Adventure Travel,topical,travel-interest,Adventure travel

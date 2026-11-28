@@ -1,0 +1,10 @@
+	Unique ID	Parent ID	Condensed Name (1st, 2nd, Last Tier)	Tier 1	Tier 2	Tier 3	Tier 4	Tier 5	Tier 6	*Extension Notes
+	206		Interest	Interest						
+	243	206	Interest | Automotive	Interest	Automotive					
+	253	243	Interest | Automotive | Green Vehicles |	Interest	Automotive	Green Vehicles				
+	752		Purchase Intent*	Purchase Intent*						See *Purchase Intent Classification* Extension
+	805	752	Purchase Intent* | Automotive Ownership	Purchase Intent*	Automotive Ownership					See *Purchase Intent Classification* Extension
+	806	805	Purchase Intent* | Automotive Ownership | New Vehicles |	Purchase Intent*	Automotive Ownership	New Vehicles				See *Purchase Intent Classification* Extension
+	810	806	Purchase Intent* | Automotive Ownership | SUV |	Purchase Intent*	Automotive Ownership	New Vehicles	SUV			See *Purchase Intent Classification* Extension
+	829	805	Purchase Intent* | Automotive Ownership | Pre-Owned Vehicles |	Purchase Intent*	Automotive Ownership	Pre-Owned Vehicles				See *Purchase Intent Classification* Extension
+	833	829	Purchase Intent* | Automotive Ownership | SUV |	Purchase Intent*	Automotive Ownership	Pre-Owned Vehicles	SUV			See *Purchase Intent Classification* Extension
