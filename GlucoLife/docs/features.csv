@@ -1,0 +1,55 @@
+Feature,Area,Phase,In prototype,Details
+Live reading card,Glucose tracking,MVP,Yes,"Current value, trend arrow (rising fast to falling fast), minutes since last reading, 3-hour sparkline. Prototype shows the full 24-hour curve with the 70–180 target band."
+CGM sync via Dexcom API,Glucose tracking,MVP,Yes,"G6, G7 and Stelo over REST + OAuth. Needs Dexcom Digital Health Partner approval; apply in month 1."
+Fingerstick entry,Glucose tracking,MVP,Yes,"Tap to enter a value with context (fasting, before/after meal, bedtime). Photo of the meter is in the spec but not the prototype."
+Daily timeline,Glucose tracking,MVP,Yes,"24-hour curve with meals, workouts, sleep and medications pinned. Prototype pins meals, doses, fingersticks, workouts (bars for their length) and last night's sleep, with a Sleep and activity card."
+Standard CGM metrics,Glucose tracking,MVP,Yes,"TIR 70–180, time below 70 and 54, above 180 and 250, average, GMI, CV against ADA targets. Prototype shows all of them for today, 30 and 90 days (90-day sample history)."
+Pattern insights,Glucose tracking,MVP,Yes,"e.g. ""3 of the last 5 dinners pushed you above 200"", repeat overnight lows."
+Low and high alerts,Glucose tracking,MVP,Yes,"Urgent low <54, low <70, prolonged high; thresholds editable within safe bounds. Full-screen alert with the 15-15 rule."
+Predicted low alert,Glucose tracking,After regulatory review,No,Low predicted within 20 minutes. Excluded from MVP pending regulatory review.
+Doctor report (PDF),Glucose tracking,Not phased,No,14- or 90-day AGP-style report to share with a doctor. Part of Plus.
+Units setting,Glucose tracking,Not phased,No,US launch uses mg/dL only (decided 2026-12-02). Add mmol/L as a setting when the app launches outside the US.
+Stale-reading label and de-duplication,Glucose tracking,MVP,Partial,"Readings older than 15 minutes marked stale; same CGM arriving by two paths is de-duplicated. Prototype has the stale label (number greyed out, suggestions and alerts paused, fingerstick prompt); de-duplication is backend work."
+Caregiver alerts and sharing,Glucose tracking,Phase 2,Yes,Caregiver notified if a low isn't acknowledged in 10 minutes. Caregiver mode is out of the MVP.
+Apple Health and Health Connect sync,Integrations,MVP,Yes,"Steps, heart rate, workouts, sleep, weight, BP, nutrition, plus glucose from other CGMs."
+Abbott Libre / Lingo,Integrations,MVP,No,Indirect via the health platforms in MVP; direct cloud-to-cloud in Phase 2 once a partnership exists.
+Direct wearable links,Integrations,Phase 2,Partial,"Fitbit, Garmin, Oura, Withings APIs where platform sync is incomplete. Prototype lists Oura and Withings as not connected."
+BP module,Integrations,MVP,Partial,"Omron and other cuffs via health platforms. MVP keeps today's reading only, as the prototype shows (decided 2026-12-02); morning/evening averages and flags over target come later."
+Sleep and activity correlations,Integrations,Not phased,Yes,"Per-user, e.g. short sleep vs higher fasting glucose; shown only with enough data."
+Connections screen,Integrations,Not phased,Yes,Each source with last sync time and broken links; connect or disconnect any time.
+Bluetooth glucose meters,Integrations,Phase 3,No,Bluetooth Glucose Profile; manual entry covers the MVP.
+Connected insulin pens and pumps,Integrations,Phase 3,No,"Display only through partnerships (Novo, Lilly, Tandem, Insulet); never used to recommend doses."
+Photo meal logging with carb estimate,Food,MVP,Yes,"Claude judges portions, a nutrition table supplies values per 100 g, foods stream in as found, every number editable. Also works from a typed description; estimates carbs, protein and fat. FAST profile (Haiku) by default. Never used for insulin dosing."
+Barcode scan,Food,MVP,No,Needs a licensed barcode database.
+Saved favorites and restaurant search,Food,Not phased,No,Quick re-logging of common meals.
+Glucose-aware food suggestions,Food,MVP,Yes,"What to eat next depends on current reading and trend, e.g. lower-carb plate at 190 and rising."
+Personal food scores,Food,Not phased,Yes,User's own typical 2-hour rise for a food after 2–3 tries with CGM data. Part of Plus.
+Recipe library,Food,MVP,Yes,"200 recipes at MVP (decided 2026-12-02; spec said 300): 60 Indian, 60 Western, 60 Asian, 20 Mediterranean, 70% vegetarian or vegan. Filters for cuisine, diet, meal type and under 30 g carbs. Prototype has all 200."
+Smart swaps,Food,Not phased,Yes,"e.g. white rice to cauliflower-rice mix, ranked by the user's own data when available."
+Weekly meal plan and grocery list,Food,Phase 2,No,Exportable to Instacart-style services.
+AI chat coach,AI coach,MVP,Yes,"Knows goals, recent glucose, meals, medications, sleep and workouts; answers with a practical plan. Prototype streams real Claude replies inside the Claude app, sample replies elsewhere."
+Coach safety guardrails,AI coach,MVP,Yes,Rules layer before the model; refuses medication and insulin dosing and diagnosis; red-flag symptoms get fixed safety messaging. Clinician-reviewed content.
+Proactive nudges,AI coach,Not phased,Partial,"Max 3 a day: post-spike walk, hydration, weekly win. Prototype has a ""next step"" card on Today."
+Weekly review,AI coach,Not phased,No,"What improved, one habit to focus on, a suggested goal."
+Guided programs,AI coach,Not phased,Partial,4- to 12-week tracks such as Better breakfasts or Eating out. Prototype shows one program's progress. Part of Plus.
+Notes and symptom logging,AI coach,Not in spec,Yes,"Prototype only: tag stress, tiredness, shakiness, sick day, meds taken."
+Activity library,Exercise,MVP,Yes,"100 routines (40 cardio, 30 strength, 30 mind-body) tagged by intensity, duration, equipment and low impact, with diabetes safety tips. Prototype has all 100."
+Glucose-timed activity suggestions,Exercise,Not phased,Yes,10–15 minute walk when a post-meal spike builds; caution if under 100 and falling.
+Weekly activity targets,Exercise,Not phased,Yes,"About 150 minutes moderate activity, 2–3 strength sessions, breaking up sitting."
+Exercise effect view,Exercise,Not phased,Yes,How each workout changed glucose during and after. Prototype shows glucose at the start and 30 minutes after each workout.
+Safety checks for insulin users,Exercise,Not phased,No,Pre-workout glucose check and carb reminder; overnight-low watch after exercise.
+Online booking with dietitians and CDCES,Marketplace,Phase 2,Yes,Video sessions; prototype and phone mockups show time slots but book nothing. Moved to Phase 2 with the whole marketplace (decided 2026-12-02).
+"Trainers, yoga, health coaches and in-person",Marketplace,Phase 2,Yes,In-person coaches and gyms are out of the MVP. Prototype includes them with location filter.
+Verified coach profiles,Marketplace,Phase 2,Yes,"Credentials, specialties, languages, price, ratings, availability."
+In-app payments,Marketplace,Phase 2,No,"Packages and subscriptions; Stripe Connect payouts. 15–20% take rate, zero commission for first 6 months."
+Consent-based data sharing,Marketplace,Phase 2,Yes,User picks which data a coach sees; access ends 30 days after the last session and can be revoked.
+Coach workspace,Marketplace,Not phased,No,"Client list, shared dashboards, notes, messaging, plan assignment."
+Coach Pro tools,Marketplace,Not phased,No,"Advanced dashboards, group programs, branded plans; $29/month per coach."
+Marketplace quality controls,Marketplace,Phase 2,Partial,"License checks at onboarding and yearly, background checks for in-person, verified-client reviews, no medication changes."
+iOS and Android apps,Platform,MVP,Partial,Native vs cross-platform still open. Prototype is a web mock-up; iPhone and Android design mockups cover 16 screens.
+Free tier and Plus subscription,Platform,MVP,No,"Free: tracking, sync, logging, 3 recipes a week. Plus: $9.99/month or $79/year (hypothesis)."
+Data export and account deletion,Platform,Not phased,No,"In two taps; no sale of health data, no ad-tech SDKs."
+Clinician portal,Platform,Not phased,No,Explicitly out of the MVP.
+CGM bundles,Platform,Phase 2,No,"Stelo or Lingo sensors sold with Plus, revenue share with the maker."
+B2B programs,Platform,Phase 3,No,Employer and health-plan programs priced per member; needs year-one outcome data.
+Medication list and dose log,Glucose tracking,Not in spec,Yes,"Insulin, other diabetes and other medications with dose and schedule; log doses taken, shown on the timeline. Record only: never suggests or changes doses."

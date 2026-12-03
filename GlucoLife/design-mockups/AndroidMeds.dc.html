@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GlucoLife Android Medications</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+<style>
+body{margin:0}
+a{color:#006A65;text-decoration:none}a:hover{color:#004F4B}
+</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;position:relative;overflow:hidden;background:#F4FBF9;font-family:Roboto,system-ui,sans-serif;color:#161D1C">
+<header style="height:64px;margin-top:28px;display:flex;align-items:center;gap:4px;padding:0 16px 0 4px"><a href="AndroidToday.dc.html" aria-label="Back" style="width:48px;height:48px;display:flex;align-items:center;justify-content:center;color:#161D1C"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a><h1 style="margin:0;flex:1;font-size:22px;font-weight:400">Medications</h1></header>
+<div style="padding:0 16px 100px">
+<a href="#logdose" style="display:flex;align-items:center;justify-content:center;gap:8px;height:40px;border-radius:20px;background:#006A65;color:#fff;font-size:14px;font-weight:500;margin-top:4px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>Log a dose</a>
+<div style="display:flex;align-items:center;justify-content:space-between;padding:16px 0 4px"><span style="font-size:14px;font-weight:500;color:#006A65">Insulin</span><a href="#add" style="height:32px;padding:0 8px;display:flex;align-items:center;gap:4px;font-size:14px;font-weight:500"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>Add</a></div>
+<div style="font-size:14px;color:#3F4947;padding:8px 0 4px">None added</div>
+<div style="height:1px;background:#DAE5E2;margin-top:8px"></div>
+<div style="display:flex;align-items:center;justify-content:space-between;padding:16px 0 4px"><span style="font-size:14px;font-weight:500;color:#006A65">Diabetes medications</span><a href="#add" style="height:32px;padding:0 8px;display:flex;align-items:center;gap:4px;font-size:14px;font-weight:500"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>Add</a></div>
+<a href="#med" style="display:flex;align-items:center;gap:16px;min-height:64px;padding:4px 8px 4px 0;color:#161D1C"><span style="width:40px;height:40px;border-radius:20px;background:#CCE8E5;display:flex;align-items:center;justify-content:center;flex:none"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#051F1D" stroke-width="2"><rect x="3" y="9" width="18" height="6" rx="3" transform="rotate(-40 12 12)"/></svg></span><span style="flex:1;min-width:0"><span style="display:block;font-size:16px">Metformin 500 mg</span><span style="display:block;font-size:14px;color:#3F4947">Twice daily · With meals</span></span><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#3F4947" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></a>
+<div style="height:1px;background:#DAE5E2;margin-top:4px"></div>
+<div style="display:flex;align-items:center;justify-content:space-between;padding:16px 0 4px"><span style="font-size:14px;font-weight:500;color:#006A65">Other medications</span><a href="#add" style="height:32px;padding:0 8px;display:flex;align-items:center;gap:4px;font-size:14px;font-weight:500"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>Add</a></div>
+<a href="#med" style="display:flex;align-items:center;gap:16px;min-height:64px;padding:4px 8px 4px 0;color:#161D1C"><span style="width:40px;height:40px;border-radius:20px;background:#E3EAE8;display:flex;align-items:center;justify-content:center;flex:none"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#051F1D" stroke-width="2"><rect x="3" y="9" width="18" height="6" rx="3" transform="rotate(-40 12 12)"/></svg></span><span style="flex:1;min-width:0"><span style="display:block;font-size:16px">Atorvastatin 20 mg</span><span style="display:block;font-size:14px;color:#3F4947">At bedtime · For cholesterol</span></span><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#3F4947" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></a>
+<a href="#med" style="display:flex;align-items:center;gap:16px;min-height:64px;padding:4px 8px 4px 0;color:#161D1C"><span style="width:40px;height:40px;border-radius:20px;background:#E3EAE8;display:flex;align-items:center;justify-content:center;flex:none"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#051F1D" stroke-width="2"><rect x="3" y="9" width="18" height="6" rx="3" transform="rotate(-40 12 12)"/></svg></span><span style="flex:1;min-width:0"><span style="display:block;font-size:16px">Lisinopril 10 mg</span><span style="display:block;font-size:14px;color:#3F4947">Once daily · Morning</span></span><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#3F4947" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></a>
+<div style="height:1px;background:#DAE5E2;margin-top:4px"></div>
+<div style="font-size:14px;font-weight:500;color:#006A65;padding:16px 0 8px">Today's doses</div>
+<div style="background:#EFF5F3;border-radius:12px;padding:4px 16px">
+<div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #DAE5E2;font-size:15px"><span>Metformin 500 mg</span><span style="color:#3F4947">7:40 AM</span></div>
+<div style="display:flex;justify-content:space-between;padding:10px 0;font-size:15px"><span>Lisinopril 10 mg</span><span style="color:#3F4947">7:40 AM</span></div>
+</div>
+<p style="font-size:12px;color:#3F4947;line-height:1.4;margin:12px 0 0">GlucoLife records what you take. It never suggests or changes doses; talk to your care team about that.</p>
+</div>
+<nav aria-label="Navigation" style="position:absolute;left:0;right:0;bottom:0;height:80px;background:#E9EFED;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding-top:12px;box-sizing:border-box">
+<a href="AndroidToday.dc.html" aria-current="page" style="display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;font-weight:700;color:#161D1C"><span style="width:56px;height:32px;border-radius:16px;background:#CCE8E5;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#051F1D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span>Today</a>
+<a href="AndroidFood.dc.html" style="display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;font-weight:500;color:#3F4947"><span style="width:56px;height:32px;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v8a2 2 0 0 0 4 0V3M9 11v10M16 3c-2 2-2 7 0 9v9"/></svg></span>Food</a>
+<a href="AndroidMove.dc.html" style="display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;font-weight:500;color:#3F4947"><span style="width:56px;height:32px;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4" r="2"/><path d="M8 21l3-7 3 3v5M7 11l3-3 4 1 3 4"/></svg></span>Move</a>
+<a href="AndroidCoach.dc.html" style="display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;font-weight:500;color:#3F4947"><span style="width:56px;height:32px;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg></span>Coach</a>
+<a href="AndroidCoaches.dc.html" style="display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;font-weight:500;color:#3F4947"><span style="width:56px;height:32px;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M16 5a3 3 0 0 1 0 6M18 14c2 .8 3 3 3 6"/></svg></span>Coaches</a>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
