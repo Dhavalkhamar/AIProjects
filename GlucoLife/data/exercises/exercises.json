@@ -1,0 +1,2071 @@
+[
+ {
+  "id": "brisk-walk",
+  "name": "Brisk walk",
+  "category": "Cardio",
+  "intensity": "Moderate",
+  "minutes": 30,
+  "equipment": "None",
+  "setting": "Outdoors",
+  "low_impact": true,
+  "after_meal": true,
+  "no_equipment": true,
+  "steps": [
+   "Start with 5 minutes at an easy pace.",
+   "Speed up until you can talk but not sing.",
+   "Swing your arms and keep your head up.",
+   "Slow down for the last 5 minutes."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them.",
+   "Good after meals: 10 to 15 minutes within an hour of eating can lower the glucose rise."
+  ]
+ },
+ {
+  "id": "after-meal-walk",
+  "name": "After-meal walk",
+  "category": "Cardio",
+  "intensity": "Easy",
+  "minutes": 15,
+  "equipment": "None",
+  "setting": "Anywhere",
+  "low_impact": true,
+  "after_meal": true,
+  "no_equipment": true,
+  "steps": [
+   "Start within 30 minutes of finishing your meal.",
+   "Walk at a comfortable pace, indoors or out.",
+   "Aim for 10 to 15 minutes; even 5 minutes helps."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them.",
+   "Good after meals: 10 to 15 minutes within an hour of eating can lower the glucose rise."
+  ]
+ },
+ {
+  "id": "indoor-walking-workout",
+  "name": "Indoor walking workout",
+  "category": "Cardio",
+  "intensity": "Easy",
+  "minutes": 20,
+  "equipment": "None",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": true,
+  "no_equipment": true,
+  "steps": [
+   "March in place for 2 minutes to warm up.",
+   "Alternate side steps, step-touches and knee lifts, 1 minute each.",
+   "Add arm reaches overhead to raise the effort.",
+   "Finish with 2 minutes of slow marching."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them.",
+   "Good after meals: 10 to 15 minutes within an hour of eating can lower the glucose rise."
+  ]
+ },
+ {
+  "id": "nordic-walking",
+  "name": "Nordic walking",
+  "category": "Cardio",
+  "intensity": "Moderate",
+  "minutes": 30,
+  "equipment": "Walking poles",
+  "setting": "Outdoors",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Hold the poles lightly with the tips angled back.",
+   "Plant each pole as the opposite foot lands.",
+   "Push back through the poles to use your arms and upper back.",
+   "Keep a brisk, even rhythm."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "incline-treadmill-walk",
+  "name": "Incline treadmill walk",
+  "category": "Cardio",
+  "intensity": "Moderate",
+  "minutes": 25,
+  "equipment": "Treadmill",
+  "setting": "Gym",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Walk 5 minutes flat at an easy pace.",
+   "Raise the incline to 5 to 8% at a pace you can hold.",
+   "Don't hold the handrails; swing your arms instead.",
+   "Lower the incline for a 5-minute cool-down."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "walk-jog-intervals",
+  "name": "Walk-jog intervals",
+  "category": "Cardio",
+  "intensity": "Vigorous",
+  "minutes": 25,
+  "equipment": "Running shoes",
+  "setting": "Outdoors",
+  "low_impact": false,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Walk briskly for 5 minutes.",
+   "Jog for 1 minute, then walk for 2 minutes.",
+   "Repeat 5 times.",
+   "Walk slowly for 5 minutes to finish."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Check with your doctor before vigorous exercise if you have heart disease, eye disease (retinopathy) or uncontrolled blood pressure.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "easy-jog",
+  "name": "Easy jog",
+  "category": "Cardio",
+  "intensity": "Vigorous",
+  "minutes": 25,
+  "equipment": "Running shoes",
+  "setting": "Outdoors",
+  "low_impact": false,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Walk 5 minutes to warm up.",
+   "Jog at a pace where you can still speak in short sentences.",
+   "Land softly under your hips with short steps.",
+   "Walk 5 minutes to cool down."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Check with your doctor before vigorous exercise if you have heart disease, eye disease (retinopathy) or uncontrolled blood pressure.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "stationary-bike-steady",
+  "name": "Stationary bike, steady",
+  "category": "Cardio",
+  "intensity": "Moderate",
+  "minutes": 30,
+  "equipment": "Exercise bike",
+  "setting": "Home or gym",
+  "low_impact": true,
+  "after_meal": true,
+  "no_equipment": false,
+  "steps": [
+   "Set the seat so your knee is slightly bent at the bottom.",
+   "Pedal easily for 5 minutes.",
+   "Add resistance until breathing is quicker but steady.",
+   "Ease off for the last 5 minutes."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them.",
+   "Good after meals: 10 to 15 minutes within an hour of eating can lower the glucose rise."
+  ]
+ },
+ {
+  "id": "bike-intervals",
+  "name": "Bike intervals",
+  "category": "Cardio",
+  "intensity": "Vigorous",
+  "minutes": 20,
+  "equipment": "Exercise bike",
+  "setting": "Home or gym",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Warm up for 5 minutes.",
+   "Pedal hard for 30 seconds, then easy for 90 seconds.",
+   "Repeat 6 times.",
+   "Cool down for 5 minutes."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Check with your doctor before vigorous exercise if you have heart disease, eye disease (retinopathy) or uncontrolled blood pressure.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "outdoor-cycling",
+  "name": "Outdoor cycling",
+  "category": "Cardio",
+  "intensity": "Moderate",
+  "minutes": 40,
+  "equipment": "Bicycle and helmet",
+  "setting": "Outdoors",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Check tires and brakes, and wear a helmet.",
+   "Ride on flat routes at a steady pace to start.",
+   "Add gentle hills as fitness improves.",
+   "Carry water and a fast-acting carb."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "recumbent-bike",
+  "name": "Recumbent bike",
+  "category": "Cardio",
+  "intensity": "Easy",
+  "minutes": 20,
+  "equipment": "Recumbent bike",
+  "setting": "Gym",
+  "low_impact": true,
+  "after_meal": true,
+  "no_equipment": false,
+  "steps": [
+   "Sit back with your back supported.",
+   "Pedal at an easy, steady pace.",
+   "Raise resistance a little every 5 minutes if it feels easy."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them.",
+   "Good after meals: 10 to 15 minutes within an hour of eating can lower the glucose rise."
+  ]
+ },
+ {
+  "id": "elliptical-trainer",
+  "name": "Elliptical trainer",
+  "category": "Cardio",
+  "intensity": "Moderate",
+  "minutes": 25,
+  "equipment": "Elliptical",
+  "setting": "Gym",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Stand tall and hold the moving handles.",
+   "Warm up for 5 minutes at low resistance.",
+   "Raise resistance to a steady, breathy effort.",
+   "Cool down for 5 minutes."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "rowing-machine-steady",
+  "name": "Rowing machine, steady",
+  "category": "Cardio",
+  "intensity": "Moderate",
+  "minutes": 20,
+  "equipment": "Rowing machine",
+  "setting": "Gym",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Push with your legs first, then lean back slightly, then pull the handle to your ribs.",
+   "Return in reverse: arms, body, then legs.",
+   "Keep a smooth rhythm of about 20 strokes a minute."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "rowing-intervals",
+  "name": "Rowing intervals",
+  "category": "Cardio",
+  "intensity": "Vigorous",
+  "minutes": 15,
+  "equipment": "Rowing machine",
+  "setting": "Gym",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Row easily for 4 minutes.",
+   "Row hard for 1 minute, then easy for 1 minute.",
+   "Repeat 4 times.",
+   "Row easily for 3 minutes."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Check with your doctor before vigorous exercise if you have heart disease, eye disease (retinopathy) or uncontrolled blood pressure.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "swimming-laps",
+  "name": "Swimming laps",
+  "category": "Cardio",
+  "intensity": "Moderate",
+  "minutes": 30,
+  "equipment": "Pool and goggles",
+  "setting": "Pool",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Swim one easy length, then rest as needed.",
+   "Mix strokes you're comfortable with.",
+   "Build up to swimming steadily for 20 minutes."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin."
+  ]
+ },
+ {
+  "id": "water-walking",
+  "name": "Water walking",
+  "category": "Cardio",
+  "intensity": "Easy",
+  "minutes": 30,
+  "equipment": "Pool",
+  "setting": "Pool",
+  "low_impact": true,
+  "after_meal": true,
+  "no_equipment": false,
+  "steps": [
+   "Walk across the shallow end in chest-deep water.",
+   "Swing your arms as you would on land.",
+   "Try walking backward and sideways for variety."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Good after meals: 10 to 15 minutes within an hour of eating can lower the glucose rise."
+  ]
+ },
+ {
+  "id": "aqua-aerobics-class",
+  "name": "Aqua aerobics class",
+  "category": "Cardio",
+  "intensity": "Moderate",
+  "minutes": 40,
+  "equipment": "Pool",
+  "setting": "Pool",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Join a beginner water-fitness class.",
+   "Follow the instructor's moves at your own range.",
+   "The water supports your joints and adds gentle resistance."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin."
+  ]
+ },
+ {
+  "id": "stair-climbing",
+  "name": "Stair climbing",
+  "category": "Cardio",
+  "intensity": "Vigorous",
+  "minutes": 15,
+  "equipment": "Stairs",
+  "setting": "Anywhere",
+  "low_impact": false,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Walk up one flight at a steady pace, holding the rail.",
+   "Walk down slowly to recover.",
+   "Repeat for 10 to 15 minutes."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Check with your doctor before vigorous exercise if you have heart disease, eye disease (retinopathy) or uncontrolled blood pressure.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "bottom-stair-step-ups",
+  "name": "Bottom-stair step-ups",
+  "category": "Cardio",
+  "intensity": "Moderate",
+  "minutes": 10,
+  "equipment": "One stair or a sturdy step",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": true,
+  "no_equipment": false,
+  "steps": [
+   "Step up with the right foot, then the left; step down the same way.",
+   "Keep a steady rhythm for 1 minute, then switch the leading foot.",
+   "Hold the rail if you need it."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them.",
+   "Good after meals: 10 to 15 minutes within an hour of eating can lower the glucose rise."
+  ]
+ },
+ {
+  "id": "dance-cardio",
+  "name": "Dance cardio",
+  "category": "Cardio",
+  "intensity": "Moderate",
+  "minutes": 30,
+  "equipment": "None",
+  "setting": "Home",
+  "low_impact": false,
+  "after_meal": false,
+  "no_equipment": true,
+  "steps": [
+   "Follow an online beginner dance workout.",
+   "Keep moving even if you skip a step.",
+   "Lower the arms or take smaller steps to make it easier."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "bollywood-dance-workout",
+  "name": "Bollywood dance workout",
+  "category": "Cardio",
+  "intensity": "Moderate",
+  "minutes": 30,
+  "equipment": "None",
+  "setting": "Home",
+  "low_impact": false,
+  "after_meal": false,
+  "no_equipment": true,
+  "steps": [
+   "Pick a beginner Bollywood fitness video.",
+   "Learn the arm moves first, then add the steps.",
+   "Keep the energy up and enjoy the music."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "low-impact-aerobics",
+  "name": "Low-impact aerobics",
+  "category": "Cardio",
+  "intensity": "Moderate",
+  "minutes": 25,
+  "equipment": "None",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": true,
+  "steps": [
+   "Warm up with marching and arm circles.",
+   "Do step-touches, grapevines and knee lifts, keeping one foot on the floor.",
+   "Cool down with slow marching and stretches."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "chair-cardio",
+  "name": "Chair cardio",
+  "category": "Cardio",
+  "intensity": "Easy",
+  "minutes": 15,
+  "equipment": "Sturdy chair",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": true,
+  "no_equipment": false,
+  "steps": [
+   "Sit tall near the front of the chair.",
+   "March your feet, punch your arms forward and reach overhead in turn.",
+   "Do each move for 1 minute without stopping."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them.",
+   "Good after meals: 10 to 15 minutes within an hour of eating can lower the glucose rise."
+  ]
+ },
+ {
+  "id": "bodyweight-hiit-circuit",
+  "name": "Bodyweight HIIT circuit",
+  "category": "Cardio",
+  "intensity": "Vigorous",
+  "minutes": 15,
+  "equipment": "None",
+  "setting": "Home",
+  "low_impact": false,
+  "after_meal": false,
+  "no_equipment": true,
+  "steps": [
+   "Do jumping jacks, fast feet and squat-to-reach for 30 seconds each.",
+   "Rest 30 seconds after each move.",
+   "Repeat the circuit 3 times. Swap jumps for step-outs to lower impact."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Check with your doctor before vigorous exercise if you have heart disease, eye disease (retinopathy) or uncontrolled blood pressure.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "jump-rope-intervals",
+  "name": "Jump rope intervals",
+  "category": "Cardio",
+  "intensity": "Vigorous",
+  "minutes": 12,
+  "equipment": "Jump rope",
+  "setting": "Outdoors or garage",
+  "low_impact": false,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Jump for 30 seconds with small, quick hops.",
+   "Rest for 60 seconds.",
+   "Repeat 6 to 8 times."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Check with your doctor before vigorous exercise if you have heart disease, eye disease (retinopathy) or uncontrolled blood pressure.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "shadow-boxing",
+  "name": "Shadow boxing",
+  "category": "Cardio",
+  "intensity": "Moderate",
+  "minutes": 20,
+  "equipment": "None",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": true,
+  "steps": [
+   "Stand with feet staggered and hands up.",
+   "Throw jabs and crosses for 2 minutes, then rest for 1.",
+   "Add hooks and light footwork as you warm up."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "kickboxing-cardio",
+  "name": "Kickboxing cardio",
+  "category": "Cardio",
+  "intensity": "Vigorous",
+  "minutes": 30,
+  "equipment": "None",
+  "setting": "Home or gym",
+  "low_impact": false,
+  "after_meal": false,
+  "no_equipment": true,
+  "steps": [
+   "Warm up with light jogging in place.",
+   "Combine punches with front and side kicks in 3-minute rounds.",
+   "Rest for 1 minute between rounds."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Check with your doctor before vigorous exercise if you have heart disease, eye disease (retinopathy) or uncontrolled blood pressure.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "hiking",
+  "name": "Hiking",
+  "category": "Cardio",
+  "intensity": "Moderate",
+  "minutes": 60,
+  "equipment": "Walking shoes and water",
+  "setting": "Trails",
+  "low_impact": false,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Pick a trail you can finish comfortably.",
+   "Take short steps uphill and slow down on descents.",
+   "Carry water, a snack and fast-acting carbs."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "treadmill-walking-intervals",
+  "name": "Treadmill walking intervals",
+  "category": "Cardio",
+  "intensity": "Moderate",
+  "minutes": 30,
+  "equipment": "Treadmill",
+  "setting": "Gym",
+  "low_impact": true,
+  "after_meal": true,
+  "no_equipment": false,
+  "steps": [
+   "Walk 5 minutes at an easy pace.",
+   "Alternate 2 minutes brisk with 1 minute easy.",
+   "Repeat 6 times, then cool down."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them.",
+   "Good after meals: 10 to 15 minutes within an hour of eating can lower the glucose rise."
+  ]
+ },
+ {
+  "id": "movement-snacks",
+  "name": "Movement snacks",
+  "category": "Cardio",
+  "intensity": "Easy",
+  "minutes": 3,
+  "equipment": "None",
+  "setting": "Home or office",
+  "low_impact": true,
+  "after_meal": true,
+  "no_equipment": true,
+  "steps": [
+   "Every 30 minutes of sitting, stand up and move for 3 minutes.",
+   "Walk around, climb a flight of stairs or do 10 sit-to-stands.",
+   "Set a reminder so it becomes a habit."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them.",
+   "Good after meals: 10 to 15 minutes within an hour of eating can lower the glucose rise."
+  ]
+ },
+ {
+  "id": "gardening",
+  "name": "Gardening",
+  "category": "Cardio",
+  "intensity": "Moderate",
+  "minutes": 30,
+  "equipment": "Garden tools",
+  "setting": "Outdoors",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Mix digging, raking, weeding and carrying.",
+   "Kneel on a pad and switch tasks every 10 minutes.",
+   "Wear gloves and closed shoes to protect your hands and feet."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "indoor-mall-walking",
+  "name": "Indoor mall walking",
+  "category": "Cardio",
+  "intensity": "Easy",
+  "minutes": 30,
+  "equipment": "None",
+  "setting": "Indoors",
+  "low_impact": true,
+  "after_meal": true,
+  "no_equipment": true,
+  "steps": [
+   "Walk laps of a mall or large store at a steady pace.",
+   "Good for hot, cold or rainy days.",
+   "Add a brisk lap every 10 minutes."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them.",
+   "Good after meals: 10 to 15 minutes within an hour of eating can lower the glucose rise."
+  ]
+ },
+ {
+  "id": "pickleball",
+  "name": "Pickleball",
+  "category": "Cardio",
+  "intensity": "Moderate",
+  "minutes": 45,
+  "equipment": "Paddle and ball",
+  "setting": "Court",
+  "low_impact": false,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Warm up with gentle rallies.",
+   "Play doubles to keep the pace friendly.",
+   "Take water breaks between games."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "badminton",
+  "name": "Badminton",
+  "category": "Cardio",
+  "intensity": "Moderate",
+  "minutes": 45,
+  "equipment": "Racket and shuttle",
+  "setting": "Court",
+  "low_impact": false,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Warm up with easy rallies.",
+   "Play for fun, focusing on movement rather than winning every point.",
+   "Rest between games."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "doubles-tennis",
+  "name": "Doubles tennis",
+  "category": "Cardio",
+  "intensity": "Moderate",
+  "minutes": 45,
+  "equipment": "Racket and balls",
+  "setting": "Court",
+  "low_impact": false,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Warm up with groundstrokes from the baseline.",
+   "Doubles means less running than singles.",
+   "Drink water at every changeover."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "active-housework",
+  "name": "Active housework",
+  "category": "Cardio",
+  "intensity": "Easy",
+  "minutes": 20,
+  "equipment": "None",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": true,
+  "no_equipment": true,
+  "steps": [
+   "Vacuum, mop or tidy at a brisk pace.",
+   "Put on music and keep moving for 20 minutes.",
+   "Counts toward your daily activity."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them.",
+   "Good after meals: 10 to 15 minutes within an hour of eating can lower the glucose rise."
+  ]
+ },
+ {
+  "id": "indoor-cycling-class",
+  "name": "Indoor cycling class",
+  "category": "Cardio",
+  "intensity": "Vigorous",
+  "minutes": 45,
+  "equipment": "Spin bike",
+  "setting": "Gym",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Ask the instructor to set up your bike.",
+   "Ride at your own effort, not the class's.",
+   "Lower resistance any time you need to."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Check with your doctor before vigorous exercise if you have heart disease, eye disease (retinopathy) or uncontrolled blood pressure.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "recreational-soccer",
+  "name": "Recreational soccer",
+  "category": "Cardio",
+  "intensity": "Vigorous",
+  "minutes": 45,
+  "equipment": "Football and shoes",
+  "setting": "Field",
+  "low_impact": false,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Warm up with jogging and passing.",
+   "Play small-sided games with rest breaks.",
+   "Check your feet afterward."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Check with your doctor before vigorous exercise if you have heart disease, eye disease (retinopathy) or uncontrolled blood pressure.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "basketball-shootaround",
+  "name": "Basketball shootaround",
+  "category": "Cardio",
+  "intensity": "Moderate",
+  "minutes": 30,
+  "equipment": "Basketball",
+  "setting": "Court",
+  "low_impact": false,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Shoot from different spots and chase your own rebounds.",
+   "Add easy dribbling laps between sets.",
+   "Rest when you need to."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "tabata-bodyweight-cardio",
+  "name": "Tabata bodyweight cardio",
+  "category": "Cardio",
+  "intensity": "Vigorous",
+  "minutes": 12,
+  "equipment": "None",
+  "setting": "Home",
+  "low_impact": false,
+  "after_meal": false,
+  "no_equipment": true,
+  "steps": [
+   "Warm up for 4 minutes.",
+   "Do 20 seconds hard (high knees or squat jumps) and 10 seconds rest, 8 times.",
+   "Cool down for 4 minutes. For experienced exercisers."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Check with your doctor before vigorous exercise if you have heart disease, eye disease (retinopathy) or uncontrolled blood pressure.",
+   "Wear well-fitting shoes and check your feet afterward, especially if you have reduced feeling in them."
+  ]
+ },
+ {
+  "id": "chair-squats",
+  "name": "Chair squats",
+  "category": "Strength",
+  "intensity": "Moderate",
+  "minutes": 10,
+  "equipment": "Sturdy chair",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Stand in front of a chair, feet hip-width apart.",
+   "Sit back slowly until you lightly touch the seat.",
+   "Stand up by pushing through your heels.",
+   "Do 3 sets of 10."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "sit-to-stand",
+  "name": "Sit-to-stand",
+  "category": "Strength",
+  "intensity": "Easy",
+  "minutes": 10,
+  "equipment": "Sturdy chair",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Sit near the front of the chair, feet flat.",
+   "Lean forward and stand up without using your hands if you can.",
+   "Sit down slowly. Do 3 sets of 8 to 10."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "wall-push-ups",
+  "name": "Wall push-ups",
+  "category": "Strength",
+  "intensity": "Easy",
+  "minutes": 10,
+  "equipment": "Wall",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Place your hands on a wall at shoulder height.",
+   "Step back so your body is at a slight angle.",
+   "Bend your elbows to bring your chest toward the wall, then push back.",
+   "Do 3 sets of 10 to 12."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "incline-push-ups",
+  "name": "Incline push-ups",
+  "category": "Strength",
+  "intensity": "Moderate",
+  "minutes": 10,
+  "equipment": "Counter or bench",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Place your hands on a sturdy counter or bench.",
+   "Keep your body in a straight line from head to heels.",
+   "Lower your chest, then push back up. Do 3 sets of 8 to 12."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "glute-bridges",
+  "name": "Glute bridges",
+  "category": "Strength",
+  "intensity": "Easy",
+  "minutes": 10,
+  "equipment": "Mat",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Lie on your back with knees bent and feet flat.",
+   "Squeeze your glutes and lift your hips until your body forms a line.",
+   "Lower slowly. Do 3 sets of 12."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "reverse-lunges",
+  "name": "Reverse lunges",
+  "category": "Strength",
+  "intensity": "Moderate",
+  "minutes": 10,
+  "equipment": "None",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": true,
+  "steps": [
+   "Stand tall, then step one foot back and lower both knees.",
+   "Push through the front heel to return.",
+   "Alternate legs. Do 3 sets of 8 per leg; hold a chair for balance."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure.",
+   "Keep a wall or chair within reach for balance."
+  ]
+ },
+ {
+  "id": "dumbbell-step-ups",
+  "name": "Dumbbell step-ups",
+  "category": "Strength",
+  "intensity": "Moderate",
+  "minutes": 15,
+  "equipment": "Step and dumbbells",
+  "setting": "Home or gym",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Hold light dumbbells at your sides.",
+   "Step up onto a low, sturdy step and stand tall.",
+   "Step down slowly. Do 3 sets of 10 per leg."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure.",
+   "Keep a wall or chair within reach for balance."
+  ]
+ },
+ {
+  "id": "resistance-band-rows",
+  "name": "Resistance band rows",
+  "category": "Strength",
+  "intensity": "Easy",
+  "minutes": 10,
+  "equipment": "Resistance band",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Anchor the band at chest height or loop it around your feet while seated.",
+   "Pull the handles to your ribs, squeezing your shoulder blades.",
+   "Return slowly. Do 3 sets of 12."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "resistance-band-chest-press",
+  "name": "Resistance band chest press",
+  "category": "Strength",
+  "intensity": "Easy",
+  "minutes": 10,
+  "equipment": "Resistance band",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Wrap the band behind your upper back and hold one end in each hand.",
+   "Press your hands forward until your arms are straight.",
+   "Return slowly. Do 3 sets of 12."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "band-pull-aparts",
+  "name": "Band pull-aparts",
+  "category": "Strength",
+  "intensity": "Easy",
+  "minutes": 8,
+  "equipment": "Resistance band",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Hold the band in front of you at shoulder height.",
+   "Pull your hands apart until the band touches your chest.",
+   "Return slowly. Do 3 sets of 15."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "seated-dumbbell-shoulder-press",
+  "name": "Seated dumbbell shoulder press",
+  "category": "Strength",
+  "intensity": "Moderate",
+  "minutes": 10,
+  "equipment": "Dumbbells and chair",
+  "setting": "Home or gym",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Sit tall holding dumbbells at shoulder height.",
+   "Press them overhead without arching your back.",
+   "Lower slowly. Do 3 sets of 10."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "dumbbell-biceps-curls",
+  "name": "Dumbbell biceps curls",
+  "category": "Strength",
+  "intensity": "Easy",
+  "minutes": 8,
+  "equipment": "Dumbbells",
+  "setting": "Home or gym",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Stand with dumbbells at your sides, palms forward.",
+   "Curl the weights up, keeping your elbows still.",
+   "Lower slowly. Do 3 sets of 12."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "chair-triceps-dips",
+  "name": "Chair triceps dips",
+  "category": "Strength",
+  "intensity": "Moderate",
+  "minutes": 8,
+  "equipment": "Sturdy chair",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Sit on the edge of a chair with hands beside your hips.",
+   "Slide forward and lower your body a few inches by bending your elbows.",
+   "Push back up. Do 3 sets of 8 to 10. Skip if your shoulders hurt."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "dumbbell-romanian-deadlift",
+  "name": "Dumbbell Romanian deadlift",
+  "category": "Strength",
+  "intensity": "Moderate",
+  "minutes": 12,
+  "equipment": "Dumbbells",
+  "setting": "Home or gym",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Stand holding dumbbells in front of your thighs.",
+   "Hinge at the hips with a flat back, sliding the weights down to your shins.",
+   "Squeeze your glutes to stand. Do 3 sets of 10."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "goblet-squat",
+  "name": "Goblet squat",
+  "category": "Strength",
+  "intensity": "Moderate",
+  "minutes": 12,
+  "equipment": "One dumbbell or kettlebell",
+  "setting": "Home or gym",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Hold a weight at your chest with both hands.",
+   "Squat down, keeping your chest up and knees over your toes.",
+   "Stand up through your heels. Do 3 sets of 10."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "kettlebell-swing",
+  "name": "Kettlebell swing",
+  "category": "Strength",
+  "intensity": "Vigorous",
+  "minutes": 12,
+  "equipment": "Kettlebell",
+  "setting": "Gym",
+  "low_impact": false,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Hinge at the hips and hold the kettlebell between your legs.",
+   "Drive your hips forward to swing it to chest height.",
+   "Let it fall back and repeat. Do 4 sets of 12. Learn the form with a coach first."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Check with your doctor before vigorous exercise if you have heart disease, eye disease (retinopathy) or uncontrolled blood pressure.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "plank",
+  "name": "Plank",
+  "category": "Strength",
+  "intensity": "Moderate",
+  "minutes": 8,
+  "equipment": "Mat",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Rest on your forearms and toes, or on your knees to make it easier.",
+   "Keep a straight line from head to heels or knees.",
+   "Hold for 20 to 30 seconds, 3 times. Keep breathing."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "side-plank",
+  "name": "Side plank",
+  "category": "Strength",
+  "intensity": "Moderate",
+  "minutes": 8,
+  "equipment": "Mat",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Lie on your side and prop yourself on one forearm.",
+   "Lift your hips so your body forms a line; bend the bottom knee to make it easier.",
+   "Hold for 15 to 30 seconds per side, 2 to 3 times."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "bird-dog",
+  "name": "Bird dog",
+  "category": "Strength",
+  "intensity": "Easy",
+  "minutes": 8,
+  "equipment": "Mat",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Kneel on hands and knees.",
+   "Reach one arm forward and the opposite leg back, keeping your back flat.",
+   "Hold for 3 seconds and switch. Do 3 sets of 8 per side."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "dead-bug",
+  "name": "Dead bug",
+  "category": "Strength",
+  "intensity": "Easy",
+  "minutes": 8,
+  "equipment": "Mat",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Lie on your back with arms up and knees bent at 90 degrees.",
+   "Lower the opposite arm and leg toward the floor while keeping your lower back down.",
+   "Return and switch. Do 3 sets of 8 per side."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "calf-raises",
+  "name": "Calf raises",
+  "category": "Strength",
+  "intensity": "Easy",
+  "minutes": 8,
+  "equipment": "Wall or chair",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Stand holding a wall or chair.",
+   "Rise up onto the balls of your feet.",
+   "Lower slowly. Do 3 sets of 15."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure.",
+   "Keep a wall or chair within reach for balance."
+  ]
+ },
+ {
+  "id": "wall-sit",
+  "name": "Wall sit",
+  "category": "Strength",
+  "intensity": "Moderate",
+  "minutes": 8,
+  "equipment": "Wall",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Lean your back against a wall and slide down until your knees are bent.",
+   "Keep knees over ankles and stop before it hurts.",
+   "Hold for 20 to 40 seconds, 3 times."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "full-body-dumbbell-circuit",
+  "name": "Full-body dumbbell circuit",
+  "category": "Strength",
+  "intensity": "Vigorous",
+  "minutes": 25,
+  "equipment": "Dumbbells",
+  "setting": "Home or gym",
+  "low_impact": false,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Do goblet squats, rows, shoulder presses and Romanian deadlifts, 10 reps each.",
+   "Move from one to the next with little rest.",
+   "Rest 90 seconds and repeat 3 times."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Check with your doctor before vigorous exercise if you have heart disease, eye disease (retinopathy) or uncontrolled blood pressure.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "resistance-band-full-body-circuit",
+  "name": "Resistance band full-body circuit",
+  "category": "Strength",
+  "intensity": "Moderate",
+  "minutes": 20,
+  "equipment": "Resistance band",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Do band squats, rows, chest presses and pull-aparts, 12 reps each.",
+   "Rest 30 seconds between moves.",
+   "Repeat the circuit 3 times."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "gym-machine-circuit",
+  "name": "Gym machine circuit",
+  "category": "Strength",
+  "intensity": "Moderate",
+  "minutes": 35,
+  "equipment": "Weight machines",
+  "setting": "Gym",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Use the leg press, chest press, seated row and lat pulldown.",
+   "Choose a weight you can lift 10 to 12 times with good form.",
+   "Do 2 to 3 sets on each machine. Ask staff to set them up the first time."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "farmer-s-carry",
+  "name": "Farmer's carry",
+  "category": "Strength",
+  "intensity": "Moderate",
+  "minutes": 10,
+  "equipment": "Two dumbbells or shopping bags",
+  "setting": "Home or gym",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Hold a weight in each hand at your sides.",
+   "Walk tall for 30 to 40 steps.",
+   "Rest and repeat 4 times."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "back-extension-superman",
+  "name": "Back extension (superman)",
+  "category": "Strength",
+  "intensity": "Easy",
+  "minutes": 8,
+  "equipment": "Mat",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Lie face down with arms by your sides.",
+   "Gently lift your chest and legs a few inches.",
+   "Hold for 3 seconds and lower. Do 3 sets of 8."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "side-lying-leg-raises",
+  "name": "Side-lying leg raises",
+  "category": "Strength",
+  "intensity": "Easy",
+  "minutes": 8,
+  "equipment": "Mat",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Lie on your side with legs straight.",
+   "Lift the top leg to hip height, then lower slowly.",
+   "Do 3 sets of 12 per side."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "chair-strength-circuit",
+  "name": "Chair strength circuit",
+  "category": "Strength",
+  "intensity": "Easy",
+  "minutes": 15,
+  "equipment": "Sturdy chair",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Do sit-to-stands, seated knee lifts, chair push-ups and seated band rows, 10 each.",
+   "Rest 30 seconds between moves.",
+   "Repeat 2 to 3 times."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "bodyweight-strength-circuit",
+  "name": "Bodyweight strength circuit",
+  "category": "Strength",
+  "intensity": "Moderate",
+  "minutes": 20,
+  "equipment": "Mat",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Do squats, incline push-ups, glute bridges and a plank, 10 to 12 reps each (plank 20 seconds).",
+   "Rest 30 seconds between moves.",
+   "Repeat 3 times."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Breathe out as you lift and don't hold your breath, which raises blood pressure."
+  ]
+ },
+ {
+  "id": "gentle-hatha-yoga-flow",
+  "name": "Gentle hatha yoga flow",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 20,
+  "equipment": "Mat",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Start in easy seated breathing for 2 minutes.",
+   "Move slowly through cat-cow, low lunge, warrior II and child's pose.",
+   "Hold each pose for 5 breaths.",
+   "Finish lying down for 3 minutes."
+  ],
+  "safety": []
+ },
+ {
+  "id": "chair-yoga",
+  "name": "Chair yoga",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 15,
+  "equipment": "Sturdy chair",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Sit tall with feet flat.",
+   "Do seated cat-cow, side stretches, gentle twists and ankle circles.",
+   "Breathe slowly through each move."
+  ],
+  "safety": []
+ },
+ {
+  "id": "sun-salutations-surya-namaskar",
+  "name": "Sun salutations (Surya Namaskar)",
+  "category": "Mind-body",
+  "intensity": "Moderate",
+  "minutes": 15,
+  "equipment": "Mat",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Learn the 12-pose sequence slowly first.",
+   "Move with your breath: inhale to lift, exhale to fold.",
+   "Do 4 to 8 rounds at a steady pace."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "If you have retinopathy or high blood pressure, skip head-below-heart poses such as forward folds and downward dog."
+  ]
+ },
+ {
+  "id": "restorative-yoga",
+  "name": "Restorative yoga",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 25,
+  "equipment": "Mat, cushions and blankets",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Set up supported poses: supported child's pose, legs on a chair, reclined bound angle.",
+   "Stay in each for 3 to 5 minutes.",
+   "Breathe slowly and let your muscles soften."
+  ],
+  "safety": []
+ },
+ {
+  "id": "bedtime-yoga-for-sleep",
+  "name": "Bedtime yoga for sleep",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 15,
+  "equipment": "Mat or bed",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Dim the lights.",
+   "Do gentle knee-to-chest, reclined twist and legs-up-the-wall.",
+   "Finish with 2 minutes of slow breathing."
+  ],
+  "safety": []
+ },
+ {
+  "id": "yoga-for-back-care",
+  "name": "Yoga for back care",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 15,
+  "equipment": "Mat",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Do cat-cow, child's pose, sphinx and knee-to-chest.",
+   "Move slowly and stay in a pain-free range.",
+   "Hold each pose for 5 to 8 breaths."
+  ],
+  "safety": []
+ },
+ {
+  "id": "balance-practice",
+  "name": "Balance practice",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 10,
+  "equipment": "Wall or chair",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Stand next to a wall or chair.",
+   "Practice standing on one foot for 10 seconds, heel-to-toe walking and slow weight shifts.",
+   "Repeat 3 times. Important if you have reduced feeling in your feet."
+  ],
+  "safety": [
+   "Keep a wall or chair within reach for balance."
+  ]
+ },
+ {
+  "id": "tai-chi-basics",
+  "name": "Tai chi basics",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 20,
+  "equipment": "None",
+  "setting": "Home or park",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": true,
+  "steps": [
+   "Stand with knees softly bent.",
+   "Learn the opening, wave hands like clouds and single whip moves from a beginner video or class.",
+   "Move slowly and shift your weight smoothly."
+  ],
+  "safety": [
+   "Keep a wall or chair within reach for balance."
+  ]
+ },
+ {
+  "id": "qigong-eight-brocades",
+  "name": "Qigong: Eight Brocades",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 15,
+  "equipment": "None",
+  "setting": "Home or park",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": true,
+  "steps": [
+   "Stand relaxed with feet hip-width apart.",
+   "Go through the eight standing movements slowly with your breath.",
+   "Repeat each 6 to 8 times."
+  ],
+  "safety": []
+ },
+ {
+  "id": "pilates-mat-basics",
+  "name": "Pilates mat basics",
+  "category": "Mind-body",
+  "intensity": "Moderate",
+  "minutes": 20,
+  "equipment": "Mat",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Learn neutral spine and core breathing lying down.",
+   "Do the hundred (modified), single-leg stretch, bridge and side-lying leg lifts.",
+   "Move with control, not speed."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin."
+  ]
+ },
+ {
+  "id": "beginner-pilates-core",
+  "name": "Beginner Pilates core",
+  "category": "Mind-body",
+  "intensity": "Moderate",
+  "minutes": 15,
+  "equipment": "Mat",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Lie on your back and draw your belly gently in.",
+   "Do toe taps, dead bugs and pelvic tilts, 10 each.",
+   "Breathe out on the effort."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin."
+  ]
+ },
+ {
+  "id": "box-breathing",
+  "name": "Box breathing",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 5,
+  "equipment": "None",
+  "setting": "Anywhere",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": true,
+  "steps": [
+   "Breathe in for 4 counts.",
+   "Hold for 4, breathe out for 4, hold for 4.",
+   "Repeat for 5 minutes."
+  ],
+  "safety": []
+ },
+ {
+  "id": "4-7-8-breathing",
+  "name": "4-7-8 breathing",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 5,
+  "equipment": "None",
+  "setting": "Anywhere",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": true,
+  "steps": [
+   "Breathe in through your nose for 4 counts.",
+   "Hold for 7 counts.",
+   "Breathe out through your mouth for 8 counts. Repeat 4 times; useful before bed."
+  ],
+  "safety": []
+ },
+ {
+  "id": "alternate-nostril-breathing-nadi-shodhana",
+  "name": "Alternate nostril breathing (Nadi Shodhana)",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 8,
+  "equipment": "None",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": true,
+  "steps": [
+   "Sit comfortably and close your right nostril with your thumb.",
+   "Breathe in through the left, close it, and breathe out through the right.",
+   "Breathe in through the right, switch, and breathe out through the left. Continue for 5 to 8 minutes."
+  ],
+  "safety": []
+ },
+ {
+  "id": "belly-breathing",
+  "name": "Belly breathing",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 5,
+  "equipment": "None",
+  "setting": "Anywhere",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": true,
+  "steps": [
+   "Place one hand on your chest and one on your belly.",
+   "Breathe in slowly so only the belly hand rises.",
+   "Breathe out slowly. Continue for 5 minutes."
+  ],
+  "safety": []
+ },
+ {
+  "id": "body-scan-meditation",
+  "name": "Body scan meditation",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 10,
+  "equipment": "None",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": true,
+  "steps": [
+   "Lie or sit comfortably and close your eyes.",
+   "Move your attention slowly from your toes to your head.",
+   "Notice each area without judging it."
+  ],
+  "safety": []
+ },
+ {
+  "id": "mindful-walking",
+  "name": "Mindful walking",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 15,
+  "equipment": "None",
+  "setting": "Outdoors",
+  "low_impact": true,
+  "after_meal": true,
+  "no_equipment": true,
+  "steps": [
+   "Walk slowly and notice each step.",
+   "Pay attention to sounds, smells and the feeling of your feet.",
+   "When your mind wanders, gently return to your steps."
+  ],
+  "safety": [
+   "Good after meals: 10 to 15 minutes within an hour of eating can lower the glucose rise."
+  ]
+ },
+ {
+  "id": "progressive-muscle-relaxation",
+  "name": "Progressive muscle relaxation",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 15,
+  "equipment": "None",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": true,
+  "steps": [
+   "Tense one muscle group for 5 seconds, starting with your feet.",
+   "Release and notice the difference for 10 seconds.",
+   "Work up through your body to your face."
+  ],
+  "safety": []
+ },
+ {
+  "id": "mindful-eating-practice",
+  "name": "Mindful eating practice",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 10,
+  "equipment": "A meal",
+  "setting": "Anywhere",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Put your phone away and sit down to eat.",
+   "Take small bites, put the fork down between bites and chew slowly.",
+   "Notice when you start to feel satisfied."
+  ],
+  "safety": []
+ },
+ {
+  "id": "full-body-stretch",
+  "name": "Full-body stretch",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 12,
+  "equipment": "Mat",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Stretch calves, hamstrings, quads, hips, chest and shoulders.",
+   "Hold each stretch for 20 to 30 seconds without bouncing.",
+   "Breathe slowly throughout."
+  ],
+  "safety": []
+ },
+ {
+  "id": "desk-stretches",
+  "name": "Desk stretches",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 5,
+  "equipment": "Chair",
+  "setting": "Office",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Do neck tilts, shoulder rolls, seated twists and wrist stretches.",
+   "Stand and do a calf stretch against the desk.",
+   "Repeat every couple of hours."
+  ],
+  "safety": []
+ },
+ {
+  "id": "hip-and-hamstring-mobility",
+  "name": "Hip and hamstring mobility",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 10,
+  "equipment": "Mat",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Do lying hamstring stretches with a strap, figure-4 stretches and low lunges.",
+   "Hold each for 30 seconds per side.",
+   "Stay in a comfortable range."
+  ],
+  "safety": []
+ },
+ {
+  "id": "neck-and-shoulder-release",
+  "name": "Neck and shoulder release",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 8,
+  "equipment": "None",
+  "setting": "Anywhere",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": true,
+  "steps": [
+   "Roll your shoulders back 10 times.",
+   "Tilt your ear toward each shoulder and hold for 20 seconds.",
+   "Clasp your hands behind your back and open your chest."
+  ],
+  "safety": []
+ },
+ {
+  "id": "foam-rolling",
+  "name": "Foam rolling",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 10,
+  "equipment": "Foam roller",
+  "setting": "Home or gym",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Roll slowly over calves, thighs, glutes and upper back.",
+   "Pause on tight spots for 20 seconds.",
+   "Avoid rolling directly on joints or your lower back."
+  ],
+  "safety": []
+ },
+ {
+  "id": "vinyasa-flow",
+  "name": "Vinyasa flow",
+  "category": "Mind-body",
+  "intensity": "Moderate",
+  "minutes": 30,
+  "equipment": "Mat",
+  "setting": "Home or studio",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Warm up with breathing and cat-cow.",
+   "Link sun salutations with standing poses, moving with each breath.",
+   "Finish with seated stretches and rest."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "If you have retinopathy or high blood pressure, skip head-below-heart poses such as forward folds and downward dog."
+  ]
+ },
+ {
+  "id": "power-yoga",
+  "name": "Power yoga",
+  "category": "Mind-body",
+  "intensity": "Vigorous",
+  "minutes": 30,
+  "equipment": "Mat",
+  "setting": "Studio",
+  "low_impact": false,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Take a class or follow an intermediate video.",
+   "Expect strong standing poses, holds and faster flows.",
+   "Rest in child's pose whenever you need to."
+  ],
+  "safety": [
+   "If you use insulin or a sulfonylurea such as glipizide, check your glucose before you start and carry fast-acting carbs. Ask your care team what level is safe for you to begin.",
+   "Check with your doctor before vigorous exercise if you have heart disease, eye disease (retinopathy) or uncontrolled blood pressure.",
+   "If you have retinopathy or high blood pressure, skip head-below-heart poses such as forward folds and downward dog."
+  ]
+ },
+ {
+  "id": "humming-bee-breath-bhramari",
+  "name": "Humming bee breath (Bhramari)",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 5,
+  "equipment": "None",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": true,
+  "steps": [
+   "Sit tall and close your eyes.",
+   "Breathe in, then hum softly as you breathe out.",
+   "Repeat 6 to 10 times and notice the calm."
+  ],
+  "safety": []
+ },
+ {
+  "id": "loving-kindness-meditation",
+  "name": "Loving-kindness meditation",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 10,
+  "equipment": "None",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": true,
+  "steps": [
+   "Sit comfortably and breathe slowly.",
+   "Silently repeat kind wishes for yourself, then someone you love, then others.",
+   "Return to the phrases when your mind wanders."
+  ],
+  "safety": []
+ },
+ {
+  "id": "evening-wind-down-routine",
+  "name": "Evening wind-down routine",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 15,
+  "equipment": "None",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": true,
+  "steps": [
+   "Turn off screens 30 minutes before bed.",
+   "Do 5 minutes of gentle stretches and 5 minutes of slow breathing.",
+   "Write down one thing that went well today."
+  ],
+  "safety": []
+ },
+ {
+  "id": "yoga-nidra",
+  "name": "Yoga nidra",
+  "category": "Mind-body",
+  "intensity": "Easy",
+  "minutes": 20,
+  "equipment": "Mat or bed",
+  "setting": "Home",
+  "low_impact": true,
+  "after_meal": false,
+  "no_equipment": false,
+  "steps": [
+   "Lie down comfortably and follow a guided yoga nidra recording.",
+   "Stay still and let your attention move where it's guided.",
+   "It's fine if you fall asleep."
+  ],
+  "safety": []
+ }
+]

@@ -1,0 +1,6917 @@
+[
+ {
+  "id": "indian-chana-masala",
+  "name": "Chana masala",
+  "cuisine": "Indian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 35,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 262,
+   "carbs": 39.2,
+   "fiber": 10.2,
+   "protein": 11.2,
+   "fat": 8.0,
+   "net_carbs": 29.0
+  },
+  "ingredients": [
+   "420 g chickpeas, cooked",
+   "150 g onion",
+   "300 g canned crushed tomatoes",
+   "10 g ginger",
+   "10 g garlic",
+   "5 g green chilies",
+   "20 g neutral cooking oil",
+   "10 g fresh herbs (cilantro, parsley, mint, basil)"
+  ],
+  "seasoning": "cumin seeds, chana masala powder, turmeric, Kashmiri chili powder, salt",
+  "steps": [
+   "Heat oil, crackle cumin, then cook onion until golden, about 8 minutes.",
+   "Add ginger, garlic, chili and spices; cook 1 minute.",
+   "Add tomatoes and simmer 8 minutes until thick.",
+   "Stir in chickpeas with a splash of water, simmer 10 minutes, mash a few, and finish with cilantro."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-rajma-kidney-bean-curry",
+  "name": "Rajma (kidney bean curry)",
+  "cuisine": "Indian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 40,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 223,
+   "carbs": 34.3,
+   "fiber": 9.0,
+   "protein": 11.0,
+   "fat": 5.8,
+   "net_carbs": 25.3
+  },
+  "ingredients": [
+   "420 g kidney beans (rajma), cooked",
+   "150 g onion",
+   "300 g canned crushed tomatoes",
+   "10 g ginger",
+   "10 g garlic",
+   "20 g neutral cooking oil",
+   "10 g fresh herbs (cilantro, parsley, mint, basil)"
+  ],
+  "seasoning": "cumin seeds, bay leaf, garam masala, coriander powder, chili powder, salt",
+  "steps": [
+   "Sauté cumin and bay leaf in oil, then cook onion until deep golden.",
+   "Add ginger, garlic and spices, then tomatoes; cook until oil separates.",
+   "Add kidney beans and 300 ml water; simmer 15 minutes, mashing some beans to thicken.",
+   "Garnish with cilantro. Serve with a small portion of brown rice or a big salad."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-moong-dal-tadka",
+  "name": "Moong dal tadka",
+  "cuisine": "Indian",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 191,
+   "carbs": 30.3,
+   "fiber": 8.0,
+   "protein": 11.1,
+   "fat": 3.7,
+   "net_carbs": 22.3
+  },
+  "ingredients": [
+   "160 g split yellow moong dal, dry",
+   "150 g tomatoes",
+   "80 g onion",
+   "10 g garlic",
+   "5 g green chilies",
+   "12 g ghee",
+   "100 g spinach",
+   "10 g fresh herbs (cilantro, parsley, mint, basil)"
+  ],
+  "seasoning": "turmeric, cumin seeds, dried red chili, asafoetida, salt",
+  "steps": [
+   "Rinse dal and pressure-cook or simmer with turmeric and 700 ml water until soft.",
+   "Stir in chopped tomato and spinach; simmer 5 minutes.",
+   "For the tadka, heat ghee, add cumin, red chili, asafoetida, garlic and onion until golden.",
+   "Pour the tadka over the dal and top with cilantro."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-palak-paneer",
+  "name": "Palak paneer",
+  "cuisine": "Indian",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 35,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 242,
+   "carbs": 12.2,
+   "fiber": 3.7,
+   "protein": 16.0,
+   "fat": 15.4,
+   "net_carbs": 8.5
+  },
+  "ingredients": [
+   "500 g spinach",
+   "200 g paneer",
+   "120 g onion",
+   "120 g tomatoes",
+   "10 g garlic",
+   "10 g ginger",
+   "5 g green chilies",
+   "15 g neutral cooking oil",
+   "60 g plain nonfat Greek yogurt"
+  ],
+  "seasoning": "cumin seeds, garam masala, kasuri methi, salt",
+  "steps": [
+   "Blanch spinach 2 minutes, cool in cold water, and blend smooth with chili.",
+   "Sauté cumin, onion, ginger and garlic; add tomato and cook down.",
+   "Add the spinach purée and spices; simmer 5 minutes.",
+   "Stir in paneer cubes and whisked yogurt off the heat."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-baingan-bharta",
+  "name": "Baingan bharta",
+  "cuisine": "Indian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 40,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 139,
+   "carbs": 21.2,
+   "fiber": 8.4,
+   "protein": 4.2,
+   "fat": 5.6,
+   "net_carbs": 12.8
+  },
+  "ingredients": [
+   "800 g eggplant",
+   "150 g onion",
+   "200 g tomatoes",
+   "10 g garlic",
+   "5 g green chilies",
+   "20 g neutral cooking oil",
+   "10 g fresh herbs (cilantro, parsley, mint, basil)",
+   "80 g green peas"
+  ],
+  "seasoning": "cumin seeds, coriander powder, chili powder, salt",
+  "steps": [
+   "Roast eggplants over a flame or under the broiler until charred and soft; peel and mash.",
+   "Sauté cumin, onion, garlic and chili until soft.",
+   "Add tomatoes, peas and spices; cook 5 minutes.",
+   "Fold in the eggplant, cook 5 minutes more and finish with cilantro."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-gobi-matar-cauliflower-and-peas",
+  "name": "Gobi matar (cauliflower and peas)",
+  "cuisine": "Indian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 143,
+   "carbs": 20.3,
+   "fiber": 6.0,
+   "protein": 5.6,
+   "fat": 5.7,
+   "net_carbs": 14.3
+  },
+  "ingredients": [
+   "600 g cauliflower",
+   "120 g green peas",
+   "100 g potato",
+   "100 g onion",
+   "120 g tomatoes",
+   "10 g ginger",
+   "20 g neutral cooking oil",
+   "10 g fresh herbs (cilantro, parsley, mint, basil)"
+  ],
+  "seasoning": "cumin seeds, turmeric, coriander powder, garam masala, salt",
+  "steps": [
+   "Cut cauliflower into florets and potato into small cubes.",
+   "Sauté cumin, onion and ginger; add tomato and spices.",
+   "Add cauliflower, potato and peas with a splash of water; cover and cook on low 15 minutes.",
+   "Uncover, let it dry slightly and add cilantro."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-bhindi-masala",
+  "name": "Bhindi masala",
+  "cuisine": "Indian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Snack or side",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 107,
+   "carbs": 14.3,
+   "fiber": 5.0,
+   "protein": 3.1,
+   "fat": 5.3,
+   "net_carbs": 9.3
+  },
+  "ingredients": [
+   "500 g okra (bhindi)",
+   "150 g onion",
+   "100 g tomatoes",
+   "20 g neutral cooking oil",
+   "6 g garlic"
+  ],
+  "seasoning": "cumin seeds, amchur, coriander powder, chili powder, salt",
+  "steps": [
+   "Wash and dry okra completely, then slice into 2 cm pieces.",
+   "Stir-fry okra in half the oil on high heat until lightly browned; set aside.",
+   "Sauté cumin, onion and garlic, add tomato and spices.",
+   "Return okra, toss for 3 minutes and finish with amchur."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-moong-dal-cheela",
+  "name": "Moong dal cheela",
+  "cuisine": "Indian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Breakfast",
+  "minutes": 25,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 186,
+   "carbs": 27.6,
+   "fiber": 7.1,
+   "protein": 10.0,
+   "fat": 4.6,
+   "net_carbs": 20.5
+  },
+  "ingredients": [
+   "160 g split yellow moong dal, dry",
+   "60 g onion",
+   "60 g tomatoes",
+   "5 g green chilies",
+   "8 g ginger",
+   "10 g fresh herbs (cilantro, parsley, mint, basil)",
+   "16 g neutral cooking oil"
+  ],
+  "seasoning": "cumin seeds, turmeric, salt",
+  "steps": [
+   "Soak moong dal 3 hours, then blend with ginger, chili and a little water to a pouring batter.",
+   "Stir in chopped onion, tomato, cilantro and spices.",
+   "Pour a ladle onto a hot oiled pan, spread thin and cook 2 minutes per side.",
+   "Serve with mint chutney or plain yogurt."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-besan-cheela-with-vegetables",
+  "name": "Besan cheela with vegetables",
+  "cuisine": "Indian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Breakfast",
+  "minutes": 20,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 205,
+   "carbs": 26.2,
+   "fiber": 5.3,
+   "protein": 9.9,
+   "fat": 6.8,
+   "net_carbs": 20.9
+  },
+  "ingredients": [
+   "120 g chickpea flour (besan)",
+   "50 g onion",
+   "50 g tomatoes",
+   "50 g spinach",
+   "5 g green chilies",
+   "10 g fresh herbs (cilantro, parsley, mint, basil)",
+   "12 g neutral cooking oil"
+  ],
+  "seasoning": "ajwain, turmeric, chili powder, salt",
+  "steps": [
+   "Whisk besan with about 200 ml water to a smooth batter.",
+   "Mix in finely chopped vegetables, cilantro and spices.",
+   "Cook ladlefuls on a hot oiled pan, 2 minutes per side, until golden spots appear."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-masala-oats-upma",
+  "name": "Masala oats upma",
+  "cuisine": "Indian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Breakfast",
+  "minutes": 20,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 241,
+   "carbs": 36.7,
+   "fiber": 6.8,
+   "protein": 7.3,
+   "fat": 7.8,
+   "net_carbs": 29.9
+  },
+  "ingredients": [
+   "80 g rolled oats",
+   "60 g onion",
+   "50 g carrot",
+   "40 g green peas",
+   "40 g green beans",
+   "10 g neutral cooking oil",
+   "3 g green chilies"
+  ],
+  "seasoning": "mustard seeds, curry leaves, turmeric, salt",
+  "steps": [
+   "Dry-roast oats 3 minutes and set aside.",
+   "Heat oil, crackle mustard seeds and curry leaves, then sauté onion and chili.",
+   "Add vegetables and a splash of water; cook until tender.",
+   "Add oats and 250 ml hot water; stir 3 minutes until fluffy."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-ragi-dosa",
+  "name": "Ragi dosa",
+  "cuisine": "Indian",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Breakfast",
+  "minutes": 25,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 170,
+   "carbs": 28.2,
+   "fiber": 4.6,
+   "protein": 4.6,
+   "fat": 4.4,
+   "net_carbs": 23.6
+  },
+  "ingredients": [
+   "120 g ragi (finger millet) flour",
+   "30 g chickpea flour (besan)",
+   "60 g onion",
+   "4 g green chilies",
+   "10 g fresh herbs (cilantro, parsley, mint, basil)",
+   "12 g neutral cooking oil",
+   "60 g plain yogurt (curd)"
+  ],
+  "seasoning": "cumin seeds, curry leaves, salt",
+  "steps": [
+   "Whisk ragi flour, besan, yogurt and water into a thin batter; rest 10 minutes.",
+   "Stir in onion, chili, cilantro and cumin.",
+   "Pour onto a very hot pan in a lacy layer, drizzle oil and cook until crisp."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-methi-thepla",
+  "name": "Methi thepla",
+  "cuisine": "Indian",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Breakfast",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 193,
+   "carbs": 30.9,
+   "fiber": 4.5,
+   "protein": 6.9,
+   "fat": 5.8,
+   "net_carbs": 26.4
+  },
+  "ingredients": [
+   "160 g whole wheat flour (atta)",
+   "80 g fresh fenugreek leaves (methi)",
+   "80 g plain yogurt (curd)",
+   "16 g neutral cooking oil"
+  ],
+  "seasoning": "turmeric, chili powder, ajwain, sesame seeds, salt",
+  "steps": [
+   "Knead flour, chopped methi, yogurt, spices and a little water into a soft dough.",
+   "Divide into 8 balls and roll thin.",
+   "Cook on a hot pan with a little oil until spotted on both sides. Two theplas per serving."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-paneer-bhurji",
+  "name": "Paneer bhurji",
+  "cuisine": "Indian",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Breakfast",
+  "minutes": 20,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 274,
+   "carbs": 8.9,
+   "fiber": 1.6,
+   "protein": 15.7,
+   "fat": 19.7,
+   "net_carbs": 7.3
+  },
+  "ingredients": [
+   "220 g paneer",
+   "100 g onion",
+   "100 g tomatoes",
+   "80 g bell pepper",
+   "4 g green chilies",
+   "10 g neutral cooking oil",
+   "8 g fresh herbs (cilantro, parsley, mint, basil)"
+  ],
+  "seasoning": "cumin seeds, turmeric, garam masala, salt",
+  "steps": [
+   "Sauté cumin, onion and chili until soft.",
+   "Add tomato, pepper and spices; cook 4 minutes.",
+   "Crumble in paneer, stir 2 minutes and top with cilantro."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-paneer-tikka",
+  "name": "Paneer tikka",
+  "cuisine": "Indian",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Snack or side",
+  "minutes": 35,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 284,
+   "carbs": 9.1,
+   "fiber": 1.3,
+   "protein": 18.8,
+   "fat": 19.3,
+   "net_carbs": 7.8
+  },
+  "ingredients": [
+   "300 g paneer",
+   "120 g plain nonfat Greek yogurt",
+   "150 g bell pepper",
+   "120 g onion",
+   "15 g lemon or lime juice",
+   "10 g neutral cooking oil"
+  ],
+  "seasoning": "ginger-garlic paste, tandoori masala, kasuri methi, salt",
+  "steps": [
+   "Mix yogurt, lemon, oil and spices; coat paneer, pepper and onion chunks and marinate 20 minutes.",
+   "Thread onto skewers.",
+   "Grill or bake at 230°C (450°F) for 12 to 15 minutes, turning once."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-matar-paneer-light",
+  "name": "Matar paneer (light)",
+  "cuisine": "Indian",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 35,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 276,
+   "carbs": 18.0,
+   "fiber": 4.4,
+   "protein": 14.8,
+   "fat": 16.8,
+   "net_carbs": 13.6
+  },
+  "ingredients": [
+   "200 g paneer",
+   "200 g green peas",
+   "120 g onion",
+   "250 g canned crushed tomatoes",
+   "15 g cashews",
+   "10 g ginger",
+   "15 g neutral cooking oil"
+  ],
+  "seasoning": "cumin seeds, garam masala, coriander powder, chili powder, salt",
+  "steps": [
+   "Blend onion, tomato, ginger and cashews into a smooth paste.",
+   "Sauté cumin in oil, add the paste and spices, and cook 10 minutes.",
+   "Add peas and 150 ml water; simmer 5 minutes, then add paneer for 3 minutes."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-lauki-chana-dal",
+  "name": "Lauki chana dal",
+  "cuisine": "Indian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 40,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 174,
+   "carbs": 25.7,
+   "fiber": 6.5,
+   "protein": 7.9,
+   "fat": 5.4,
+   "net_carbs": 19.2
+  },
+  "ingredients": [
+   "120 g chana dal, dry",
+   "500 g bottle gourd (lauki)",
+   "120 g tomatoes",
+   "80 g onion",
+   "8 g ginger",
+   "15 g neutral cooking oil",
+   "8 g fresh herbs (cilantro, parsley, mint, basil)"
+  ],
+  "seasoning": "cumin seeds, turmeric, chili powder, salt",
+  "steps": [
+   "Soak chana dal 1 hour.",
+   "Sauté cumin, onion and ginger, add tomato and spices.",
+   "Add dal, cubed lauki and 600 ml water; pressure-cook 3 whistles or simmer 35 minutes.",
+   "Mash lightly and add cilantro."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-vegetable-sambar",
+  "name": "Vegetable sambar",
+  "cuisine": "Indian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Soup",
+  "minutes": 45,
+  "servings": 5,
+  "per_serving": {
+   "kcal": 169,
+   "carbs": 29.5,
+   "fiber": 7.4,
+   "protein": 8.2,
+   "fat": 3.1,
+   "net_carbs": 22.1
+  },
+  "ingredients": [
+   "150 g toor dal, dry",
+   "150 g eggplant",
+   "100 g carrot",
+   "100 g green beans",
+   "150 g bottle gourd (lauki)",
+   "150 g tomatoes",
+   "80 g onion",
+   "15 g tamarind paste",
+   "12 g neutral cooking oil"
+  ],
+  "seasoning": "sambar powder, mustard seeds, curry leaves, asafoetida, turmeric, salt",
+  "steps": [
+   "Cook toor dal with turmeric until very soft; whisk smooth.",
+   "Simmer vegetables in 500 ml water with tamarind and sambar powder until tender.",
+   "Add the dal and simmer 5 minutes.",
+   "Temper mustard seeds, curry leaves and asafoetida in oil and pour over."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-masoor-dal",
+  "name": "Masoor dal",
+  "cuisine": "Indian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 25,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 201,
+   "carbs": 31.0,
+   "fiber": 5.7,
+   "protein": 11.2,
+   "fat": 4.4,
+   "net_carbs": 25.3
+  },
+  "ingredients": [
+   "160 g red lentils (masoor dal), dry",
+   "100 g onion",
+   "150 g tomatoes",
+   "10 g garlic",
+   "8 g ginger",
+   "15 g neutral cooking oil",
+   "80 g spinach"
+  ],
+  "seasoning": "cumin seeds, turmeric, garam masala, salt",
+  "steps": [
+   "Rinse and simmer masoor dal in 700 ml water with turmeric for 15 minutes.",
+   "Sauté cumin, onion, garlic and ginger; add tomato and spices.",
+   "Stir into the dal with the spinach and simmer 5 minutes."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-kala-chana-sundal",
+  "name": "Kala chana sundal",
+  "cuisine": "Indian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Snack or side",
+  "minutes": 15,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 160,
+   "carbs": 20.7,
+   "fiber": 6.0,
+   "protein": 6.5,
+   "fat": 6.3,
+   "net_carbs": 14.7
+  },
+  "ingredients": [
+   "280 g chickpeas, cooked",
+   "30 g grated fresh coconut",
+   "4 g green chilies",
+   "8 g neutral cooking oil",
+   "15 g lemon or lime juice"
+  ],
+  "seasoning": "mustard seeds, curry leaves, asafoetida, salt",
+  "steps": [
+   "Heat oil and crackle mustard seeds, curry leaves, chili and asafoetida.",
+   "Add cooked black chickpeas and toss 3 minutes.",
+   "Finish with coconut and lemon juice."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-sprouts-chaat",
+  "name": "Sprouts chaat",
+  "cuisine": "Indian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Snack or side",
+  "minutes": 10,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 68,
+   "carbs": 14.7,
+   "fiber": 3.7,
+   "protein": 4.3,
+   "fat": 0.6,
+   "net_carbs": 11.0
+  },
+  "ingredients": [
+   "200 g mung bean sprouts",
+   "50 g onion",
+   "80 g tomatoes",
+   "80 g cucumber",
+   "15 g lemon or lime juice",
+   "10 g fresh herbs (cilantro, parsley, mint, basil)",
+   "30 g pomegranate seeds"
+  ],
+  "seasoning": "chaat masala, roasted cumin, salt",
+  "steps": [
+   "Steam sprouts 3 minutes if you prefer them softer.",
+   "Toss with chopped vegetables, pomegranate, herbs, lemon and spices. Serve right away."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-tofu-tikka-masala",
+  "name": "Tofu tikka masala",
+  "cuisine": "Indian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 35,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 257,
+   "carbs": 16.3,
+   "fiber": 5.3,
+   "protein": 20.3,
+   "fat": 15.0,
+   "net_carbs": 11.0
+  },
+  "ingredients": [
+   "400 g firm tofu",
+   "150 g onion",
+   "300 g canned crushed tomatoes",
+   "20 g cashews",
+   "10 g ginger",
+   "10 g garlic",
+   "15 g neutral cooking oil",
+   "120 g bell pepper"
+  ],
+  "seasoning": "garam masala, Kashmiri chili, coriander powder, kasuri methi, salt",
+  "steps": [
+   "Press and cube tofu; toss with a little oil and spices and roast at 220°C (425°F) for 20 minutes.",
+   "Blend onion, tomato, cashews, ginger and garlic.",
+   "Cook the paste with spices 10 minutes, add peppers and 100 ml water.",
+   "Stir in tofu and simmer 5 minutes."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-mushroom-matar",
+  "name": "Mushroom matar",
+  "cuisine": "Indian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 106,
+   "carbs": 13.4,
+   "fiber": 4.0,
+   "protein": 5.9,
+   "fat": 4.3,
+   "net_carbs": 9.4
+  },
+  "ingredients": [
+   "400 g mushrooms",
+   "150 g green peas",
+   "120 g onion",
+   "150 g tomatoes",
+   "8 g ginger",
+   "15 g neutral cooking oil",
+   "8 g fresh herbs (cilantro, parsley, mint, basil)"
+  ],
+  "seasoning": "cumin seeds, turmeric, garam masala, chili powder, salt",
+  "steps": [
+   "Sauté cumin, onion and ginger until golden.",
+   "Add tomato and spices; cook 5 minutes.",
+   "Add sliced mushrooms and peas; cook uncovered 10 minutes until saucy."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-dal-palak",
+  "name": "Dal palak",
+  "cuisine": "Indian",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 35,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 187,
+   "carbs": 29.7,
+   "fiber": 7.8,
+   "protein": 10.8,
+   "fat": 3.9,
+   "net_carbs": 21.9
+  },
+  "ingredients": [
+   "150 g toor dal, dry",
+   "250 g spinach",
+   "120 g tomatoes",
+   "80 g onion",
+   "10 g garlic",
+   "12 g ghee"
+  ],
+  "seasoning": "cumin seeds, turmeric, red chili, salt",
+  "steps": [
+   "Cook toor dal with turmeric until soft.",
+   "Add chopped spinach and tomato; simmer 6 minutes.",
+   "Temper cumin, garlic, onion and red chili in ghee and pour over the dal."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-millet-vegetable-khichdi",
+  "name": "Millet vegetable khichdi",
+  "cuisine": "Indian",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 35,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 242,
+   "carbs": 41.2,
+   "fiber": 8.0,
+   "protein": 9.7,
+   "fat": 4.7,
+   "net_carbs": 33.2
+  },
+  "ingredients": [
+   "120 g millet, dry",
+   "80 g split yellow moong dal, dry",
+   "80 g carrot",
+   "80 g green beans",
+   "60 g green peas",
+   "100 g tomatoes",
+   "12 g ghee",
+   "8 g ginger"
+  ],
+  "seasoning": "cumin seeds, turmeric, black pepper, salt",
+  "steps": [
+   "Rinse millet and dal together.",
+   "Sauté cumin and ginger in ghee, add vegetables and tomato.",
+   "Add millet, dal, turmeric and 1 litre water; pressure-cook 3 whistles or simmer 25 minutes until soft."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-quinoa-vegetable-pulao",
+  "name": "Quinoa vegetable pulao",
+  "cuisine": "Indian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 236,
+   "carbs": 34.8,
+   "fiber": 5.9,
+   "protein": 7.8,
+   "fat": 7.9,
+   "net_carbs": 28.9
+  },
+  "ingredients": [
+   "480 g quinoa, cooked",
+   "80 g carrot",
+   "80 g green beans",
+   "80 g green peas",
+   "80 g onion",
+   "15 g neutral cooking oil",
+   "15 g cashews"
+  ],
+  "seasoning": "whole spices (bay leaf, cloves, cardamom), cumin seeds, garam masala, salt",
+  "steps": [
+   "Sauté whole spices, cumin and onion in oil.",
+   "Add vegetables and cook 5 minutes.",
+   "Fold in cooked quinoa and garam masala; heat through and top with toasted cashews."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-cauliflower-rice-veg-biryani",
+  "name": "Cauliflower rice veg biryani",
+  "cuisine": "Indian",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 40,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 200,
+   "carbs": 32.5,
+   "fiber": 5.9,
+   "protein": 8.0,
+   "fat": 5.4,
+   "net_carbs": 26.6
+  },
+  "ingredients": [
+   "600 g riced cauliflower",
+   "200 g basmati rice, cooked",
+   "150 g mushrooms",
+   "80 g carrot",
+   "80 g green peas",
+   "150 g onion",
+   "100 g plain yogurt (curd)",
+   "15 g ghee",
+   "15 g fresh herbs (cilantro, parsley, mint, basil)"
+  ],
+  "seasoning": "biryani masala, saffron, whole spices, salt",
+  "steps": [
+   "Fry sliced onion in ghee until crisp; remove half for garnish.",
+   "Add whole spices, vegetables, yogurt and biryani masala; cook 8 minutes.",
+   "Fold in cauliflower rice and basmati; cover and steam 8 minutes.",
+   "Top with fried onion, saffron water, mint and cilantro."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-vegetable-dalia",
+  "name": "Vegetable dalia",
+  "cuisine": "Indian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Breakfast",
+  "minutes": 25,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 201,
+   "carbs": 37.6,
+   "fiber": 7.1,
+   "protein": 6.5,
+   "fat": 4.0,
+   "net_carbs": 30.5
+  },
+  "ingredients": [
+   "120 g broken wheat (dalia), dry",
+   "60 g carrot",
+   "50 g green peas",
+   "80 g tomatoes",
+   "60 g onion",
+   "10 g neutral cooking oil"
+  ],
+  "seasoning": "cumin seeds, turmeric, green chili, salt",
+  "steps": [
+   "Roast dalia 3 minutes in a dry pan.",
+   "Sauté cumin, onion and vegetables in oil.",
+   "Add dalia, tomato and 600 ml water; pressure-cook 2 whistles or simmer 15 minutes."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-oats-idli",
+  "name": "Oats idli",
+  "cuisine": "Indian",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Breakfast",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 200,
+   "carbs": 31.5,
+   "fiber": 3.9,
+   "protein": 7.2,
+   "fat": 5.2,
+   "net_carbs": 27.6
+  },
+  "ingredients": [
+   "120 g rolled oats",
+   "40 g semolina (sooji)",
+   "200 g plain yogurt (curd)",
+   "60 g carrot",
+   "8 g fresh herbs (cilantro, parsley, mint, basil)",
+   "6 g neutral cooking oil"
+  ],
+  "seasoning": "mustard seeds, urad dal, curry leaves, eno or baking soda, salt",
+  "steps": [
+   "Powder roasted oats; mix with semolina, yogurt, grated carrot and water to a thick batter.",
+   "Temper mustard seeds, urad dal and curry leaves; stir into batter and rest 10 minutes.",
+   "Add a pinch of fruit salt, pour into greased idli molds and steam 12 minutes."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-pesarattu-green-moong-dosa",
+  "name": "Pesarattu (green moong dosa)",
+  "cuisine": "Indian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Breakfast",
+  "minutes": 25,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 174,
+   "carbs": 27.0,
+   "fiber": 6.8,
+   "protein": 9.8,
+   "fat": 3.5,
+   "net_carbs": 20.2
+  },
+  "ingredients": [
+   "160 g whole green moong, dry",
+   "10 g ginger",
+   "5 g green chilies",
+   "60 g onion",
+   "12 g neutral cooking oil"
+  ],
+  "seasoning": "cumin seeds, salt",
+  "steps": [
+   "Soak whole moong overnight; blend with ginger, chili and water to a thin batter.",
+   "Spread on a hot pan, sprinkle onion and cumin, drizzle oil.",
+   "Cook until crisp and fold. Serve with coconut-ginger chutney."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-kadhi-yogurt-besan-curry",
+  "name": "Kadhi (yogurt besan curry)",
+  "cuisine": "Indian",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Soup",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 128,
+   "carbs": 11.9,
+   "fiber": 1.3,
+   "protein": 5.9,
+   "fat": 6.5,
+   "net_carbs": 10.6
+  },
+  "ingredients": [
+   "400 g plain yogurt (curd)",
+   "40 g chickpea flour (besan)",
+   "60 g onion",
+   "10 g ghee"
+  ],
+  "seasoning": "fenugreek seeds, cumin seeds, curry leaves, turmeric, dried red chili, salt",
+  "steps": [
+   "Whisk yogurt, besan, turmeric and 500 ml water with no lumps.",
+   "Bring to a gentle boil, stirring, then simmer 15 minutes.",
+   "Temper fenugreek, cumin, curry leaves, chili and onion in ghee and add to the kadhi."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-paneer-stuffed-capsicum",
+  "name": "Paneer-stuffed capsicum",
+  "cuisine": "Indian",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 40,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 241,
+   "carbs": 16.3,
+   "fiber": 4.8,
+   "protein": 13.0,
+   "fat": 14.6,
+   "net_carbs": 11.5
+  },
+  "ingredients": [
+   "600 g bell pepper",
+   "200 g paneer",
+   "80 g green peas",
+   "80 g onion",
+   "80 g tomatoes",
+   "12 g neutral cooking oil"
+  ],
+  "seasoning": "cumin seeds, garam masala, chili powder, salt",
+  "steps": [
+   "Cut tops off peppers and remove seeds.",
+   "Make a filling of sautéed onion, tomato, peas, crumbled paneer and spices.",
+   "Stuff peppers, brush with oil and bake at 200°C (400°F) for 25 minutes."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-tandoori-cauliflower",
+  "name": "Tandoori cauliflower",
+  "cuisine": "Indian",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Snack or side",
+  "minutes": 35,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 93,
+   "carbs": 10.4,
+   "fiber": 3.5,
+   "protein": 7.2,
+   "fat": 3.7,
+   "net_carbs": 6.9
+  },
+  "ingredients": [
+   "700 g cauliflower",
+   "150 g plain nonfat Greek yogurt",
+   "15 g lemon or lime juice",
+   "12 g neutral cooking oil"
+  ],
+  "seasoning": "tandoori masala, ginger-garlic paste, kasuri methi, salt",
+  "steps": [
+   "Mix yogurt, lemon, oil and spices.",
+   "Coat cauliflower florets and spread on a lined tray.",
+   "Roast at 230°C (450°F) for 25 minutes until charred at the edges."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-vegetable-kurma-light",
+  "name": "Vegetable kurma (light)",
+  "cuisine": "Indian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 35,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 143,
+   "carbs": 14.8,
+   "fiber": 3.9,
+   "protein": 4.0,
+   "fat": 8.6,
+   "net_carbs": 10.9
+  },
+  "ingredients": [
+   "200 g cauliflower",
+   "100 g carrot",
+   "100 g green beans",
+   "80 g green peas",
+   "100 g onion",
+   "250 g light coconut milk",
+   "15 g cashews",
+   "10 g neutral cooking oil"
+  ],
+  "seasoning": "fennel seeds, whole spices, coriander powder, green chili, salt",
+  "steps": [
+   "Blend cashews with a little coconut milk.",
+   "Sauté whole spices, fennel and onion; add vegetables and spices.",
+   "Add coconut milk and cashew paste, cover and simmer 15 minutes."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-soya-chunk-curry",
+  "name": "Soya chunk curry",
+  "cuisine": "Indian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 165,
+   "carbs": 18.8,
+   "fiber": 5.7,
+   "protein": 14.8,
+   "fat": 4.2,
+   "net_carbs": 13.1
+  },
+  "ingredients": [
+   "100 g soy chunks, dry",
+   "150 g onion",
+   "250 g canned crushed tomatoes",
+   "100 g bell pepper",
+   "8 g ginger",
+   "8 g garlic",
+   "15 g neutral cooking oil"
+  ],
+  "seasoning": "cumin seeds, garam masala, chili powder, coriander powder, salt",
+  "steps": [
+   "Boil soy chunks 5 minutes, drain and squeeze dry.",
+   "Sauté cumin, onion, ginger and garlic; add tomato and spices.",
+   "Add soy chunks, peppers and 200 ml water; simmer 12 minutes."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-avial",
+  "name": "Avial",
+  "cuisine": "Indian",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 35,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 127,
+   "carbs": 12.2,
+   "fiber": 3.4,
+   "protein": 2.8,
+   "fat": 8.5,
+   "net_carbs": 8.8
+  },
+  "ingredients": [
+   "120 g carrot",
+   "120 g green beans",
+   "150 g pumpkin",
+   "150 g bottle gourd (lauki)",
+   "60 g grated fresh coconut",
+   "100 g plain yogurt (curd)",
+   "4 g green chilies",
+   "10 g neutral cooking oil"
+  ],
+  "seasoning": "cumin seeds, curry leaves, turmeric, salt",
+  "steps": [
+   "Cut vegetables into batons and cook with turmeric and a little water until just tender.",
+   "Grind coconut, cumin and chili to a coarse paste.",
+   "Add paste and whisked yogurt; heat gently without boiling.",
+   "Finish with coconut oil and curry leaves."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-cabbage-thoran",
+  "name": "Cabbage thoran",
+  "cuisine": "Indian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Snack or side",
+  "minutes": 20,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 104,
+   "carbs": 10.7,
+   "fiber": 4.7,
+   "protein": 2.2,
+   "fat": 6.8,
+   "net_carbs": 6.0
+  },
+  "ingredients": [
+   "500 g cabbage",
+   "50 g grated fresh coconut",
+   "60 g carrot",
+   "10 g neutral cooking oil",
+   "4 g green chilies"
+  ],
+  "seasoning": "mustard seeds, urad dal, curry leaves, turmeric, salt",
+  "steps": [
+   "Shred cabbage and carrot finely.",
+   "Crackle mustard seeds, urad dal and curry leaves in oil.",
+   "Add vegetables, turmeric and salt; cover and cook 6 minutes, then toss in coconut."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-green-beans-poriyal",
+  "name": "Green beans poriyal",
+  "cuisine": "Indian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Snack or side",
+  "minutes": 20,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 92,
+   "carbs": 9.4,
+   "fiber": 3.9,
+   "protein": 2.4,
+   "fat": 6.1,
+   "net_carbs": 5.5
+  },
+  "ingredients": [
+   "450 g green beans",
+   "40 g grated fresh coconut",
+   "10 g neutral cooking oil"
+  ],
+  "seasoning": "mustard seeds, urad dal, curry leaves, dried red chili, salt",
+  "steps": [
+   "Chop beans finely and steam 5 minutes.",
+   "Temper mustard seeds, urad dal, chili and curry leaves in oil.",
+   "Add beans, toss 3 minutes and finish with coconut."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-dahi-bhindi",
+  "name": "Dahi bhindi",
+  "cuisine": "Indian",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 132,
+   "carbs": 14.8,
+   "fiber": 3.9,
+   "protein": 5.4,
+   "fat": 6.6,
+   "net_carbs": 10.9
+  },
+  "ingredients": [
+   "400 g okra (bhindi)",
+   "300 g plain yogurt (curd)",
+   "100 g onion",
+   "15 g neutral cooking oil",
+   "10 g chickpea flour (besan)"
+  ],
+  "seasoning": "cumin seeds, turmeric, coriander powder, chili powder, salt",
+  "steps": [
+   "Pan-fry sliced okra until lightly crisp; set aside.",
+   "Whisk yogurt with besan and spices.",
+   "Sauté cumin and onion, lower heat, add yogurt and stir until it simmers.",
+   "Add okra and cook 3 minutes."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-khaman-dhokla",
+  "name": "Khaman dhokla",
+  "cuisine": "Indian",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Snack or side",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 154,
+   "carbs": 18.7,
+   "fiber": 3.2,
+   "protein": 7.6,
+   "fat": 5.3,
+   "net_carbs": 15.5
+  },
+  "ingredients": [
+   "120 g chickpea flour (besan)",
+   "100 g plain yogurt (curd)",
+   "10 g neutral cooking oil",
+   "10 g lemon or lime juice"
+  ],
+  "seasoning": "ginger-chili paste, turmeric, fruit salt, mustard seeds, curry leaves, salt",
+  "steps": [
+   "Whisk besan, yogurt, water, ginger-chili paste and turmeric; rest 10 minutes.",
+   "Stir in fruit salt and steam in a greased tin for 15 minutes.",
+   "Temper mustard seeds and curry leaves in oil with a little water and lemon; pour over and cut into squares."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-tandoori-chicken",
+  "name": "Tandoori chicken",
+  "cuisine": "Indian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 40,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 261,
+   "carbs": 1.7,
+   "fiber": 0.0,
+   "protein": 33.4,
+   "fat": 13.2,
+   "net_carbs": 1.7
+  },
+  "ingredients": [
+   "600 g boneless skinless chicken thigh",
+   "150 g plain nonfat Greek yogurt",
+   "20 g lemon or lime juice",
+   "10 g neutral cooking oil"
+  ],
+  "seasoning": "tandoori masala, ginger-garlic paste, Kashmiri chili, salt",
+  "steps": [
+   "Slash chicken and marinate in yogurt, lemon and spices for at least 1 hour.",
+   "Bake at 230°C (450°F) on a rack for 25 to 30 minutes, until 74°C (165°F) inside.",
+   "Serve with kachumber salad and mint chutney."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-chicken-tikka-masala-light",
+  "name": "Chicken tikka masala (light)",
+  "cuisine": "Indian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 45,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 263,
+   "carbs": 12.3,
+   "fiber": 2.3,
+   "protein": 33.2,
+   "fat": 9.0,
+   "net_carbs": 10.0
+  },
+  "ingredients": [
+   "500 g boneless skinless chicken breast",
+   "100 g plain nonfat Greek yogurt",
+   "150 g onion",
+   "300 g canned crushed tomatoes",
+   "15 g cashews",
+   "15 g neutral cooking oil",
+   "10 g ginger",
+   "10 g garlic"
+  ],
+  "seasoning": "garam masala, tandoori masala, kasuri methi, salt",
+  "steps": [
+   "Marinate chicken in yogurt and tandoori masala; grill or broil until charred.",
+   "Blend onion, tomato, cashews, ginger and garlic.",
+   "Cook the sauce with spices 10 minutes, add chicken and 100 ml water, simmer 8 minutes."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-kerala-fish-curry",
+  "name": "Kerala fish curry",
+  "cuisine": "Indian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 201,
+   "carbs": 8.4,
+   "fiber": 1.1,
+   "protein": 23.5,
+   "fat": 8.1,
+   "net_carbs": 7.3
+  },
+  "ingredients": [
+   "500 g white fish fillet (cod, tilapia)",
+   "250 g light coconut milk",
+   "100 g onion",
+   "150 g tomatoes",
+   "10 g tamarind paste",
+   "10 g ginger",
+   "10 g garlic",
+   "12 g neutral cooking oil"
+  ],
+  "seasoning": "mustard seeds, curry leaves, Kashmiri chili, turmeric, coriander powder, salt",
+  "steps": [
+   "Crackle mustard seeds and curry leaves in oil; sauté onion, ginger and garlic.",
+   "Add spices, tomato and tamarind; cook 5 minutes.",
+   "Add coconut milk and bring to a simmer, then slide in fish pieces and cook 6 minutes without stirring."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-chicken-saag",
+  "name": "Chicken saag",
+  "cuisine": "Indian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 40,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 262,
+   "carbs": 9.5,
+   "fiber": 3.3,
+   "protein": 28.4,
+   "fat": 13.0,
+   "net_carbs": 6.2
+  },
+  "ingredients": [
+   "500 g boneless skinless chicken thigh",
+   "400 g spinach",
+   "150 g onion",
+   "120 g tomatoes",
+   "10 g ginger",
+   "10 g garlic",
+   "15 g neutral cooking oil"
+  ],
+  "seasoning": "cumin seeds, garam masala, coriander powder, chili, salt",
+  "steps": [
+   "Blanch and purée spinach.",
+   "Brown chicken pieces in oil; set aside.",
+   "Sauté onion, ginger and garlic, add tomato and spices, then chicken and spinach; simmer 15 minutes."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-egg-bhurji",
+  "name": "Egg bhurji",
+  "cuisine": "Indian",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": false,
+  "meal": "Breakfast",
+  "minutes": 15,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 237,
+   "carbs": 7.7,
+   "fiber": 1.8,
+   "protein": 16.2,
+   "fat": 15.6,
+   "net_carbs": 5.9
+  },
+  "ingredients": [
+   "240 g eggs",
+   "80 g onion",
+   "80 g tomatoes",
+   "50 g bell pepper",
+   "8 g neutral cooking oil",
+   "5 g fresh herbs (cilantro, parsley, mint, basil)"
+  ],
+  "seasoning": "cumin seeds, turmeric, green chili, salt",
+  "steps": [
+   "Sauté cumin, onion and chili.",
+   "Add tomato, pepper and turmeric; cook 3 minutes.",
+   "Pour in beaten eggs and scramble softly."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-egg-curry",
+  "name": "Egg curry",
+  "cuisine": "Indian",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 221,
+   "carbs": 10.7,
+   "fiber": 2.5,
+   "protein": 14.9,
+   "fat": 13.6,
+   "net_carbs": 8.2
+  },
+  "ingredients": [
+   "400 g eggs",
+   "150 g onion",
+   "250 g canned crushed tomatoes",
+   "8 g ginger",
+   "8 g garlic",
+   "15 g neutral cooking oil",
+   "100 g spinach"
+  ],
+  "seasoning": "cumin seeds, garam masala, coriander powder, chili powder, salt",
+  "steps": [
+   "Hard-boil eggs 10 minutes, peel and score.",
+   "Sauté onion, ginger and garlic; add tomato and spices.",
+   "Add 200 ml water, spinach and eggs; simmer 8 minutes."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-keema-matar-lean",
+  "name": "Keema matar (lean)",
+  "cuisine": "Indian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 35,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 267,
+   "carbs": 11.7,
+   "fiber": 3.1,
+   "protein": 26.4,
+   "fat": 13.2,
+   "net_carbs": 8.6
+  },
+  "ingredients": [
+   "500 g 93% lean ground turkey",
+   "150 g green peas",
+   "150 g onion",
+   "150 g tomatoes",
+   "10 g ginger",
+   "10 g garlic",
+   "10 g neutral cooking oil"
+  ],
+  "seasoning": "cumin seeds, garam masala, coriander powder, chili powder, salt",
+  "steps": [
+   "Sauté cumin and onion until golden.",
+   "Add ginger, garlic, spices and mince; brown well.",
+   "Add tomato and peas, cover and cook 15 minutes."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-prawn-masala",
+  "name": "Prawn masala",
+  "cuisine": "Indian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 25,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 169,
+   "carbs": 6.7,
+   "fiber": 1.4,
+   "protein": 26.2,
+   "fat": 4.6,
+   "net_carbs": 5.3
+  },
+  "ingredients": [
+   "500 g raw shrimp, peeled",
+   "150 g onion",
+   "200 g tomatoes",
+   "8 g ginger",
+   "10 g garlic",
+   "15 g neutral cooking oil",
+   "8 g fresh herbs (cilantro, parsley, mint, basil)"
+  ],
+  "seasoning": "mustard seeds, curry leaves, turmeric, chili powder, garam masala, salt",
+  "steps": [
+   "Toss prawns with turmeric and salt.",
+   "Crackle mustard seeds and curry leaves; sauté onion, ginger and garlic.",
+   "Add tomato and spices; cook to a thick masala, then add prawns for 4 minutes."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-goan-fish-curry",
+  "name": "Goan fish curry",
+  "cuisine": "Indian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 198,
+   "carbs": 7.1,
+   "fiber": 0.6,
+   "protein": 23.2,
+   "fat": 8.3,
+   "net_carbs": 6.5
+  },
+  "ingredients": [
+   "500 g white fish fillet (cod, tilapia)",
+   "300 g light coconut milk",
+   "100 g onion",
+   "12 g tamarind paste",
+   "10 g garlic",
+   "10 g neutral cooking oil"
+  ],
+  "seasoning": "Kashmiri chili, coriander seeds, cumin, turmeric, salt",
+  "steps": [
+   "Grind spices, garlic and a little coconut milk into a paste.",
+   "Sauté onion, add paste and cook 3 minutes.",
+   "Add coconut milk and tamarind; simmer, then add fish and cook 6 minutes."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-chicken-chettinad",
+  "name": "Chicken chettinad",
+  "cuisine": "Indian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 45,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 285,
+   "carbs": 7.4,
+   "fiber": 1.9,
+   "protein": 28.3,
+   "fat": 16.0,
+   "net_carbs": 5.5
+  },
+  "ingredients": [
+   "550 g boneless skinless chicken thigh",
+   "150 g onion",
+   "150 g tomatoes",
+   "30 g grated fresh coconut",
+   "10 g ginger",
+   "10 g garlic",
+   "15 g neutral cooking oil"
+  ],
+  "seasoning": "black pepper, fennel, cumin, coriander seeds, dried red chili, curry leaves, star anise, salt",
+  "steps": [
+   "Dry-roast whole spices and coconut; grind to a powder.",
+   "Sauté onion, curry leaves, ginger and garlic; add tomato.",
+   "Add chicken and the spice powder with 150 ml water; simmer 25 minutes."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-fish-tikka",
+  "name": "Fish tikka",
+  "cuisine": "Indian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 143,
+   "carbs": 1.3,
+   "fiber": 0.0,
+   "protein": 25.3,
+   "fat": 3.5,
+   "net_carbs": 1.3
+  },
+  "ingredients": [
+   "500 g white fish fillet (cod, tilapia)",
+   "120 g plain nonfat Greek yogurt",
+   "15 g lemon or lime juice",
+   "10 g neutral cooking oil"
+  ],
+  "seasoning": "ginger-garlic paste, tandoori masala, ajwain, salt",
+  "steps": [
+   "Marinate fish chunks in yogurt, lemon and spices for 20 minutes.",
+   "Thread onto skewers and grill or bake at 230°C (450°F) for 10 to 12 minutes."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-chicken-kathi-roll",
+  "name": "Chicken kathi roll",
+  "cuisine": "Indian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 324,
+   "carbs": 27.8,
+   "fiber": 4.9,
+   "protein": 29.8,
+   "fat": 9.3,
+   "net_carbs": 22.9
+  },
+  "ingredients": [
+   "400 g boneless skinless chicken breast",
+   "200 g whole wheat tortilla",
+   "100 g onion",
+   "120 g bell pepper",
+   "80 g plain nonfat Greek yogurt",
+   "60 g lettuce leaves",
+   "10 g neutral cooking oil"
+  ],
+  "seasoning": "tikka masala, chaat masala, lemon, salt",
+  "steps": [
+   "Cook spiced chicken strips with onion and pepper.",
+   "Warm tortillas, spread with spiced yogurt and lettuce.",
+   "Fill with chicken, sprinkle chaat masala and roll."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-rogan-josh-lean-lamb",
+  "name": "Rogan josh (lean lamb)",
+  "cuisine": "Indian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 80,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 240,
+   "carbs": 5.5,
+   "fiber": 0.8,
+   "protein": 27.6,
+   "fat": 11.7,
+   "net_carbs": 4.7
+  },
+  "ingredients": [
+   "500 g lean lamb leg",
+   "150 g plain yogurt (curd)",
+   "120 g onion",
+   "15 g neutral cooking oil",
+   "100 g tomatoes"
+  ],
+  "seasoning": "Kashmiri chili, fennel powder, ginger powder, cardamom, cloves, bay leaf, salt",
+  "steps": [
+   "Brown lamb in oil with whole spices.",
+   "Add onion and cook until golden, then ground spices and tomato.",
+   "Stir in whisked yogurt gradually, add 300 ml water and simmer covered 60 minutes until tender."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-chicken-methi",
+  "name": "Chicken methi",
+  "cuisine": "Indian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 35,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 231,
+   "carbs": 7.5,
+   "fiber": 1.4,
+   "protein": 32.2,
+   "fat": 7.5,
+   "net_carbs": 6.1
+  },
+  "ingredients": [
+   "500 g boneless skinless chicken breast",
+   "120 g fresh fenugreek leaves (methi)",
+   "150 g onion",
+   "150 g tomatoes",
+   "80 g plain nonfat Greek yogurt",
+   "15 g neutral cooking oil"
+  ],
+  "seasoning": "cumin seeds, garam masala, ginger-garlic paste, salt",
+  "steps": [
+   "Sauté cumin and onion, add ginger-garlic paste and tomato.",
+   "Add chicken and spices; cook 10 minutes.",
+   "Add chopped methi and yogurt; simmer 8 minutes."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-chicken-dhansak",
+  "name": "Chicken dhansak",
+  "cuisine": "Indian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 50,
+  "servings": 5,
+  "per_serving": {
+   "kcal": 293,
+   "carbs": 26.7,
+   "fiber": 5.9,
+   "protein": 25.9,
+   "fat": 9.9,
+   "net_carbs": 20.8
+  },
+  "ingredients": [
+   "450 g boneless skinless chicken thigh",
+   "100 g toor dal, dry",
+   "50 g red lentils (masoor dal), dry",
+   "200 g pumpkin",
+   "150 g eggplant",
+   "120 g onion",
+   "150 g tomatoes",
+   "15 g neutral cooking oil"
+  ],
+  "seasoning": "dhansak masala, ginger-garlic paste, turmeric, salt",
+  "steps": [
+   "Cook dals with pumpkin, eggplant and turmeric until soft; blend coarsely.",
+   "Brown chicken with onion, ginger-garlic paste and spices.",
+   "Add tomato and the dal mixture; simmer 20 minutes."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-masala-omelette",
+  "name": "Masala omelette",
+  "cuisine": "Indian",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": false,
+  "meal": "Breakfast",
+  "minutes": 10,
+  "servings": 1,
+  "per_serving": {
+   "kcal": 235,
+   "carbs": 5.1,
+   "fiber": 1.0,
+   "protein": 15.8,
+   "fat": 16.5,
+   "net_carbs": 4.1
+  },
+  "ingredients": [
+   "120 g eggs",
+   "30 g onion",
+   "30 g tomatoes",
+   "2 g green chilies",
+   "4 g fresh herbs (cilantro, parsley, mint, basil)",
+   "5 g neutral cooking oil"
+  ],
+  "seasoning": "turmeric, black pepper, salt",
+  "steps": [
+   "Beat eggs with chopped onion, tomato, chili, cilantro and spices.",
+   "Cook in an oiled pan until set and fold."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-chicken-korma-light",
+  "name": "Chicken korma (light)",
+  "cuisine": "Indian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 45,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 249,
+   "carbs": 6.7,
+   "fiber": 0.8,
+   "protein": 33.5,
+   "fat": 9.2,
+   "net_carbs": 5.9
+  },
+  "ingredients": [
+   "500 g boneless skinless chicken breast",
+   "150 g plain nonfat Greek yogurt",
+   "150 g onion",
+   "25 g cashews",
+   "12 g ghee"
+  ],
+  "seasoning": "whole spices, ginger-garlic paste, white pepper, cardamom, salt",
+  "steps": [
+   "Boil onion 5 minutes and blend with cashews.",
+   "Sauté whole spices in ghee, add ginger-garlic paste and chicken.",
+   "Add onion-cashew paste and yogurt; simmer 20 minutes on low."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-tawa-fish-fry",
+  "name": "Tawa fish fry",
+  "cuisine": "Indian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 20,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 156,
+   "carbs": 3.1,
+   "fiber": 0.6,
+   "protein": 23.4,
+   "fat": 5.0,
+   "net_carbs": 2.5
+  },
+  "ingredients": [
+   "500 g white fish fillet (cod, tilapia)",
+   "20 g chickpea flour (besan)",
+   "15 g lemon or lime juice",
+   "15 g neutral cooking oil"
+  ],
+  "seasoning": "Kashmiri chili, turmeric, ginger-garlic paste, salt",
+  "steps": [
+   "Coat fish with lemon, spices and ginger-garlic paste; dust with besan.",
+   "Pan-fry on a hot tawa with oil, 3 minutes per side."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "indian-chicken-shorba-spiced-chicken-soup",
+  "name": "Chicken shorba (spiced chicken soup)",
+  "cuisine": "Indian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Soup",
+  "minutes": 40,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 179,
+   "carbs": 8.8,
+   "fiber": 1.7,
+   "protein": 23.8,
+   "fat": 5.6,
+   "net_carbs": 7.1
+  },
+  "ingredients": [
+   "350 g boneless skinless chicken breast",
+   "100 g carrot",
+   "100 g onion",
+   "150 g tomatoes",
+   "10 g ginger",
+   "10 g garlic",
+   "10 g ghee",
+   "10 g fresh herbs (cilantro, parsley, mint, basil)",
+   "1200 g low-sodium chicken broth"
+  ],
+  "seasoning": "cumin, black pepper, cinnamon, cloves, bay leaf, salt",
+  "steps": [
+   "Sauté whole spices, onion, ginger and garlic in ghee.",
+   "Add tomato, carrot, broth and chicken; simmer 25 minutes.",
+   "Shred the chicken back into the soup and finish with cilantro and lemon."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-chicken-tikka-salad",
+  "name": "Chicken tikka salad",
+  "cuisine": "Indian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Salad",
+  "minutes": 30,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 238,
+   "carbs": 8.4,
+   "fiber": 2.2,
+   "protein": 34.3,
+   "fat": 7.2,
+   "net_carbs": 6.2
+  },
+  "ingredients": [
+   "400 g boneless skinless chicken breast",
+   "80 g plain nonfat Greek yogurt",
+   "150 g mixed salad greens",
+   "150 g cucumber",
+   "150 g tomatoes",
+   "50 g onion",
+   "20 g lemon or lime juice",
+   "10 g olive oil"
+  ],
+  "seasoning": "tandoori masala, chaat masala, roasted cumin, salt",
+  "steps": [
+   "Marinate chicken in yogurt and tandoori masala; grill or broil and slice.",
+   "Toss greens and vegetables with lemon, oil, chaat masala and cumin.",
+   "Top with the warm chicken."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "indian-kerala-prawn-and-coconut-stir-fry",
+  "name": "Kerala prawn and coconut stir-fry",
+  "cuisine": "Indian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 25,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 216,
+   "carbs": 10.8,
+   "fiber": 3.3,
+   "protein": 27.2,
+   "fat": 7.9,
+   "net_carbs": 7.5
+  },
+  "ingredients": [
+   "500 g raw shrimp, peeled",
+   "150 g onion",
+   "40 g grated fresh coconut",
+   "100 g tomatoes",
+   "10 g ginger",
+   "10 g garlic",
+   "15 g neutral cooking oil",
+   "200 g green beans"
+  ],
+  "seasoning": "mustard seeds, curry leaves, black pepper, turmeric, Kashmiri chili, salt",
+  "steps": [
+   "Crackle mustard seeds and curry leaves in coconut oil; sauté onion, ginger and garlic.",
+   "Add spices, tomato and green beans; cook 5 minutes.",
+   "Add prawns and coconut; stir-fry 4 minutes until the prawns are just cooked."
+  ],
+  "serving_tip": "Make it a full meal with 1 small whole wheat roti or half a cup of brown rice (about 20 g more carbs)."
+ },
+ {
+  "id": "western-greek-yogurt-berry-bowl",
+  "name": "Greek yogurt berry bowl",
+  "cuisine": "Western",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Breakfast",
+  "minutes": 5,
+  "servings": 1,
+  "per_serving": {
+   "kcal": 301,
+   "carbs": 22.3,
+   "fiber": 6.2,
+   "protein": 24.9,
+   "fat": 13.9,
+   "net_carbs": 16.1
+  },
+  "ingredients": [
+   "200 g plain nonfat Greek yogurt",
+   "80 g mixed berries",
+   "10 g chia seeds",
+   "15 g walnuts"
+  ],
+  "seasoning": "cinnamon",
+  "steps": [
+   "Spoon yogurt into a bowl.",
+   "Top with berries, chia seeds, chopped walnuts and a pinch of cinnamon."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-overnight-oats-with-chia",
+  "name": "Overnight oats with chia",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Breakfast",
+  "minutes": 5,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 303,
+   "carbs": 39.8,
+   "fiber": 10.3,
+   "protein": 10.3,
+   "fat": 12.6,
+   "net_carbs": 29.5
+  },
+  "ingredients": [
+   "80 g rolled oats",
+   "20 g chia seeds",
+   "300 g unsweetened almond milk",
+   "100 g mixed berries",
+   "20 g almonds"
+  ],
+  "seasoning": "cinnamon, vanilla",
+  "steps": [
+   "Stir oats, chia, almond milk, cinnamon and vanilla in a jar.",
+   "Refrigerate overnight.",
+   "Top with berries and sliced almonds in the morning."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-veggie-omelette",
+  "name": "Veggie omelette",
+  "cuisine": "Western",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": true,
+  "meal": "Breakfast",
+  "minutes": 10,
+  "servings": 1,
+  "per_serving": {
+   "kcal": 307,
+   "carbs": 6.5,
+   "fiber": 2.2,
+   "protein": 22.0,
+   "fat": 21.8,
+   "net_carbs": 4.3
+  },
+  "ingredients": [
+   "120 g eggs",
+   "40 g spinach",
+   "50 g mushrooms",
+   "40 g bell pepper",
+   "15 g cheddar, grated",
+   "5 g olive oil"
+  ],
+  "seasoning": "black pepper, salt",
+  "steps": [
+   "Sauté mushrooms and pepper in oil, then wilt the spinach.",
+   "Pour in beaten eggs, cook until nearly set, add cheese and fold."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-spinach-feta-frittata",
+  "name": "Spinach feta frittata",
+  "cuisine": "Western",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": true,
+  "meal": "Breakfast",
+  "minutes": 25,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 255,
+   "carbs": 5.8,
+   "fiber": 1.5,
+   "protein": 18.8,
+   "fat": 17.3,
+   "net_carbs": 4.3
+  },
+  "ingredients": [
+   "480 g eggs",
+   "150 g spinach",
+   "60 g feta",
+   "80 g onion",
+   "10 g olive oil",
+   "120 g tomatoes"
+  ],
+  "seasoning": "oregano, black pepper, salt",
+  "steps": [
+   "Sauté onion in an ovenproof pan, then wilt spinach.",
+   "Pour in beaten eggs, scatter feta and tomato.",
+   "Cook 3 minutes, then bake at 190°C (375°F) for 12 minutes until set."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-avocado-toast-with-egg",
+  "name": "Avocado toast with egg",
+  "cuisine": "Western",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": false,
+  "meal": "Breakfast",
+  "minutes": 10,
+  "servings": 1,
+  "per_serving": {
+   "kcal": 290,
+   "carbs": 24.2,
+   "fiber": 6.9,
+   "protein": 14.1,
+   "fat": 16.0,
+   "net_carbs": 17.3
+  },
+  "ingredients": [
+   "40 g whole grain bread",
+   "60 g avocado",
+   "60 g eggs",
+   "40 g tomatoes"
+  ],
+  "seasoning": "chili flakes, lemon, black pepper, salt",
+  "steps": [
+   "Toast the bread.",
+   "Mash avocado with lemon and salt, spread on toast.",
+   "Top with a poached or fried egg, tomato slices and chili flakes."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-black-bean-burger-lettuce-wraps",
+  "name": "Black bean burger lettuce wraps",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 271,
+   "carbs": 39.8,
+   "fiber": 13.6,
+   "protein": 12.2,
+   "fat": 8.2,
+   "net_carbs": 26.2
+  },
+  "ingredients": [
+   "400 g black beans, cooked",
+   "50 g rolled oats",
+   "80 g onion",
+   "80 g bell pepper",
+   "160 g lettuce leaves",
+   "120 g tomatoes",
+   "100 g avocado",
+   "12 g neutral cooking oil"
+  ],
+  "seasoning": "cumin, smoked paprika, garlic powder, salt",
+  "steps": [
+   "Mash beans, mix with oats, finely chopped onion, pepper and spices.",
+   "Shape into 4 patties and chill 10 minutes.",
+   "Pan-fry in oil 4 minutes per side.",
+   "Serve in lettuce leaves with tomato and avocado."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-hearty-lentil-soup",
+  "name": "Hearty lentil soup",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Soup",
+  "minutes": 40,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 203,
+   "carbs": 33.4,
+   "fiber": 11.0,
+   "protein": 11.7,
+   "fat": 3.8,
+   "net_carbs": 22.4
+  },
+  "ingredients": [
+   "400 g brown or green lentils, cooked",
+   "120 g carrot",
+   "100 g celery",
+   "120 g onion",
+   "200 g canned crushed tomatoes",
+   "1000 g low-sodium vegetable broth",
+   "12 g olive oil",
+   "80 g spinach"
+  ],
+  "seasoning": "garlic, cumin, thyme, bay leaf, salt",
+  "steps": [
+   "Sauté onion, carrot and celery in oil 8 minutes.",
+   "Add garlic, spices, tomatoes, lentils and broth; simmer 20 minutes.",
+   "Stir in spinach and season."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-minestrone-with-white-beans",
+  "name": "Minestrone with white beans",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Soup",
+  "minutes": 40,
+  "servings": 5,
+  "per_serving": {
+   "kcal": 194,
+   "carbs": 34.4,
+   "fiber": 8.1,
+   "protein": 9.4,
+   "fat": 3.4,
+   "net_carbs": 26.3
+  },
+  "ingredients": [
+   "250 g white beans, cooked",
+   "200 g zucchini",
+   "120 g carrot",
+   "100 g celery",
+   "120 g onion",
+   "300 g canned crushed tomatoes",
+   "150 g whole wheat pasta, cooked",
+   "1200 g low-sodium vegetable broth",
+   "12 g olive oil",
+   "80 g kale"
+  ],
+  "seasoning": "garlic, basil, oregano, salt",
+  "steps": [
+   "Sauté onion, carrot and celery in oil.",
+   "Add garlic, tomatoes, broth and zucchini; simmer 15 minutes.",
+   "Add beans, kale and cooked pasta; heat through."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-cauliflower-mac-and-cheese",
+  "name": "Cauliflower mac and cheese",
+  "cuisine": "Western",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 35,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 217,
+   "carbs": 14.9,
+   "fiber": 4.0,
+   "protein": 12.2,
+   "fat": 13.3,
+   "net_carbs": 10.9
+  },
+  "ingredients": [
+   "700 g cauliflower",
+   "100 g cheddar, grated",
+   "250 g 2% milk",
+   "15 g butter",
+   "15 g whole wheat flour (atta)",
+   "8 g Dijon mustard"
+  ],
+  "seasoning": "nutmeg, paprika, salt, pepper",
+  "steps": [
+   "Steam cauliflower florets until just tender.",
+   "Make a roux with butter and flour, whisk in milk, then melt in cheese and mustard.",
+   "Fold in cauliflower, top with paprika and bake at 200°C (400°F) for 15 minutes."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "western-zucchini-noodles-with-pesto-and-white-beans",
+  "name": "Zucchini noodles with pesto and white beans",
+  "cuisine": "Western",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 15,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 276,
+   "carbs": 30.9,
+   "fiber": 8.4,
+   "protein": 14.6,
+   "fat": 11.7,
+   "net_carbs": 22.5
+  },
+  "ingredients": [
+   "500 g zucchini",
+   "40 g basil pesto",
+   "150 g white beans, cooked",
+   "150 g tomatoes",
+   "15 g parmesan, grated"
+  ],
+  "seasoning": "black pepper, lemon zest",
+  "steps": [
+   "Spiralize zucchini.",
+   "Warm beans and halved cherry tomatoes in a pan.",
+   "Toss zucchini noodles in for 1 minute, then stir in pesto and top with parmesan."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-quinoa-and-black-bean-stuffed-peppers",
+  "name": "Quinoa and black bean stuffed peppers",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 45,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 234,
+   "carbs": 41.0,
+   "fiber": 10.6,
+   "protein": 9.9,
+   "fat": 4.6,
+   "net_carbs": 30.4
+  },
+  "ingredients": [
+   "600 g bell pepper",
+   "240 g quinoa, cooked",
+   "200 g black beans, cooked",
+   "150 g tomato salsa",
+   "60 g corn kernels",
+   "80 g onion",
+   "10 g olive oil"
+  ],
+  "seasoning": "cumin, chili powder, salt",
+  "steps": [
+   "Halve peppers and remove seeds.",
+   "Mix quinoa, beans, corn, sautéed onion, salsa and spices.",
+   "Fill peppers, cover with foil and bake at 190°C (375°F) for 30 minutes."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "western-three-bean-vegetable-chili",
+  "name": "Three-bean vegetable chili",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 45,
+  "servings": 6,
+  "per_serving": {
+   "kcal": 222,
+   "carbs": 37.7,
+   "fiber": 11.2,
+   "protein": 11.9,
+   "fat": 4.0,
+   "net_carbs": 26.5
+  },
+  "ingredients": [
+   "250 g kidney beans (rajma), cooked",
+   "250 g black beans, cooked",
+   "150 g chickpeas, cooked",
+   "500 g canned crushed tomatoes",
+   "150 g onion",
+   "200 g bell pepper",
+   "200 g zucchini",
+   "15 g olive oil"
+  ],
+  "seasoning": "garlic, chili powder, cumin, smoked paprika, oregano, salt",
+  "steps": [
+   "Sauté onion, pepper and garlic in oil.",
+   "Add spices, then tomatoes, beans, zucchini and 250 ml water.",
+   "Simmer 30 minutes until thick."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "western-kale-caesar-with-crispy-chickpeas",
+  "name": "Kale Caesar with crispy chickpeas",
+  "cuisine": "Western",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Salad",
+  "minutes": 25,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 302,
+   "carbs": 32.6,
+   "fiber": 10.7,
+   "protein": 17.7,
+   "fat": 12.4,
+   "net_carbs": 21.9
+  },
+  "ingredients": [
+   "150 g kale",
+   "200 g chickpeas, cooked",
+   "60 g plain nonfat Greek yogurt",
+   "20 g parmesan, grated",
+   "15 g lemon or lime juice",
+   "12 g olive oil"
+  ],
+  "seasoning": "garlic, Dijon mustard, smoked paprika, pepper",
+  "steps": [
+   "Toss chickpeas with half the oil and paprika; roast at 220°C (425°F) for 20 minutes.",
+   "Whisk yogurt, lemon, garlic, mustard, parmesan and remaining oil.",
+   "Massage kale with dressing and top with chickpeas."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-mushroom-barley-soup",
+  "name": "Mushroom barley soup",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Soup",
+  "minutes": 45,
+  "servings": 5,
+  "per_serving": {
+   "kcal": 137,
+   "carbs": 24.6,
+   "fiber": 4.2,
+   "protein": 5.0,
+   "fat": 3.0,
+   "net_carbs": 20.4
+  },
+  "ingredients": [
+   "450 g mushrooms",
+   "250 g pearl barley, cooked",
+   "120 g carrot",
+   "100 g celery",
+   "120 g onion",
+   "1200 g low-sodium vegetable broth",
+   "12 g olive oil"
+  ],
+  "seasoning": "garlic, thyme, bay leaf, salt",
+  "steps": [
+   "Brown mushrooms in oil, then add onion, carrot and celery.",
+   "Add broth, thyme and bay leaf; simmer 20 minutes.",
+   "Stir in cooked barley and simmer 5 minutes."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-broccoli-cheddar-soup-light",
+  "name": "Broccoli cheddar soup (light)",
+  "cuisine": "Western",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Soup",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 191,
+   "carbs": 20.5,
+   "fiber": 4.3,
+   "protein": 11.4,
+   "fat": 8.2,
+   "net_carbs": 16.2
+  },
+  "ingredients": [
+   "500 g broccoli",
+   "100 g onion",
+   "120 g potato",
+   "800 g low-sodium vegetable broth",
+   "200 g 2% milk",
+   "80 g cheddar, grated"
+  ],
+  "seasoning": "garlic, mustard powder, salt",
+  "steps": [
+   "Simmer onion, potato and broccoli in broth for 15 minutes.",
+   "Blend half the soup smooth and return to the pot.",
+   "Stir in milk and cheese until melted."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-baked-eggplant-parmesan",
+  "name": "Baked eggplant parmesan",
+  "cuisine": "Western",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 50,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 275,
+   "carbs": 26.0,
+   "fiber": 7.6,
+   "protein": 16.5,
+   "fat": 13.1,
+   "net_carbs": 18.4
+  },
+  "ingredients": [
+   "700 g eggplant",
+   "400 g canned crushed tomatoes",
+   "120 g part-skim mozzarella",
+   "30 g parmesan, grated",
+   "60 g eggs",
+   "40 g whole wheat panko",
+   "15 g olive oil"
+  ],
+  "seasoning": "garlic, basil, oregano, salt",
+  "steps": [
+   "Slice eggplant, dip in egg and panko mixed with parmesan; bake at 220°C (425°F) for 20 minutes.",
+   "Simmer tomatoes with garlic and herbs 10 minutes.",
+   "Layer eggplant, sauce and mozzarella; bake 20 minutes."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-spaghetti-squash-marinara",
+  "name": "Spaghetti squash marinara",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 50,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 230,
+   "carbs": 42.5,
+   "fiber": 10.0,
+   "protein": 8.5,
+   "fat": 5.3,
+   "net_carbs": 32.5
+  },
+  "ingredients": [
+   "1200 g spaghetti squash",
+   "400 g canned crushed tomatoes",
+   "200 g white beans, cooked",
+   "80 g onion",
+   "12 g olive oil",
+   "10 g fresh herbs (cilantro, parsley, mint, basil)"
+  ],
+  "seasoning": "garlic, chili flakes, oregano, salt",
+  "steps": [
+   "Halve squash and roast cut-side down at 200°C (400°F) for 40 minutes.",
+   "Simmer tomatoes, onion, garlic and beans for 15 minutes.",
+   "Scrape squash into strands and top with sauce and basil."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "western-cauliflower-crust-veggie-pizza",
+  "name": "Cauliflower crust veggie pizza",
+  "cuisine": "Western",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 50,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 206,
+   "carbs": 14.4,
+   "fiber": 4.7,
+   "protein": 17.3,
+   "fat": 10.2,
+   "net_carbs": 9.7
+  },
+  "ingredients": [
+   "600 g riced cauliflower",
+   "60 g eggs",
+   "150 g part-skim mozzarella",
+   "20 g parmesan, grated",
+   "150 g canned crushed tomatoes",
+   "100 g bell pepper",
+   "100 g mushrooms",
+   "30 g olives"
+  ],
+  "seasoning": "oregano, garlic, salt",
+  "steps": [
+   "Microwave riced cauliflower 5 minutes, cool and squeeze dry in a towel.",
+   "Mix with egg, half the mozzarella, parmesan and oregano; press onto a lined tray and bake at 220°C (425°F) for 20 minutes.",
+   "Top with sauce, vegetables and remaining cheese; bake 10 minutes."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "western-portobello-mushroom-burgers",
+  "name": "Portobello mushroom burgers",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 25,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 178,
+   "carbs": 21.5,
+   "fiber": 5.8,
+   "protein": 7.3,
+   "fat": 8.3,
+   "net_carbs": 15.7
+  },
+  "ingredients": [
+   "500 g portobello mushroom caps",
+   "120 g whole grain bread",
+   "120 g tomatoes",
+   "60 g lettuce leaves",
+   "100 g avocado",
+   "12 g olive oil"
+  ],
+  "seasoning": "balsamic, garlic, thyme, salt",
+  "steps": [
+   "Marinate mushroom caps in oil, balsamic, garlic and thyme.",
+   "Grill 5 minutes per side.",
+   "Serve open-faced on one slice of toasted bread with lettuce, tomato and avocado."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "western-black-bean-and-veggie-tacos",
+  "name": "Black bean and veggie tacos",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 20,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 268,
+   "carbs": 42.7,
+   "fiber": 12.1,
+   "protein": 9.8,
+   "fat": 7.9,
+   "net_carbs": 30.6
+  },
+  "ingredients": [
+   "250 g black beans, cooked",
+   "160 g corn tortilla",
+   "150 g cabbage",
+   "120 g bell pepper",
+   "80 g onion",
+   "100 g avocado",
+   "120 g tomato salsa",
+   "10 g neutral cooking oil"
+  ],
+  "seasoning": "cumin, chili powder, lime, salt",
+  "steps": [
+   "Sauté pepper and onion with spices.",
+   "Warm beans with a splash of water and mash lightly.",
+   "Fill warm tortillas with beans, vegetables, cabbage, avocado and salsa. Two tacos per serving."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-veggie-fajita-bowl-with-cauliflower-rice",
+  "name": "Veggie fajita bowl with cauliflower rice",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 25,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 232,
+   "carbs": 33.3,
+   "fiber": 12.4,
+   "protein": 10.0,
+   "fat": 8.4,
+   "net_carbs": 20.9
+  },
+  "ingredients": [
+   "500 g riced cauliflower",
+   "250 g black beans, cooked",
+   "300 g bell pepper",
+   "150 g onion",
+   "100 g avocado",
+   "120 g tomato salsa",
+   "15 g neutral cooking oil"
+  ],
+  "seasoning": "fajita seasoning, lime, cilantro",
+  "steps": [
+   "Stir-fry sliced peppers and onion with fajita seasoning.",
+   "Sauté cauliflower rice 5 minutes with lime and cilantro.",
+   "Assemble bowls with beans, vegetables, avocado and salsa."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "western-tempeh-lettuce-wraps",
+  "name": "Tempeh lettuce wraps",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 20,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 248,
+   "carbs": 11.8,
+   "fiber": 3.4,
+   "protein": 18.1,
+   "fat": 16.6,
+   "net_carbs": 8.4
+  },
+  "ingredients": [
+   "240 g tempeh",
+   "120 g lettuce leaves",
+   "120 g tomatoes",
+   "90 g avocado",
+   "10 g neutral cooking oil",
+   "15 g low-sodium soy sauce"
+  ],
+  "seasoning": "smoked paprika, garlic powder",
+  "steps": [
+   "Slice tempeh thin and marinate in soy sauce and smoked paprika.",
+   "Pan-fry until crisp.",
+   "Wrap in lettuce leaves with tomato and avocado."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "western-chia-pudding-with-almonds",
+  "name": "Chia pudding with almonds",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Breakfast",
+  "minutes": 5,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 204,
+   "carbs": 17.1,
+   "fiber": 9.8,
+   "protein": 6.8,
+   "fat": 13.4,
+   "net_carbs": 7.3
+  },
+  "ingredients": [
+   "40 g chia seeds",
+   "350 g unsweetened almond milk",
+   "100 g mixed berries",
+   "20 g almonds"
+  ],
+  "seasoning": "vanilla, cinnamon",
+  "steps": [
+   "Whisk chia, almond milk, vanilla and cinnamon; stir again after 10 minutes.",
+   "Chill at least 2 hours.",
+   "Top with berries and almonds."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-oat-and-cottage-cheese-pancakes",
+  "name": "Oat and cottage cheese pancakes",
+  "cuisine": "Western",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": true,
+  "meal": "Breakfast",
+  "minutes": 20,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 305,
+   "carbs": 28.4,
+   "fiber": 3.9,
+   "protein": 19.7,
+   "fat": 12.5,
+   "net_carbs": 24.5
+  },
+  "ingredients": [
+   "60 g rolled oats",
+   "150 g 2% cottage cheese",
+   "120 g eggs",
+   "80 g mixed berries",
+   "6 g neutral cooking oil"
+  ],
+  "seasoning": "baking powder, cinnamon, vanilla",
+  "steps": [
+   "Blend oats, cottage cheese, eggs, baking powder and spices.",
+   "Cook small pancakes in a lightly oiled pan, 2 minutes per side.",
+   "Serve with berries instead of syrup."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-savory-cottage-cheese-bowl",
+  "name": "Savory cottage cheese bowl",
+  "cuisine": "Western",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Breakfast",
+  "minutes": 5,
+  "servings": 1,
+  "per_serving": {
+   "kcal": 288,
+   "carbs": 15.7,
+   "fiber": 2.0,
+   "protein": 25.3,
+   "fat": 14.7,
+   "net_carbs": 13.7
+  },
+  "ingredients": [
+   "200 g 2% cottage cheese",
+   "80 g cucumber",
+   "80 g tomatoes",
+   "10 g pumpkin seeds",
+   "5 g olive oil"
+  ],
+  "seasoning": "everything seasoning, black pepper",
+  "steps": [
+   "Spoon cottage cheese into a bowl.",
+   "Top with chopped vegetables, pumpkin seeds, olive oil and seasoning."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-roasted-butternut-squash-soup",
+  "name": "Roasted butternut squash soup",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Soup",
+  "minutes": 45,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 167,
+   "carbs": 28.4,
+   "fiber": 5.0,
+   "protein": 4.3,
+   "fat": 5.7,
+   "net_carbs": 23.4
+  },
+  "ingredients": [
+   "700 g butternut squash",
+   "120 g onion",
+   "100 g carrot",
+   "900 g low-sodium vegetable broth",
+   "12 g olive oil",
+   "20 g pumpkin seeds"
+  ],
+  "seasoning": "garlic, nutmeg, smoked paprika, salt",
+  "steps": [
+   "Roast cubed squash, onion and carrot with oil at 200°C (400°F) for 30 minutes.",
+   "Blend with hot broth and spices until smooth.",
+   "Top with toasted pumpkin seeds."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-tomato-basil-soup",
+  "name": "Tomato basil soup",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Soup",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 166,
+   "carbs": 28.2,
+   "fiber": 6.9,
+   "protein": 6.9,
+   "fat": 4.6,
+   "net_carbs": 21.3
+  },
+  "ingredients": [
+   "800 g canned crushed tomatoes",
+   "120 g onion",
+   "80 g carrot",
+   "500 g low-sodium vegetable broth",
+   "15 g olive oil",
+   "15 g fresh herbs (cilantro, parsley, mint, basil)",
+   "120 g white beans, cooked"
+  ],
+  "seasoning": "garlic, oregano, salt, pepper",
+  "steps": [
+   "Sauté onion and carrot in oil until soft.",
+   "Add tomatoes, broth and beans; simmer 15 minutes.",
+   "Blend with basil until smooth."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-caprese-salad-with-white-beans",
+  "name": "Caprese salad with white beans",
+  "cuisine": "Western",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Salad",
+  "minutes": 10,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 318,
+   "carbs": 27.2,
+   "fiber": 7.3,
+   "protein": 21.2,
+   "fat": 14.7,
+   "net_carbs": 19.9
+  },
+  "ingredients": [
+   "300 g tomatoes",
+   "100 g part-skim mozzarella",
+   "150 g white beans, cooked",
+   "10 g fresh herbs (cilantro, parsley, mint, basil)",
+   "12 g olive oil",
+   "60 g mixed salad greens"
+  ],
+  "seasoning": "balsamic vinegar, salt, pepper",
+  "steps": [
+   "Slice tomatoes and mozzarella.",
+   "Arrange over greens with beans and basil.",
+   "Drizzle with oil and balsamic."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-ratatouille",
+  "name": "Ratatouille",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 60,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 164,
+   "carbs": 24.4,
+   "fiber": 8.2,
+   "protein": 5.0,
+   "fat": 7.3,
+   "net_carbs": 16.2
+  },
+  "ingredients": [
+   "400 g eggplant",
+   "400 g zucchini",
+   "300 g bell pepper",
+   "150 g onion",
+   "400 g canned crushed tomatoes",
+   "25 g olive oil",
+   "10 g fresh herbs (cilantro, parsley, mint, basil)"
+  ],
+  "seasoning": "garlic, thyme, herbes de Provence, salt",
+  "steps": [
+   "Sauté onion and garlic in oil.",
+   "Add peppers, eggplant and zucchini in batches until lightly browned.",
+   "Add tomatoes and herbs; simmer covered 30 minutes."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "western-lentil-shepherd-s-pie-with-cauliflower-mash",
+  "name": "Lentil shepherd's pie with cauliflower mash",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 60,
+  "servings": 5,
+  "per_serving": {
+   "kcal": 240,
+   "carbs": 38.5,
+   "fiber": 13.6,
+   "protein": 14.5,
+   "fat": 5.2,
+   "net_carbs": 24.9
+  },
+  "ingredients": [
+   "450 g brown or green lentils, cooked",
+   "150 g carrot",
+   "120 g green peas",
+   "150 g onion",
+   "200 g mushrooms",
+   "200 g canned crushed tomatoes",
+   "700 g cauliflower",
+   "20 g olive oil"
+  ],
+  "seasoning": "garlic, thyme, rosemary, smoked paprika, salt",
+  "steps": [
+   "Simmer lentils with sautéed onion, carrot, mushrooms, peas, tomatoes and herbs for 15 minutes.",
+   "Steam cauliflower and mash with oil and salt.",
+   "Spread mash over the filling and bake at 200°C (400°F) for 20 minutes."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "western-quinoa-black-bean-salad",
+  "name": "Quinoa black bean salad",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Salad",
+  "minutes": 15,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 253,
+   "carbs": 39.0,
+   "fiber": 9.4,
+   "protein": 10.3,
+   "fat": 7.2,
+   "net_carbs": 29.6
+  },
+  "ingredients": [
+   "300 g quinoa, cooked",
+   "250 g black beans, cooked",
+   "150 g bell pepper",
+   "80 g corn kernels",
+   "150 g tomatoes",
+   "30 g lemon or lime juice",
+   "20 g olive oil",
+   "15 g fresh herbs (cilantro, parsley, mint, basil)"
+  ],
+  "seasoning": "cumin, chili powder, salt",
+  "steps": [
+   "Toss quinoa, beans and chopped vegetables.",
+   "Whisk lime juice, oil and spices; pour over and mix with cilantro."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-tuscan-kale-and-white-bean-soup",
+  "name": "Tuscan kale and white bean soup",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Soup",
+  "minutes": 35,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 235,
+   "carbs": 38.8,
+   "fiber": 10.7,
+   "protein": 13.1,
+   "fat": 4.4,
+   "net_carbs": 28.1
+  },
+  "ingredients": [
+   "400 g white beans, cooked",
+   "200 g kale",
+   "100 g carrot",
+   "80 g celery",
+   "100 g onion",
+   "200 g canned crushed tomatoes",
+   "1000 g low-sodium vegetable broth",
+   "12 g olive oil"
+  ],
+  "seasoning": "garlic, rosemary, chili flakes, salt",
+  "steps": [
+   "Sauté onion, carrot and celery.",
+   "Add garlic, tomatoes, beans and broth; simmer 15 minutes.",
+   "Mash some beans to thicken and stir in kale for 5 minutes."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-crustless-spinach-mushroom-quiche",
+  "name": "Crustless spinach mushroom quiche",
+  "cuisine": "Western",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": true,
+  "meal": "Breakfast",
+  "minutes": 45,
+  "servings": 6,
+  "per_serving": {
+   "kcal": 198,
+   "carbs": 5.8,
+   "fiber": 1.3,
+   "protein": 15.0,
+   "fat": 13.0,
+   "net_carbs": 4.5
+  },
+  "ingredients": [
+   "400 g eggs",
+   "200 g 2% milk",
+   "200 g spinach",
+   "200 g mushrooms",
+   "80 g cheddar, grated",
+   "80 g onion",
+   "8 g olive oil"
+  ],
+  "seasoning": "nutmeg, salt, pepper",
+  "steps": [
+   "Sauté onion and mushrooms, then wilt spinach; spread in a greased pie dish.",
+   "Whisk eggs, milk and seasoning; pour over and top with cheese.",
+   "Bake at 180°C (350°F) for 35 minutes."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-veggie-egg-muffins",
+  "name": "Veggie egg muffins",
+  "cuisine": "Western",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": true,
+  "meal": "Breakfast",
+  "minutes": 25,
+  "servings": 6,
+  "per_serving": {
+   "kcal": 149,
+   "carbs": 3.5,
+   "fiber": 0.9,
+   "protein": 12.0,
+   "fat": 9.5,
+   "net_carbs": 2.6
+  },
+  "ingredients": [
+   "480 g eggs",
+   "120 g bell pepper",
+   "80 g spinach",
+   "60 g onion",
+   "50 g feta"
+  ],
+  "seasoning": "oregano, black pepper, salt",
+  "steps": [
+   "Divide chopped vegetables and feta among 12 greased muffin cups.",
+   "Pour beaten eggs over.",
+   "Bake at 180°C (350°F) for 20 minutes. Two muffins per serving."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-apple-slices-with-almond-butter",
+  "name": "Apple slices with almond butter",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Snack or side",
+  "minutes": 5,
+  "servings": 1,
+  "per_serving": {
+   "kcal": 185,
+   "carbs": 20.3,
+   "fiber": 4.9,
+   "protein": 4.6,
+   "fat": 11.3,
+   "net_carbs": 15.4
+  },
+  "ingredients": [
+   "120 g apple",
+   "20 g almond butter"
+  ],
+  "seasoning": "cinnamon",
+  "steps": [
+   "Slice apple and serve with almond butter and a dusting of cinnamon."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-crunchy-roasted-chickpeas",
+  "name": "Crunchy roasted chickpeas",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Snack or side",
+  "minutes": 35,
+  "servings": 5,
+  "per_serving": {
+   "kcal": 152,
+   "carbs": 21.9,
+   "fiber": 6.1,
+   "protein": 7.1,
+   "fat": 4.5,
+   "net_carbs": 15.8
+  },
+  "ingredients": [
+   "400 g chickpeas, cooked",
+   "12 g olive oil"
+  ],
+  "seasoning": "smoked paprika, cumin, garlic powder, salt",
+  "steps": [
+   "Pat chickpeas very dry.",
+   "Toss with oil and spices.",
+   "Roast at 200°C (400°F) for 30 minutes, shaking twice. Store uncovered."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-walnut-lentil-taco-lettuce-cups",
+  "name": "Walnut lentil taco lettuce cups",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 20,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 265,
+   "carbs": 23.8,
+   "fiber": 10.3,
+   "protein": 10.7,
+   "fat": 16.0,
+   "net_carbs": 13.5
+  },
+  "ingredients": [
+   "300 g brown or green lentils, cooked",
+   "60 g walnuts",
+   "160 g lettuce leaves",
+   "150 g tomatoes",
+   "100 g avocado",
+   "100 g tomato salsa",
+   "8 g neutral cooking oil"
+  ],
+  "seasoning": "chili powder, cumin, smoked paprika, salt",
+  "steps": [
+   "Pulse walnuts and lentils briefly to a crumbly texture.",
+   "Toast with oil and spices 5 minutes.",
+   "Spoon into lettuce cups with tomato, avocado and salsa."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-zucchini-fritters",
+  "name": "Zucchini fritters",
+  "cuisine": "Western",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": true,
+  "meal": "Snack or side",
+  "minutes": 25,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 180,
+   "carbs": 13.8,
+   "fiber": 2.7,
+   "protein": 9.1,
+   "fat": 10.5,
+   "net_carbs": 11.1
+  },
+  "ingredients": [
+   "500 g zucchini",
+   "120 g eggs",
+   "50 g whole wheat flour (atta)",
+   "60 g feta",
+   "10 g fresh herbs (cilantro, parsley, mint, basil)",
+   "15 g neutral cooking oil"
+  ],
+  "seasoning": "garlic, black pepper, salt",
+  "steps": [
+   "Grate zucchini, salt it and squeeze out water after 10 minutes.",
+   "Mix with eggs, flour, feta and herbs.",
+   "Pan-fry spoonfuls in oil 3 minutes per side."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-cauliflower-steaks-with-chimichurri",
+  "name": "Cauliflower steaks with chimichurri",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 35,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 195,
+   "carbs": 24.3,
+   "fiber": 7.9,
+   "protein": 9.3,
+   "fat": 8.4,
+   "net_carbs": 16.4
+  },
+  "ingredients": [
+   "900 g cauliflower",
+   "30 g olive oil",
+   "30 g fresh herbs (cilantro, parsley, mint, basil)",
+   "200 g white beans, cooked",
+   "15 g lemon or lime juice"
+  ],
+  "seasoning": "garlic, red wine vinegar, chili flakes, salt",
+  "steps": [
+   "Slice cauliflower into thick steaks, brush with oil and roast at 220°C (425°F) for 25 minutes.",
+   "Blend herbs, garlic, vinegar, lemon, chili and remaining oil into chimichurri.",
+   "Serve steaks on warm beans topped with chimichurri."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "western-veggie-burrito-bowl",
+  "name": "Veggie burrito bowl",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 25,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 265,
+   "carbs": 41.9,
+   "fiber": 11.5,
+   "protein": 10.2,
+   "fat": 7.6,
+   "net_carbs": 30.4
+  },
+  "ingredients": [
+   "200 g brown rice, cooked",
+   "280 g black beans, cooked",
+   "200 g bell pepper",
+   "80 g corn kernels",
+   "120 g lettuce leaves",
+   "150 g tomato salsa",
+   "100 g avocado",
+   "10 g neutral cooking oil"
+  ],
+  "seasoning": "cumin, chili powder, lime, salt",
+  "steps": [
+   "Sauté peppers with spices.",
+   "Warm beans.",
+   "Build bowls with a small scoop of rice, lettuce, beans, peppers, corn, salsa and avocado."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-sheet-pan-tofu-and-brussels-sprouts",
+  "name": "Sheet-pan tofu and Brussels sprouts",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 35,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 282,
+   "carbs": 23.2,
+   "fiber": 8.1,
+   "protein": 22.3,
+   "fat": 14.1,
+   "net_carbs": 15.1
+  },
+  "ingredients": [
+   "400 g firm tofu",
+   "450 g Brussels sprouts",
+   "200 g sweet potato",
+   "20 g olive oil",
+   "20 g low-sodium soy sauce"
+  ],
+  "seasoning": "garlic powder, smoked paprika, black pepper",
+  "steps": [
+   "Toss cubed tofu, halved sprouts and small sweet potato cubes with oil, soy and spices.",
+   "Roast at 220°C (425°F) for 25 minutes, turning once."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-green-protein-smoothie",
+  "name": "Green protein smoothie",
+  "cuisine": "Western",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Breakfast",
+  "minutes": 5,
+  "servings": 1,
+  "per_serving": {
+   "kcal": 284,
+   "carbs": 26.9,
+   "fiber": 8.0,
+   "protein": 14.8,
+   "fat": 14.9,
+   "net_carbs": 18.9
+  },
+  "ingredients": [
+   "50 g spinach",
+   "250 g unsweetened soy milk",
+   "60 g banana",
+   "15 g unsweetened peanut butter",
+   "10 g chia seeds"
+  ],
+  "seasoning": "cinnamon, ice",
+  "steps": [
+   "Blend everything until smooth. Half a banana keeps carbs moderate."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-grilled-chicken-salad",
+  "name": "Grilled chicken salad",
+  "cuisine": "Western",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Salad",
+  "minutes": 25,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 302,
+   "carbs": 9.6,
+   "fiber": 4.6,
+   "protein": 30.5,
+   "fat": 16.3,
+   "net_carbs": 5.0
+  },
+  "ingredients": [
+   "250 g boneless skinless chicken breast",
+   "120 g mixed salad greens",
+   "120 g tomatoes",
+   "100 g cucumber",
+   "70 g avocado",
+   "15 g olive oil",
+   "15 g lemon or lime juice"
+  ],
+  "seasoning": "garlic, oregano, Dijon, salt, pepper",
+  "steps": [
+   "Season and grill chicken 6 minutes per side; rest and slice.",
+   "Toss greens and vegetables with oil, lemon and mustard.",
+   "Top with chicken and avocado."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-baked-salmon-with-asparagus",
+  "name": "Baked salmon with asparagus",
+  "cuisine": "Western",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 25,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 383,
+   "carbs": 5.4,
+   "fiber": 2.6,
+   "protein": 33.4,
+   "fat": 25.2,
+   "net_carbs": 2.8
+  },
+  "ingredients": [
+   "300 g salmon fillet",
+   "250 g asparagus",
+   "15 g lemon or lime juice",
+   "10 g olive oil"
+  ],
+  "seasoning": "garlic, dill, salt, pepper",
+  "steps": [
+   "Arrange salmon and asparagus on a tray; drizzle with oil, lemon and seasoning.",
+   "Bake at 200°C (400°F) for 12 to 15 minutes."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-turkey-and-bean-chili",
+  "name": "Turkey and bean chili",
+  "cuisine": "Western",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 45,
+  "servings": 6,
+  "per_serving": {
+   "kcal": 249,
+   "carbs": 21.8,
+   "fiber": 5.9,
+   "protein": 21.9,
+   "fat": 9.2,
+   "net_carbs": 15.9
+  },
+  "ingredients": [
+   "500 g 93% lean ground turkey",
+   "300 g kidney beans (rajma), cooked",
+   "500 g canned crushed tomatoes",
+   "150 g onion",
+   "200 g bell pepper",
+   "10 g olive oil"
+  ],
+  "seasoning": "garlic, chili powder, cumin, oregano, salt",
+  "steps": [
+   "Brown turkey with onion and pepper.",
+   "Add spices, tomatoes, beans and 200 ml water.",
+   "Simmer 30 minutes."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "western-chicken-fajita-bowl",
+  "name": "Chicken fajita bowl",
+  "cuisine": "Western",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 25,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 335,
+   "carbs": 25.7,
+   "fiber": 9.4,
+   "protein": 35.4,
+   "fat": 10.8,
+   "net_carbs": 16.3
+  },
+  "ingredients": [
+   "500 g boneless skinless chicken breast",
+   "300 g bell pepper",
+   "150 g onion",
+   "400 g riced cauliflower",
+   "150 g black beans, cooked",
+   "120 g tomato salsa",
+   "80 g avocado",
+   "15 g neutral cooking oil"
+  ],
+  "seasoning": "fajita seasoning, lime",
+  "steps": [
+   "Sear sliced chicken with fajita seasoning; add peppers and onion.",
+   "Sauté cauliflower rice with lime.",
+   "Serve with beans, salsa and avocado."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-turkey-burgers-in-lettuce",
+  "name": "Turkey burgers in lettuce",
+  "cuisine": "Western",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 25,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 256,
+   "carbs": 5.5,
+   "fiber": 2.7,
+   "protein": 24.7,
+   "fat": 15.6,
+   "net_carbs": 2.8
+  },
+  "ingredients": [
+   "500 g 93% lean ground turkey",
+   "60 g onion",
+   "120 g lettuce leaves",
+   "120 g tomatoes",
+   "80 g avocado",
+   "15 g Dijon mustard",
+   "8 g neutral cooking oil"
+  ],
+  "seasoning": "garlic powder, Worcestershire, salt, pepper",
+  "steps": [
+   "Mix turkey with grated onion and seasoning; shape 4 patties.",
+   "Cook 5 minutes per side to 74°C (165°F).",
+   "Wrap in lettuce with tomato, avocado and mustard."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-sheet-pan-chicken-and-vegetables",
+  "name": "Sheet-pan chicken and vegetables",
+  "cuisine": "Western",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 40,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 321,
+   "carbs": 21.5,
+   "fiber": 5.1,
+   "protein": 28.4,
+   "fat": 14.3,
+   "net_carbs": 16.4
+  },
+  "ingredients": [
+   "500 g boneless skinless chicken thigh",
+   "300 g broccoli",
+   "200 g bell pepper",
+   "150 g onion",
+   "200 g sweet potato",
+   "20 g olive oil"
+  ],
+  "seasoning": "paprika, garlic powder, thyme, salt",
+  "steps": [
+   "Toss chicken and chopped vegetables with oil and spices.",
+   "Roast at 220°C (425°F) for 30 minutes."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-shrimp-scampi-with-zucchini-noodles",
+  "name": "Shrimp scampi with zucchini noodles",
+  "cuisine": "Western",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 20,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 282,
+   "carbs": 8.7,
+   "fiber": 2.5,
+   "protein": 35.9,
+   "fat": 12.5,
+   "net_carbs": 6.2
+  },
+  "ingredients": [
+   "300 g raw shrimp, peeled",
+   "500 g zucchini",
+   "10 g butter",
+   "10 g olive oil",
+   "20 g lemon or lime juice",
+   "15 g parmesan, grated"
+  ],
+  "seasoning": "garlic, chili flakes, parsley, salt",
+  "steps": [
+   "Sauté garlic and chili in butter and oil; add shrimp for 3 minutes.",
+   "Add lemon juice and zucchini noodles; toss 1 minute.",
+   "Finish with parsley and parmesan."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-tuna-salad-lettuce-wraps",
+  "name": "Tuna salad lettuce wraps",
+  "cuisine": "Western",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 10,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 164,
+   "carbs": 6.2,
+   "fiber": 2.3,
+   "protein": 31.0,
+   "fat": 1.4,
+   "net_carbs": 3.9
+  },
+  "ingredients": [
+   "200 g canned tuna in water, drained",
+   "80 g plain nonfat Greek yogurt",
+   "60 g celery",
+   "100 g lettuce leaves",
+   "100 g tomatoes",
+   "8 g Dijon mustard"
+  ],
+  "seasoning": "lemon, dill, black pepper",
+  "steps": [
+   "Mix tuna with yogurt, mustard, chopped celery, lemon and dill.",
+   "Spoon into lettuce leaves with tomato."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "western-chicken-vegetable-soup",
+  "name": "Chicken vegetable soup",
+  "cuisine": "Western",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Soup",
+  "minutes": 40,
+  "servings": 5,
+  "per_serving": {
+   "kcal": 166,
+   "carbs": 9.1,
+   "fiber": 2.4,
+   "protein": 22.2,
+   "fat": 4.9,
+   "net_carbs": 6.7
+  },
+  "ingredients": [
+   "400 g boneless skinless chicken breast",
+   "150 g carrot",
+   "120 g celery",
+   "120 g onion",
+   "150 g green beans",
+   "1500 g low-sodium chicken broth",
+   "10 g olive oil"
+  ],
+  "seasoning": "garlic, thyme, bay leaf, salt",
+  "steps": [
+   "Sauté onion, carrot and celery.",
+   "Add broth, herbs and chicken; simmer 20 minutes.",
+   "Shred chicken, add green beans and cook 5 minutes."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-herb-roast-chicken-with-cauliflower-mash",
+  "name": "Herb roast chicken with cauliflower mash",
+  "cuisine": "Western",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 50,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 335,
+   "carbs": 14.7,
+   "fiber": 5.5,
+   "protein": 34.7,
+   "fat": 16.5,
+   "net_carbs": 9.2
+  },
+  "ingredients": [
+   "600 g boneless skinless chicken thigh",
+   "700 g cauliflower",
+   "60 g 2% milk",
+   "20 g olive oil",
+   "300 g green beans"
+  ],
+  "seasoning": "rosemary, thyme, garlic, lemon, salt",
+  "steps": [
+   "Rub chicken with oil, herbs and garlic; roast at 210°C (410°F) for 35 minutes.",
+   "Steam cauliflower and mash with milk and a little oil.",
+   "Serve with steamed green beans."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-cod-en-papillote-with-vegetables",
+  "name": "Cod en papillote with vegetables",
+  "cuisine": "Western",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 25,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 203,
+   "carbs": 5.6,
+   "fiber": 1.8,
+   "protein": 28.2,
+   "fat": 7.5,
+   "net_carbs": 3.8
+  },
+  "ingredients": [
+   "300 g white fish fillet (cod, tilapia)",
+   "150 g zucchini",
+   "120 g tomatoes",
+   "20 g olives",
+   "10 g olive oil",
+   "10 g lemon or lime juice"
+  ],
+  "seasoning": "garlic, thyme, salt",
+  "steps": [
+   "Place each fillet on parchment with sliced vegetables and olives.",
+   "Drizzle with oil and lemon, fold into a sealed packet.",
+   "Bake at 200°C (400°F) for 15 minutes."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "western-steak-with-garlic-green-beans",
+  "name": "Steak with garlic green beans",
+  "cuisine": "Western",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 25,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 329,
+   "carbs": 13.0,
+   "fiber": 4.8,
+   "protein": 36.5,
+   "fat": 15.5,
+   "net_carbs": 8.2
+  },
+  "ingredients": [
+   "300 g lean beef sirloin",
+   "300 g green beans",
+   "150 g mushrooms",
+   "12 g olive oil"
+  ],
+  "seasoning": "garlic, rosemary, salt, pepper",
+  "steps": [
+   "Season steak and sear 3 to 4 minutes per side; rest.",
+   "Sauté green beans and mushrooms with garlic in the same pan."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-chicken-burrito-bowl-with-cauliflower-rice",
+  "name": "Chicken burrito bowl with cauliflower rice",
+  "cuisine": "Western",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 308,
+   "carbs": 24.3,
+   "fiber": 9.2,
+   "protein": 33.3,
+   "fat": 9.3,
+   "net_carbs": 15.1
+  },
+  "ingredients": [
+   "450 g boneless skinless chicken breast",
+   "400 g riced cauliflower",
+   "200 g black beans, cooked",
+   "60 g corn kernels",
+   "120 g tomato salsa",
+   "100 g lettuce leaves",
+   "80 g avocado",
+   "10 g neutral cooking oil"
+  ],
+  "seasoning": "cumin, chili powder, lime, salt",
+  "steps": [
+   "Season and grill chicken; slice.",
+   "Sauté cauliflower rice with lime and cilantro.",
+   "Assemble with beans, corn, lettuce, salsa and avocado."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-fish-tacos-with-cabbage-slaw",
+  "name": "Fish tacos with cabbage slaw",
+  "cuisine": "Western",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 25,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 281,
+   "carbs": 28.0,
+   "fiber": 5.8,
+   "protein": 26.0,
+   "fat": 7.8,
+   "net_carbs": 22.2
+  },
+  "ingredients": [
+   "450 g white fish fillet (cod, tilapia)",
+   "200 g corn tortilla",
+   "200 g cabbage",
+   "80 g plain nonfat Greek yogurt",
+   "20 g lemon or lime juice",
+   "80 g avocado",
+   "10 g neutral cooking oil"
+  ],
+  "seasoning": "chili powder, cumin, garlic powder, salt",
+  "steps": [
+   "Season fish and pan-sear 3 minutes per side; flake.",
+   "Toss cabbage with yogurt and lime.",
+   "Fill tortillas with fish, slaw and avocado. Two tacos per serving."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-chicken-cacciatore",
+  "name": "Chicken cacciatore",
+  "cuisine": "Western",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 50,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 308,
+   "carbs": 15.2,
+   "fiber": 4.2,
+   "protein": 31.1,
+   "fat": 14.8,
+   "net_carbs": 11.0
+  },
+  "ingredients": [
+   "550 g boneless skinless chicken thigh",
+   "400 g canned crushed tomatoes",
+   "200 g bell pepper",
+   "200 g mushrooms",
+   "120 g onion",
+   "30 g olives",
+   "15 g olive oil"
+  ],
+  "seasoning": "garlic, rosemary, oregano, salt",
+  "steps": [
+   "Brown chicken in oil; set aside.",
+   "Sauté onion, peppers and mushrooms; add tomatoes and herbs.",
+   "Return chicken, cover and simmer 30 minutes."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-turkey-meatballs-with-zucchini-noodles",
+  "name": "Turkey meatballs with zucchini noodles",
+  "cuisine": "Western",
+  "diet": "Non-vegetarian",
+  "contains_egg": true,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 35,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 312,
+   "carbs": 13.0,
+   "fiber": 3.6,
+   "protein": 30.8,
+   "fat": 16.4,
+   "net_carbs": 9.4
+  },
+  "ingredients": [
+   "500 g 93% lean ground turkey",
+   "60 g eggs",
+   "20 g parmesan, grated",
+   "400 g canned crushed tomatoes",
+   "700 g zucchini",
+   "10 g olive oil"
+  ],
+  "seasoning": "garlic, basil, oregano, salt",
+  "steps": [
+   "Mix turkey, egg, parmesan and herbs; roll into 16 balls and bake at 200°C (400°F) for 18 minutes.",
+   "Simmer meatballs in tomato sauce 10 minutes.",
+   "Serve over lightly sautéed zucchini noodles."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-salmon-cakes-with-greens",
+  "name": "Salmon cakes with greens",
+  "cuisine": "Western",
+  "diet": "Non-vegetarian",
+  "contains_egg": true,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 323,
+   "carbs": 9.8,
+   "fiber": 1.4,
+   "protein": 26.2,
+   "fat": 19.3,
+   "net_carbs": 8.4
+  },
+  "ingredients": [
+   "400 g salmon fillet",
+   "60 g eggs",
+   "40 g whole wheat panko",
+   "30 g spring onions",
+   "80 g plain nonfat Greek yogurt",
+   "150 g mixed salad greens",
+   "15 g olive oil"
+  ],
+  "seasoning": "Dijon, lemon, dill, salt",
+  "steps": [
+   "Finely chop cooked or raw salmon; mix with egg, panko, scallion and seasoning.",
+   "Shape 8 cakes and pan-fry 3 minutes per side.",
+   "Serve on greens with lemon-dill yogurt."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "western-chicken-cobb-salad",
+  "name": "Chicken Cobb salad",
+  "cuisine": "Western",
+  "diet": "Non-vegetarian",
+  "contains_egg": true,
+  "contains_dairy": true,
+  "meal": "Salad",
+  "minutes": 20,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 384,
+   "carbs": 8.7,
+   "fiber": 5.0,
+   "protein": 35.8,
+   "fat": 23.1,
+   "net_carbs": 3.7
+  },
+  "ingredients": [
+   "220 g boneless skinless chicken breast",
+   "100 g eggs",
+   "80 g avocado",
+   "120 g tomatoes",
+   "150 g lettuce leaves",
+   "20 g cheddar, grated",
+   "12 g olive oil"
+  ],
+  "seasoning": "red wine vinegar, Dijon, salt, pepper",
+  "steps": [
+   "Grill and slice chicken; boil eggs and quarter them.",
+   "Arrange lettuce with rows of chicken, egg, tomato, avocado and cheese.",
+   "Drizzle with vinaigrette."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-tofu-and-vegetable-stir-fry",
+  "name": "Tofu and vegetable stir-fry",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 20,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 275,
+   "carbs": 17.1,
+   "fiber": 6.8,
+   "protein": 21.8,
+   "fat": 16.0,
+   "net_carbs": 10.3
+  },
+  "ingredients": [
+   "300 g firm tofu",
+   "200 g broccoli",
+   "120 g snow peas",
+   "80 g carrot",
+   "120 g bell pepper",
+   "25 g low-sodium soy sauce",
+   "8 g toasted sesame oil",
+   "12 g neutral cooking oil",
+   "10 g ginger",
+   "8 g garlic"
+  ],
+  "seasoning": "chili flakes, rice vinegar",
+  "steps": [
+   "Press and cube tofu; pan-fry in oil until golden. Set aside.",
+   "Stir-fry vegetables with ginger and garlic for 4 minutes.",
+   "Return tofu, add soy sauce, vinegar and sesame oil; toss 1 minute."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-mapo-tofu-vegan",
+  "name": "Mapo tofu (vegan)",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 25,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 151,
+   "carbs": 10.0,
+   "fiber": 1.5,
+   "protein": 10.4,
+   "fat": 8.4,
+   "net_carbs": 8.5
+  },
+  "ingredients": [
+   "450 g silken tofu",
+   "200 g mushrooms",
+   "20 g chili garlic paste",
+   "20 g low-sodium soy sauce",
+   "10 g ginger",
+   "10 g garlic",
+   "30 g spring onions",
+   "12 g neutral cooking oil"
+  ],
+  "seasoning": "Sichuan peppercorns, doubanjiang, cornstarch",
+  "steps": [
+   "Finely chop mushrooms and fry in oil until browned, like mince.",
+   "Add ginger, garlic, chili paste and peppercorns; fry 1 minute.",
+   "Add 200 ml water and soy sauce, slide in tofu cubes and simmer 5 minutes; thicken lightly and add scallions."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "asian-edamame-and-cucumber-salad",
+  "name": "Edamame and cucumber salad",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Salad",
+  "minutes": 10,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 202,
+   "carbs": 16.6,
+   "fiber": 7.1,
+   "protein": 14.0,
+   "fat": 10.4,
+   "net_carbs": 9.5
+  },
+  "ingredients": [
+   "200 g edamame, shelled",
+   "200 g cucumber",
+   "60 g carrot",
+   "8 g sesame seeds",
+   "10 g low-sodium soy sauce",
+   "6 g toasted sesame oil",
+   "15 g vinegar"
+  ],
+  "seasoning": "chili flakes, ginger",
+  "steps": [
+   "Thaw or briefly boil edamame and cool.",
+   "Toss with sliced cucumber and shredded carrot.",
+   "Dress with soy sauce, vinegar, sesame oil and ginger; top with sesame seeds."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-miso-soup-with-tofu-and-wakame",
+  "name": "Miso soup with tofu and wakame",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Soup",
+  "minutes": 10,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 80,
+   "carbs": 8.3,
+   "fiber": 1.4,
+   "protein": 6.5,
+   "fat": 2.9,
+   "net_carbs": 6.9
+  },
+  "ingredients": [
+   "200 g silken tofu",
+   "40 g wakame seaweed, rehydrated",
+   "45 g miso paste",
+   "20 g spring onions",
+   "80 g mushrooms"
+  ],
+  "seasoning": "kombu or vegetable dashi",
+  "steps": [
+   "Heat 900 ml dashi with sliced mushrooms until just simmering.",
+   "Add tofu cubes and wakame for 2 minutes.",
+   "Turn off heat and whisk in miso; top with scallions."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-soba-noodle-salad-with-edamame",
+  "name": "Soba noodle salad with edamame",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Salad",
+  "minutes": 20,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 228,
+   "carbs": 32.4,
+   "fiber": 4.4,
+   "protein": 13.1,
+   "fat": 6.9,
+   "net_carbs": 28.0
+  },
+  "ingredients": [
+   "300 g soba noodles, cooked",
+   "150 g edamame, shelled",
+   "150 g cucumber",
+   "80 g carrot",
+   "120 g napa cabbage",
+   "20 g low-sodium soy sauce",
+   "8 g toasted sesame oil",
+   "15 g vinegar",
+   "8 g sesame seeds"
+  ],
+  "seasoning": "ginger, chili",
+  "steps": [
+   "Cook soba, rinse under cold water and drain well.",
+   "Toss with edamame and shredded vegetables.",
+   "Dress with soy, vinegar, sesame oil and ginger; top with sesame."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-cauliflower-fried-rice",
+  "name": "Cauliflower fried rice",
+  "cuisine": "Asian",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 20,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 189,
+   "carbs": 17.0,
+   "fiber": 5.8,
+   "protein": 10.8,
+   "fat": 9.9,
+   "net_carbs": 11.2
+  },
+  "ingredients": [
+   "500 g riced cauliflower",
+   "120 g eggs",
+   "80 g green peas",
+   "80 g carrot",
+   "30 g spring onions",
+   "20 g low-sodium soy sauce",
+   "6 g toasted sesame oil",
+   "10 g neutral cooking oil",
+   "8 g garlic"
+  ],
+  "seasoning": "white pepper",
+  "steps": [
+   "Scramble eggs in a hot wok; set aside.",
+   "Stir-fry garlic, carrot and peas 3 minutes.",
+   "Add cauliflower rice and stir-fry 5 minutes; return eggs, add soy sauce, sesame oil and scallions."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "asian-kimchi-tofu-stew",
+  "name": "Kimchi tofu stew",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Soup",
+  "minutes": 25,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 215,
+   "carbs": 13.2,
+   "fiber": 4.5,
+   "protein": 20.4,
+   "fat": 11.2,
+   "net_carbs": 8.7
+  },
+  "ingredients": [
+   "300 g firm tofu",
+   "200 g kimchi",
+   "120 g mushrooms",
+   "80 g onion",
+   "15 g gochujang",
+   "20 g spring onions",
+   "6 g toasted sesame oil",
+   "700 g low-sodium vegetable broth"
+  ],
+  "seasoning": "garlic, gochugaru",
+  "steps": [
+   "Sauté kimchi and onion in sesame oil 3 minutes.",
+   "Add broth, gochujang and mushrooms; simmer 10 minutes.",
+   "Add tofu slices, simmer 5 minutes and top with scallions."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-bibimbap-with-half-cauliflower-rice",
+  "name": "Bibimbap with half cauliflower rice",
+  "cuisine": "Asian",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 277,
+   "carbs": 33.6,
+   "fiber": 5.8,
+   "protein": 15.2,
+   "fat": 10.2,
+   "net_carbs": 27.8
+  },
+  "ingredients": [
+   "300 g brown rice, cooked",
+   "300 g riced cauliflower",
+   "200 g spinach",
+   "120 g carrot",
+   "150 g mung bean sprouts",
+   "150 g mushrooms",
+   "240 g eggs",
+   "20 g gochujang",
+   "12 g toasted sesame oil"
+  ],
+  "seasoning": "garlic, soy sauce, sesame seeds",
+  "steps": [
+   "Separately sauté or blanch spinach, carrot, sprouts and mushrooms with sesame oil and garlic.",
+   "Warm rice mixed with sautéed cauliflower rice.",
+   "Top bowls with vegetables, a fried egg and a little gochujang."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-japchae-with-extra-vegetables",
+  "name": "Japchae with extra vegetables",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 148,
+   "carbs": 27.1,
+   "fiber": 3.4,
+   "protein": 4.0,
+   "fat": 3.5,
+   "net_carbs": 23.7
+  },
+  "ingredients": [
+   "80 g sweet potato glass noodles, dry",
+   "200 g spinach",
+   "100 g carrot",
+   "120 g bell pepper",
+   "150 g mushrooms",
+   "100 g onion",
+   "25 g low-sodium soy sauce",
+   "12 g toasted sesame oil"
+  ],
+  "seasoning": "garlic, sesame seeds, black pepper",
+  "steps": [
+   "Cook noodles 6 minutes, rinse and cut shorter.",
+   "Stir-fry each vegetable briefly.",
+   "Toss noodles and vegetables with soy sauce, sesame oil and garlic. The vegetables outweigh the noodles."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "asian-thai-green-curry-with-tofu",
+  "name": "Thai green curry with tofu",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 261,
+   "carbs": 14.2,
+   "fiber": 5.6,
+   "protein": 17.5,
+   "fat": 17.3,
+   "net_carbs": 8.6
+  },
+  "ingredients": [
+   "350 g firm tofu",
+   "400 g light coconut milk",
+   "40 g Thai curry paste (vegan)",
+   "200 g eggplant",
+   "150 g green beans",
+   "120 g bell pepper",
+   "10 g neutral cooking oil",
+   "10 g fresh herbs (cilantro, parsley, mint, basil)"
+  ],
+  "seasoning": "lime leaves, Thai basil, soy sauce",
+  "steps": [
+   "Fry curry paste in oil 1 minute.",
+   "Add coconut milk and lime leaves; bring to a simmer.",
+   "Add vegetables and tofu; cook 10 minutes and finish with basil and soy sauce."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-thai-red-curry-vegetables",
+  "name": "Thai red curry vegetables",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 197,
+   "carbs": 21.5,
+   "fiber": 5.8,
+   "protein": 6.3,
+   "fat": 10.8,
+   "net_carbs": 15.7
+  },
+  "ingredients": [
+   "400 g light coconut milk",
+   "40 g Thai curry paste (vegan)",
+   "250 g cauliflower",
+   "200 g zucchini",
+   "150 g bell pepper",
+   "150 g chickpeas, cooked",
+   "10 g neutral cooking oil"
+  ],
+  "seasoning": "lime, Thai basil, soy sauce",
+  "steps": [
+   "Fry curry paste, add coconut milk and simmer.",
+   "Add vegetables and chickpeas; cook 12 minutes.",
+   "Finish with lime and basil."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "asian-tom-yum-soup-with-tofu",
+  "name": "Tom yum soup with tofu",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Soup",
+  "minutes": 25,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 172,
+   "carbs": 12.5,
+   "fiber": 3.7,
+   "protein": 17.9,
+   "fat": 7.6,
+   "net_carbs": 8.8
+  },
+  "ingredients": [
+   "250 g firm tofu",
+   "200 g mushrooms",
+   "150 g tomatoes",
+   "60 g onion",
+   "30 g lemon or lime juice",
+   "15 g chili garlic paste",
+   "900 g low-sodium vegetable broth"
+  ],
+  "seasoning": "lemongrass, galangal, lime leaves, soy sauce",
+  "steps": [
+   "Simmer broth with lemongrass, galangal and lime leaves 10 minutes.",
+   "Add mushrooms, tomato, onion and tofu; cook 5 minutes.",
+   "Season with chili paste, lime juice and soy sauce."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-vietnamese-tofu-summer-rolls",
+  "name": "Vietnamese tofu summer rolls",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Snack or side",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 191,
+   "carbs": 20.5,
+   "fiber": 3.3,
+   "protein": 11.8,
+   "fat": 8.4,
+   "net_carbs": 17.2
+  },
+  "ingredients": [
+   "64 g rice paper wrappers",
+   "200 g firm tofu",
+   "100 g lettuce leaves",
+   "120 g cucumber",
+   "100 g carrot",
+   "20 g fresh herbs (cilantro, parsley, mint, basil)",
+   "30 g unsweetened peanut butter",
+   "15 g low-sodium soy sauce"
+  ],
+  "seasoning": "lime, chili, garlic",
+  "steps": [
+   "Slice and pan-sear tofu.",
+   "Dip rice paper in warm water and fill with lettuce, vegetables, herbs and tofu; roll tightly.",
+   "Whisk peanut butter, soy, lime and water into a dipping sauce. Two rolls per serving."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-zucchini-noodle-vegetable-pho",
+  "name": "Zucchini noodle vegetable pho",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Soup",
+  "minutes": 35,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 195,
+   "carbs": 20.5,
+   "fiber": 5.7,
+   "protein": 18.8,
+   "fat": 6.8,
+   "net_carbs": 14.8
+  },
+  "ingredients": [
+   "450 g zucchini",
+   "200 g firm tofu",
+   "150 g mushrooms",
+   "200 g bok choy",
+   "100 g mung bean sprouts",
+   "100 g onion",
+   "20 g ginger",
+   "20 g low-sodium soy sauce",
+   "20 g fresh herbs (cilantro, parsley, mint, basil)",
+   "1200 g low-sodium vegetable broth"
+  ],
+  "seasoning": "star anise, cinnamon, cloves, lime, chili",
+  "steps": [
+   "Char onion and ginger, then simmer in broth with spices 20 minutes; strain.",
+   "Add mushrooms, tofu and bok choy for 3 minutes.",
+   "Pour over raw zucchini noodles; top with sprouts, herbs and lime."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-gado-gado",
+  "name": "Gado-gado",
+  "cuisine": "Asian",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": false,
+  "meal": "Salad",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 259,
+   "carbs": 19.7,
+   "fiber": 5.8,
+   "protein": 19.3,
+   "fat": 13.7,
+   "net_carbs": 13.9
+  },
+  "ingredients": [
+   "200 g cabbage",
+   "150 g green beans",
+   "150 g mung bean sprouts",
+   "150 g potato",
+   "200 g firm tofu",
+   "120 g eggs",
+   "120 g cucumber",
+   "50 g unsweetened peanut butter",
+   "15 g low-sodium soy sauce"
+  ],
+  "seasoning": "garlic, chili, lime, tamarind",
+  "steps": [
+   "Blanch cabbage, beans and sprouts; boil potato and eggs.",
+   "Pan-fry tofu.",
+   "Whisk peanut butter, soy, lime, chili and warm water into sauce; pour over the arranged vegetables."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-tempeh-satay-with-cucumber-salad",
+  "name": "Tempeh satay with cucumber salad",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 318,
+   "carbs": 14.1,
+   "fiber": 1.3,
+   "protein": 24.5,
+   "fat": 21.0,
+   "net_carbs": 12.8
+  },
+  "ingredients": [
+   "400 g tempeh",
+   "50 g unsweetened peanut butter",
+   "20 g low-sodium soy sauce",
+   "80 g light coconut milk",
+   "250 g cucumber",
+   "40 g onion",
+   "10 g neutral cooking oil"
+  ],
+  "seasoning": "turmeric, coriander, garlic, lime, chili",
+  "steps": [
+   "Cut tempeh into strips and marinate in soy, turmeric, coriander and garlic.",
+   "Grill or pan-fry until browned.",
+   "Serve with peanut-coconut sauce and a quick cucumber and onion salad."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-garlic-bok-choy",
+  "name": "Garlic bok choy",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Snack or side",
+  "minutes": 10,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 60,
+   "carbs": 5.5,
+   "fiber": 1.8,
+   "protein": 3.1,
+   "fat": 3.7,
+   "net_carbs": 3.7
+  },
+  "ingredients": [
+   "500 g bok choy",
+   "15 g garlic",
+   "10 g neutral cooking oil",
+   "10 g low-sodium soy sauce"
+  ],
+  "seasoning": "white pepper",
+  "steps": [
+   "Halve bok choy.",
+   "Sizzle garlic in oil, add bok choy and a splash of water.",
+   "Cover 2 minutes, then season with soy sauce."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-sichuan-dry-fried-green-beans",
+  "name": "Sichuan dry-fried green beans",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Snack or side",
+  "minutes": 15,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 100,
+   "carbs": 12.2,
+   "fiber": 4.3,
+   "protein": 3.4,
+   "fat": 5.4,
+   "net_carbs": 7.9
+  },
+  "ingredients": [
+   "450 g green beans",
+   "10 g garlic",
+   "10 g chili garlic paste",
+   "15 g low-sodium soy sauce",
+   "15 g neutral cooking oil"
+  ],
+  "seasoning": "Sichuan peppercorns, dried chilies",
+  "steps": [
+   "Fry beans in oil on high heat until blistered.",
+   "Add garlic, chilies and peppercorns for 1 minute.",
+   "Toss with chili paste and soy sauce."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-eggplant-in-garlic-sauce",
+  "name": "Eggplant in garlic sauce",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 25,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 224,
+   "carbs": 17.1,
+   "fiber": 8.0,
+   "protein": 14.8,
+   "fat": 13.0,
+   "net_carbs": 9.1
+  },
+  "ingredients": [
+   "600 g eggplant",
+   "200 g firm tofu",
+   "15 g garlic",
+   "10 g ginger",
+   "25 g low-sodium soy sauce",
+   "10 g chili garlic paste",
+   "20 g neutral cooking oil",
+   "20 g spring onions"
+  ],
+  "seasoning": "rice vinegar, cornstarch",
+  "steps": [
+   "Cut eggplant into batons and steam 8 minutes.",
+   "Fry garlic, ginger and chili paste; add tofu and eggplant.",
+   "Add soy sauce, vinegar and a little water; thicken and add scallions."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "asian-hot-and-sour-soup",
+  "name": "Hot and sour soup",
+  "cuisine": "Asian",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": false,
+  "meal": "Soup",
+  "minutes": 25,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 152,
+   "carbs": 8.8,
+   "fiber": 2.7,
+   "protein": 15.9,
+   "fat": 7.1,
+   "net_carbs": 6.1
+  },
+  "ingredients": [
+   "250 g firm tofu",
+   "200 g mushrooms",
+   "60 g carrot",
+   "100 g bok choy",
+   "60 g eggs",
+   "25 g low-sodium soy sauce",
+   "30 g vinegar",
+   "1200 g low-sodium vegetable broth"
+  ],
+  "seasoning": "white pepper, chili oil, cornstarch",
+  "steps": [
+   "Simmer broth with sliced mushrooms and carrot 5 minutes.",
+   "Add tofu strips and bok choy; season with soy, vinegar and pepper.",
+   "Thicken lightly, then drizzle in beaten egg while stirring."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-japanese-steamed-egg-custard",
+  "name": "Japanese steamed egg custard",
+  "cuisine": "Asian",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": false,
+  "meal": "Snack or side",
+  "minutes": 20,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 93,
+   "carbs": 1.6,
+   "fiber": 0.4,
+   "protein": 8.5,
+   "fat": 5.8,
+   "net_carbs": 1.2
+  },
+  "ingredients": [
+   "120 g eggs",
+   "40 g mushrooms",
+   "10 g spring onions",
+   "5 g low-sodium soy sauce"
+  ],
+  "seasoning": "kombu dashi, salt",
+  "steps": [
+   "Whisk eggs with 240 ml cool dashi and soy; strain.",
+   "Pour into cups over sliced mushrooms.",
+   "Cover and steam on low 12 minutes until just set."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-tamagoyaki",
+  "name": "Tamagoyaki",
+  "cuisine": "Asian",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": false,
+  "meal": "Breakfast",
+  "minutes": 15,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 154,
+   "carbs": 1.1,
+   "fiber": 0.1,
+   "protein": 11.6,
+   "fat": 11.1,
+   "net_carbs": 1.0
+  },
+  "ingredients": [
+   "180 g eggs",
+   "10 g spring onions",
+   "5 g neutral cooking oil",
+   "5 g low-sodium soy sauce"
+  ],
+  "seasoning": "kombu dashi, salt",
+  "steps": [
+   "Beat eggs with soy sauce and a little dashi.",
+   "Cook thin layers in a lightly oiled pan, rolling each layer over the last.",
+   "Rest and slice."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-baked-agedashi-tofu",
+  "name": "Baked agedashi tofu",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 236,
+   "carbs": 6.6,
+   "fiber": 4.1,
+   "protein": 24.0,
+   "fat": 15.0,
+   "net_carbs": 2.5
+  },
+  "ingredients": [
+   "400 g firm tofu",
+   "150 g daikon radish",
+   "20 g low-sodium soy sauce",
+   "20 g spring onions",
+   "10 g neutral cooking oil"
+  ],
+  "seasoning": "kombu dashi, potato starch, ginger",
+  "steps": [
+   "Cube tofu, dust lightly with starch, brush with oil and bake at 220°C (425°F) for 20 minutes.",
+   "Warm dashi with soy sauce.",
+   "Pour broth over tofu; top with grated daikon, ginger and scallions."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "asian-korean-spinach-namul",
+  "name": "Korean spinach namul",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Snack or side",
+  "minutes": 10,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 73,
+   "carbs": 6.5,
+   "fiber": 3.6,
+   "protein": 5.0,
+   "fat": 4.3,
+   "net_carbs": 2.9
+  },
+  "ingredients": [
+   "450 g spinach",
+   "8 g toasted sesame oil",
+   "6 g sesame seeds",
+   "5 g garlic",
+   "8 g low-sodium soy sauce"
+  ],
+  "seasoning": "salt",
+  "steps": [
+   "Blanch spinach 30 seconds, cool and squeeze dry.",
+   "Toss with garlic, soy sauce, sesame oil and seeds."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-cucumber-sunomono",
+  "name": "Cucumber sunomono",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Snack or side",
+  "minutes": 10,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 44,
+   "carbs": 6.9,
+   "fiber": 1.1,
+   "protein": 1.8,
+   "fat": 1.5,
+   "net_carbs": 5.8
+  },
+  "ingredients": [
+   "300 g cucumber",
+   "20 g wakame seaweed, rehydrated",
+   "30 g vinegar",
+   "5 g sesame seeds"
+  ],
+  "seasoning": "salt, a pinch of stevia (optional)",
+  "steps": [
+   "Slice cucumber thin, salt and squeeze after 5 minutes.",
+   "Toss with wakame, vinegar and sesame."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-sesame-seaweed-salad",
+  "name": "Sesame seaweed salad",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Salad",
+  "minutes": 10,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 92,
+   "carbs": 9.3,
+   "fiber": 1.2,
+   "protein": 3.4,
+   "fat": 5.5,
+   "net_carbs": 8.1
+  },
+  "ingredients": [
+   "120 g wakame seaweed, rehydrated",
+   "150 g cucumber",
+   "8 g sesame seeds",
+   "6 g toasted sesame oil",
+   "10 g low-sodium soy sauce",
+   "15 g vinegar"
+  ],
+  "seasoning": "chili flakes, ginger",
+  "steps": [
+   "Rehydrate wakame 5 minutes and drain.",
+   "Toss with cucumber and the dressing; top with sesame."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-shirataki-noodle-stir-fry",
+  "name": "Shirataki noodle stir-fry",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 20,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 289,
+   "carbs": 18.3,
+   "fiber": 11.1,
+   "protein": 22.7,
+   "fat": 17.3,
+   "net_carbs": 7.2
+  },
+  "ingredients": [
+   "400 g shirataki noodles, drained",
+   "200 g firm tofu",
+   "200 g bok choy",
+   "150 g mushrooms",
+   "60 g carrot",
+   "25 g low-sodium soy sauce",
+   "8 g toasted sesame oil",
+   "8 g neutral cooking oil",
+   "8 g garlic"
+  ],
+  "seasoning": "ginger, chili",
+  "steps": [
+   "Rinse shirataki well and dry-fry 3 minutes.",
+   "Stir-fry tofu and vegetables with garlic and ginger.",
+   "Add noodles, soy sauce and sesame oil; toss 2 minutes."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-tofu-larb-lettuce-cups",
+  "name": "Tofu larb lettuce cups",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 20,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 220,
+   "carbs": 9.2,
+   "fiber": 4.5,
+   "protein": 22.0,
+   "fat": 13.1,
+   "net_carbs": 4.7
+  },
+  "ingredients": [
+   "350 g firm tofu",
+   "150 g lettuce leaves",
+   "120 g cucumber",
+   "50 g onion",
+   "25 g fresh herbs (cilantro, parsley, mint, basil)",
+   "30 g lemon or lime juice",
+   "20 g low-sodium soy sauce",
+   "8 g neutral cooking oil"
+  ],
+  "seasoning": "chili flakes, toasted rice powder",
+  "steps": [
+   "Crumble tofu and fry until golden.",
+   "Toss with lime juice, soy sauce, chili, shallot and herbs.",
+   "Spoon into lettuce cups with cucumber."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "asian-green-papaya-salad-vegan",
+  "name": "Green papaya salad (vegan)",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Salad",
+  "minutes": 15,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 154,
+   "carbs": 24.8,
+   "fiber": 5.2,
+   "protein": 5.3,
+   "fat": 5.6,
+   "net_carbs": 19.6
+  },
+  "ingredients": [
+   "300 g green papaya, shredded",
+   "100 g tomatoes",
+   "80 g green beans",
+   "20 g roasted peanuts",
+   "30 g lemon or lime juice",
+   "15 g low-sodium soy sauce",
+   "5 g garlic"
+  ],
+  "seasoning": "Thai chili, a pinch of sugar substitute",
+  "steps": [
+   "Lightly pound garlic, chili and beans.",
+   "Add shredded papaya and tomato; bruise gently.",
+   "Dress with lime and soy sauce; top with peanuts."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-tofu-massaman-curry",
+  "name": "Tofu massaman curry",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 40,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 316,
+   "carbs": 19.7,
+   "fiber": 5.3,
+   "protein": 19.3,
+   "fat": 20.2,
+   "net_carbs": 14.4
+  },
+  "ingredients": [
+   "350 g firm tofu",
+   "400 g light coconut milk",
+   "40 g Thai curry paste (vegan)",
+   "150 g potato",
+   "120 g onion",
+   "25 g roasted peanuts",
+   "150 g green beans",
+   "10 g neutral cooking oil"
+  ],
+  "seasoning": "cinnamon, cardamom, tamarind, soy sauce",
+  "steps": [
+   "Fry curry paste and spices in oil.",
+   "Add coconut milk, potato and onion; simmer 15 minutes.",
+   "Add tofu and beans for 8 minutes; top with peanuts."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-baked-tofu-katsu-with-cabbage",
+  "name": "Baked tofu katsu with cabbage",
+  "cuisine": "Asian",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 35,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 337,
+   "carbs": 20.9,
+   "fiber": 5.9,
+   "protein": 28.9,
+   "fat": 17.8,
+   "net_carbs": 15.0
+  },
+  "ingredients": [
+   "400 g firm tofu",
+   "50 g whole wheat panko",
+   "60 g eggs",
+   "250 g cabbage",
+   "10 g lemon or lime juice",
+   "10 g neutral cooking oil"
+  ],
+  "seasoning": "salt, pepper, low-sugar katsu sauce",
+  "steps": [
+   "Slice tofu into slabs, dip in egg and press into panko.",
+   "Spray with oil and bake at 220°C (425°F) for 20 minutes, turning once.",
+   "Serve with finely shredded cabbage and lemon."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-mushroom-and-bok-choy-soba-soup",
+  "name": "Mushroom and bok choy soba soup",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Soup",
+  "minutes": 25,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 213,
+   "carbs": 28.5,
+   "fiber": 3.2,
+   "protein": 17.9,
+   "fat": 5.4,
+   "net_carbs": 25.3
+  },
+  "ingredients": [
+   "240 g soba noodles, cooked",
+   "200 g mushrooms",
+   "200 g bok choy",
+   "150 g firm tofu",
+   "30 g miso paste",
+   "20 g spring onions",
+   "1000 g low-sodium vegetable broth"
+  ],
+  "seasoning": "ginger, garlic",
+  "steps": [
+   "Simmer broth with ginger, garlic and mushrooms 8 minutes.",
+   "Add bok choy and tofu for 3 minutes; stir in miso off the heat.",
+   "Pour over soba and top with scallions."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-doenjang-jjigae",
+  "name": "Doenjang jjigae",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Soup",
+  "minutes": 25,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 207,
+   "carbs": 17.2,
+   "fiber": 4.7,
+   "protein": 19.2,
+   "fat": 8.4,
+   "net_carbs": 12.5
+  },
+  "ingredients": [
+   "250 g firm tofu",
+   "150 g zucchini",
+   "100 g potato",
+   "120 g mushrooms",
+   "60 g onion",
+   "40 g doenjang (soybean paste)",
+   "700 g low-sodium vegetable broth"
+  ],
+  "seasoning": "garlic, gochugaru, green chili",
+  "steps": [
+   "Dissolve doenjang in broth and bring to a boil.",
+   "Add potato and onion for 5 minutes, then zucchini and mushrooms.",
+   "Add tofu and chili; simmer 5 minutes."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-kung-pao-tofu",
+  "name": "Kung pao tofu",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 25,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 320,
+   "carbs": 10.6,
+   "fiber": 5.6,
+   "protein": 27.2,
+   "fat": 21.8,
+   "net_carbs": 5.0
+  },
+  "ingredients": [
+   "400 g firm tofu",
+   "150 g bell pepper",
+   "100 g celery",
+   "30 g roasted peanuts",
+   "25 g low-sodium soy sauce",
+   "15 g vinegar",
+   "15 g neutral cooking oil",
+   "8 g garlic"
+  ],
+  "seasoning": "dried chilies, Sichuan peppercorns, cornstarch",
+  "steps": [
+   "Pan-fry tofu cubes until crisp.",
+   "Fry chilies, peppercorns and garlic; add peppers and celery.",
+   "Return tofu, add soy and vinegar, thicken and top with peanuts."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-steamed-vegetable-dumplings",
+  "name": "Steamed vegetable dumplings",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Snack or side",
+  "minutes": 45,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 183,
+   "carbs": 24.2,
+   "fiber": 3.5,
+   "protein": 11.7,
+   "fat": 5.4,
+   "net_carbs": 20.7
+  },
+  "ingredients": [
+   "120 g dumpling wrappers",
+   "200 g cabbage",
+   "150 g mushrooms",
+   "150 g firm tofu",
+   "60 g carrot",
+   "15 g low-sodium soy sauce",
+   "6 g toasted sesame oil"
+  ],
+  "seasoning": "ginger, garlic, white pepper",
+  "steps": [
+   "Finely chop vegetables and tofu; mix with seasoning.",
+   "Fill wrappers and pleat closed.",
+   "Steam 10 minutes. Six dumplings per serving."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-brown-rice-onigiri-with-edamame",
+  "name": "Brown rice onigiri with edamame",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Snack or side",
+  "minutes": 20,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 134,
+   "carbs": 21.9,
+   "fiber": 2.7,
+   "protein": 5.4,
+   "fat": 3.0,
+   "net_carbs": 19.2
+  },
+  "ingredients": [
+   "300 g brown rice, cooked",
+   "100 g edamame, shelled",
+   "8 g sesame seeds"
+  ],
+  "seasoning": "nori strips, salt",
+  "steps": [
+   "Mix warm rice with edamame and sesame.",
+   "Shape into 8 triangles with wet salted hands.",
+   "Wrap each with a nori strip. Two per serving."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-cabbage-okonomiyaki",
+  "name": "Cabbage okonomiyaki",
+  "cuisine": "Asian",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 25,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 205,
+   "carbs": 19.0,
+   "fiber": 5.0,
+   "protein": 12.6,
+   "fat": 9.6,
+   "net_carbs": 14.0
+  },
+  "ingredients": [
+   "400 g cabbage",
+   "180 g eggs",
+   "40 g whole wheat flour (atta)",
+   "30 g spring onions",
+   "10 g neutral cooking oil",
+   "40 g plain nonfat Greek yogurt"
+  ],
+  "seasoning": "kombu dashi, low-sugar okonomi sauce, nori flakes",
+  "steps": [
+   "Mix shredded cabbage, eggs, flour, dashi and scallions.",
+   "Cook 3 pancakes in an oiled pan, 4 minutes per side.",
+   "Top with yogurt and a drizzle of sauce and nori."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "asian-egg-drop-soup",
+  "name": "Egg drop soup",
+  "cuisine": "Asian",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": false,
+  "meal": "Soup",
+  "minutes": 15,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 93,
+   "carbs": 6.6,
+   "fiber": 1.3,
+   "protein": 8.1,
+   "fat": 4.1,
+   "net_carbs": 5.3
+  },
+  "ingredients": [
+   "120 g eggs",
+   "100 g spinach",
+   "100 g mushrooms",
+   "20 g spring onions",
+   "1000 g low-sodium vegetable broth",
+   "10 g low-sodium soy sauce"
+  ],
+  "seasoning": "ginger, white pepper, cornstarch",
+  "steps": [
+   "Simmer broth with ginger and mushrooms.",
+   "Lightly thicken, then drizzle in beaten eggs while stirring.",
+   "Add spinach and scallions."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-vegetable-laksa-with-tofu",
+  "name": "Vegetable laksa with tofu",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Soup",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 268,
+   "carbs": 23.5,
+   "fiber": 3.8,
+   "protein": 16.9,
+   "fat": 13.7,
+   "net_carbs": 19.7
+  },
+  "ingredients": [
+   "300 g firm tofu",
+   "400 g light coconut milk",
+   "40 g Thai curry paste (vegan)",
+   "200 g rice noodles, cooked",
+   "200 g bok choy",
+   "150 g mung bean sprouts",
+   "700 g low-sodium vegetable broth"
+  ],
+  "seasoning": "lemongrass, lime, chili, cilantro",
+  "steps": [
+   "Fry curry paste and lemongrass; add broth and coconut milk.",
+   "Simmer 10 minutes; add tofu and bok choy.",
+   "Serve over a small portion of noodles with sprouts, lime and herbs."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-tempeh-sambal",
+  "name": "Tempeh sambal",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 25,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 282,
+   "carbs": 17.5,
+   "fiber": 3.1,
+   "protein": 22.6,
+   "fat": 16.1,
+   "net_carbs": 14.4
+  },
+  "ingredients": [
+   "300 g tempeh",
+   "150 g tomatoes",
+   "80 g onion",
+   "20 g chili garlic paste",
+   "200 g green beans",
+   "15 g neutral cooking oil",
+   "10 g low-sodium soy sauce"
+  ],
+  "seasoning": "garlic, galangal, lime leaves",
+  "steps": [
+   "Cut tempeh into small pieces and pan-fry until crisp.",
+   "Blend tomato, onion and chili paste; fry until thick.",
+   "Toss tempeh and green beans in the sambal."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-stir-fried-water-spinach",
+  "name": "Stir-fried water spinach",
+  "cuisine": "Asian",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Snack or side",
+  "minutes": 10,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 69,
+   "carbs": 6.7,
+   "fiber": 3.4,
+   "protein": 4.5,
+   "fat": 3.7,
+   "net_carbs": 3.3
+  },
+  "ingredients": [
+   "450 g water spinach (kangkung)",
+   "15 g garlic",
+   "8 g chili garlic paste",
+   "10 g low-sodium soy sauce",
+   "10 g neutral cooking oil"
+  ],
+  "seasoning": "fermented bean paste (optional)",
+  "steps": [
+   "Cut stems and leaves into lengths.",
+   "Stir-fry garlic and chili, then stems, then leaves on very high heat.",
+   "Season with soy sauce."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-tomato-and-egg-stir-fry",
+  "name": "Tomato and egg stir-fry",
+  "cuisine": "Asian",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 15,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 259,
+   "carbs": 8.4,
+   "fiber": 2.4,
+   "protein": 16.9,
+   "fat": 17.8,
+   "net_carbs": 6.0
+  },
+  "ingredients": [
+   "240 g eggs",
+   "350 g tomatoes",
+   "20 g spring onions",
+   "12 g neutral cooking oil"
+  ],
+  "seasoning": "salt, white pepper",
+  "steps": [
+   "Scramble eggs softly; set aside.",
+   "Stir-fry tomato wedges until juicy.",
+   "Return eggs, season and add scallions."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-teriyaki-salmon-with-broccoli",
+  "name": "Teriyaki salmon with broccoli",
+  "cuisine": "Asian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 25,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 312,
+   "carbs": 8.4,
+   "fiber": 2.9,
+   "protein": 29.3,
+   "fat": 18.0,
+   "net_carbs": 5.5
+  },
+  "ingredients": [
+   "500 g salmon fillet",
+   "400 g broccoli",
+   "30 g low-sodium soy sauce",
+   "10 g ginger",
+   "8 g garlic",
+   "6 g sesame seeds"
+  ],
+  "seasoning": "rice vinegar, a little stevia, cornstarch",
+  "steps": [
+   "Simmer soy, ginger, garlic and vinegar into a light glaze.",
+   "Brush salmon and bake at 200°C (400°F) for 12 minutes.",
+   "Serve with steamed broccoli and sesame."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-chicken-lettuce-wraps",
+  "name": "Chicken lettuce wraps",
+  "cuisine": "Asian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 20,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 236,
+   "carbs": 6.4,
+   "fiber": 2.2,
+   "protein": 24.7,
+   "fat": 13.0,
+   "net_carbs": 4.2
+  },
+  "ingredients": [
+   "500 g lean ground chicken",
+   "200 g mushrooms",
+   "80 g carrot",
+   "30 g spring onions",
+   "160 g lettuce leaves",
+   "25 g low-sodium soy sauce",
+   "10 g neutral cooking oil",
+   "8 g garlic"
+  ],
+  "seasoning": "ginger, chili, rice vinegar",
+  "steps": [
+   "Brown chicken in oil with garlic and ginger.",
+   "Add chopped mushrooms and carrot; cook 5 minutes.",
+   "Season with soy and vinegar; spoon into lettuce cups."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "asian-beef-and-broccoli",
+  "name": "Beef and broccoli",
+  "cuisine": "Asian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 25,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 243,
+   "carbs": 9.5,
+   "fiber": 3.1,
+   "protein": 27.6,
+   "fat": 11.0,
+   "net_carbs": 6.4
+  },
+  "ingredients": [
+   "450 g lean beef sirloin",
+   "450 g broccoli",
+   "30 g low-sodium soy sauce",
+   "15 g oyster sauce",
+   "10 g garlic",
+   "10 g ginger",
+   "15 g neutral cooking oil"
+  ],
+  "seasoning": "cornstarch, black pepper",
+  "steps": [
+   "Slice beef thinly and toss with a little cornstarch and soy.",
+   "Sear beef in batches; set aside.",
+   "Stir-fry broccoli, add sauces and beef; toss until glossy."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "asian-thai-basil-chicken-with-cauliflower-rice",
+  "name": "Thai basil chicken with cauliflower rice",
+  "cuisine": "Asian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 20,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 267,
+   "carbs": 11.4,
+   "fiber": 4.0,
+   "protein": 25.5,
+   "fat": 14.4,
+   "net_carbs": 7.4
+  },
+  "ingredients": [
+   "500 g lean ground chicken",
+   "150 g bell pepper",
+   "150 g green beans",
+   "400 g riced cauliflower",
+   "20 g low-sodium soy sauce",
+   "10 g fish sauce",
+   "12 g garlic",
+   "15 g neutral cooking oil",
+   "20 g fresh herbs (cilantro, parsley, mint, basil)"
+  ],
+  "seasoning": "Thai chili, holy basil",
+  "steps": [
+   "Stir-fry garlic and chili, then chicken until browned.",
+   "Add vegetables and sauces for 3 minutes.",
+   "Fold in basil and serve over sautéed cauliflower rice."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-bulgogi-lettuce-wraps",
+  "name": "Bulgogi lettuce wraps",
+  "cuisine": "Asian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 218,
+   "carbs": 7.4,
+   "fiber": 2.1,
+   "protein": 25.6,
+   "fat": 9.6,
+   "net_carbs": 5.3
+  },
+  "ingredients": [
+   "450 g lean beef sirloin",
+   "100 g onion",
+   "50 g apple",
+   "35 g low-sodium soy sauce",
+   "10 g toasted sesame oil",
+   "12 g garlic",
+   "160 g lettuce leaves",
+   "100 g kimchi"
+  ],
+  "seasoning": "ginger, black pepper, sesame seeds",
+  "steps": [
+   "Grate apple and onion; mix with soy, garlic, ginger and sesame oil.",
+   "Marinate thinly sliced beef 30 minutes.",
+   "Sear quickly on very high heat; serve in lettuce with kimchi."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "asian-ginger-scallion-steamed-fish",
+  "name": "Ginger scallion steamed fish",
+  "cuisine": "Asian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 20,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 229,
+   "carbs": 5.9,
+   "fiber": 1.8,
+   "protein": 34.0,
+   "fat": 7.6,
+   "net_carbs": 4.1
+  },
+  "ingredients": [
+   "350 g white fish fillet (cod, tilapia)",
+   "20 g ginger",
+   "40 g spring onions",
+   "20 g low-sodium soy sauce",
+   "12 g neutral cooking oil",
+   "200 g bok choy"
+  ],
+  "seasoning": "white pepper",
+  "steps": [
+   "Steam fish over boiling water for 8 minutes.",
+   "Top with shredded ginger and scallions; pour over sizzling hot oil.",
+   "Drizzle soy sauce and serve with steamed bok choy."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "asian-shrimp-and-vegetable-stir-fry",
+  "name": "Shrimp and vegetable stir-fry",
+  "cuisine": "Asian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 20,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 217,
+   "carbs": 13.3,
+   "fiber": 4.3,
+   "protein": 31.5,
+   "fat": 5.3,
+   "net_carbs": 9.0
+  },
+  "ingredients": [
+   "400 g raw shrimp, peeled",
+   "150 g snow peas",
+   "150 g bell pepper",
+   "200 g broccoli",
+   "25 g low-sodium soy sauce",
+   "10 g garlic",
+   "10 g ginger",
+   "12 g neutral cooking oil"
+  ],
+  "seasoning": "chili, cornstarch",
+  "steps": [
+   "Sear shrimp 2 minutes; set aside.",
+   "Stir-fry vegetables with garlic and ginger.",
+   "Return shrimp with soy sauce; toss and thicken lightly."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "asian-chicken-pho",
+  "name": "Chicken pho",
+  "cuisine": "Asian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Soup",
+  "minutes": 45,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 257,
+   "carbs": 26.2,
+   "fiber": 2.3,
+   "protein": 29.8,
+   "fat": 3.7,
+   "net_carbs": 23.9
+  },
+  "ingredients": [
+   "400 g boneless skinless chicken breast",
+   "300 g rice noodles, cooked",
+   "150 g mung bean sprouts",
+   "120 g onion",
+   "25 g ginger",
+   "20 g fish sauce",
+   "30 g fresh herbs (cilantro, parsley, mint, basil)",
+   "1600 g low-sodium chicken broth"
+  ],
+  "seasoning": "star anise, cinnamon, cloves, lime, chili",
+  "steps": [
+   "Char onion and ginger; simmer in broth with spices and chicken for 25 minutes.",
+   "Remove and shred chicken; strain broth and season with fish sauce.",
+   "Pour over a modest portion of noodles with chicken, sprouts, herbs and lime."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-lemongrass-chicken-salad",
+  "name": "Lemongrass chicken salad",
+  "cuisine": "Asian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Salad",
+  "minutes": 30,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 216,
+   "carbs": 9.8,
+   "fiber": 3.2,
+   "protein": 29.7,
+   "fat": 6.5,
+   "net_carbs": 6.6
+  },
+  "ingredients": [
+   "350 g boneless skinless chicken breast",
+   "150 g cabbage",
+   "100 g carrot",
+   "120 g cucumber",
+   "25 g fresh herbs (cilantro, parsley, mint, basil)",
+   "20 g roasted peanuts",
+   "15 g fish sauce",
+   "30 g lemon or lime juice"
+  ],
+  "seasoning": "lemongrass, garlic, chili",
+  "steps": [
+   "Marinate chicken in lemongrass, garlic and fish sauce; grill and slice.",
+   "Toss shredded vegetables and herbs.",
+   "Dress with lime, fish sauce and chili; top with chicken and peanuts."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-chicken-satay-with-peanut-sauce",
+  "name": "Chicken satay with peanut sauce",
+  "cuisine": "Asian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 35,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 303,
+   "carbs": 5.2,
+   "fiber": 1.0,
+   "protein": 28.7,
+   "fat": 19.2,
+   "net_carbs": 4.2
+  },
+  "ingredients": [
+   "500 g boneless skinless chicken thigh",
+   "50 g unsweetened peanut butter",
+   "100 g light coconut milk",
+   "20 g low-sodium soy sauce",
+   "200 g cucumber",
+   "10 g neutral cooking oil"
+  ],
+  "seasoning": "turmeric, coriander, lemongrass, garlic, lime",
+  "steps": [
+   "Marinate chicken strips in turmeric, coriander, lemongrass and soy.",
+   "Thread on skewers and grill 8 to 10 minutes.",
+   "Serve with peanut-coconut sauce and cucumber."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-tom-kha-gai",
+  "name": "Tom kha gai",
+  "cuisine": "Asian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Soup",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 218,
+   "carbs": 6.7,
+   "fiber": 0.8,
+   "protein": 26.7,
+   "fat": 9.6,
+   "net_carbs": 5.9
+  },
+  "ingredients": [
+   "400 g boneless skinless chicken breast",
+   "400 g light coconut milk",
+   "200 g mushrooms",
+   "100 g tomatoes",
+   "20 g fish sauce",
+   "30 g lemon or lime juice",
+   "600 g low-sodium chicken broth"
+  ],
+  "seasoning": "galangal, lemongrass, lime leaves, chili",
+  "steps": [
+   "Simmer broth and coconut milk with galangal, lemongrass and lime leaves 10 minutes.",
+   "Add sliced chicken and mushrooms; cook 8 minutes.",
+   "Add tomato, fish sauce and lime juice."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-chicken-yakitori-skewers",
+  "name": "Chicken yakitori skewers",
+  "cuisine": "Asian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 213,
+   "carbs": 7.0,
+   "fiber": 2.6,
+   "protein": 26.6,
+   "fat": 9.0,
+   "net_carbs": 4.4
+  },
+  "ingredients": [
+   "500 g boneless skinless chicken thigh",
+   "80 g spring onions",
+   "30 g low-sodium soy sauce",
+   "150 g bell pepper",
+   "200 g cabbage"
+  ],
+  "seasoning": "ginger, garlic, shichimi, a little stevia",
+  "steps": [
+   "Thread chicken and scallion pieces onto skewers.",
+   "Grill, brushing with a reduced soy-ginger glaze.",
+   "Serve with grilled peppers and shredded cabbage."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "asian-miso-glazed-cod-with-bok-choy",
+  "name": "Miso-glazed cod with bok choy",
+  "cuisine": "Asian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 25,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 222,
+   "carbs": 7.8,
+   "fiber": 2.4,
+   "protein": 35.4,
+   "fat": 5.5,
+   "net_carbs": 5.4
+  },
+  "ingredients": [
+   "350 g white fish fillet (cod, tilapia)",
+   "30 g miso paste",
+   "300 g bok choy",
+   "6 g toasted sesame oil",
+   "8 g ginger"
+  ],
+  "seasoning": "rice vinegar",
+  "steps": [
+   "Mix miso, ginger and vinegar; spread over cod and rest 15 minutes.",
+   "Broil 8 to 10 minutes until caramelized.",
+   "Serve with bok choy sautéed in sesame oil."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "asian-dakgalbi-chicken-and-cabbage",
+  "name": "Dakgalbi chicken and cabbage",
+  "cuisine": "Asian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 284,
+   "carbs": 17.4,
+   "fiber": 3.9,
+   "protein": 27.5,
+   "fat": 12.0,
+   "net_carbs": 13.5
+  },
+  "ingredients": [
+   "500 g boneless skinless chicken thigh",
+   "400 g cabbage",
+   "100 g sweet potato",
+   "100 g onion",
+   "30 g gochujang",
+   "20 g low-sodium soy sauce",
+   "12 g neutral cooking oil",
+   "10 g garlic"
+  ],
+  "seasoning": "gochugaru, ginger, perilla or sesame leaves",
+  "steps": [
+   "Marinate chicken in gochujang, soy, garlic and ginger.",
+   "Stir-fry with cabbage, onion and thin sweet potato slices in a large pan for 15 minutes."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-chicken-adobo",
+  "name": "Chicken adobo",
+  "cuisine": "Asian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 50,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 266,
+   "carbs": 9.8,
+   "fiber": 2.6,
+   "protein": 32.4,
+   "fat": 10.8,
+   "net_carbs": 7.2
+  },
+  "ingredients": [
+   "600 g boneless skinless chicken thigh",
+   "80 g vinegar",
+   "45 g low-sodium soy sauce",
+   "20 g garlic",
+   "100 g onion",
+   "300 g green beans"
+  ],
+  "seasoning": "bay leaves, black peppercorns",
+  "steps": [
+   "Brown chicken; add garlic and onion.",
+   "Add vinegar, soy sauce, bay leaves and peppercorns with 150 ml water.",
+   "Simmer covered 30 minutes, then uncovered until saucy. Serve with steamed green beans."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-soto-ayam-indonesian-chicken-soup",
+  "name": "Soto ayam (Indonesian chicken soup)",
+  "cuisine": "Asian",
+  "diet": "Non-vegetarian",
+  "contains_egg": true,
+  "contains_dairy": false,
+  "meal": "Soup",
+  "minutes": 45,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 228,
+   "carbs": 6.1,
+   "fiber": 1.6,
+   "protein": 31.6,
+   "fat": 8.8,
+   "net_carbs": 4.5
+  },
+  "ingredients": [
+   "400 g boneless skinless chicken breast",
+   "150 g mung bean sprouts",
+   "150 g cabbage",
+   "120 g eggs",
+   "1500 g low-sodium chicken broth",
+   "10 g neutral cooking oil"
+  ],
+  "seasoning": "turmeric, lemongrass, galangal, garlic, shallot, lime",
+  "steps": [
+   "Fry a paste of turmeric, garlic, shallot and galangal.",
+   "Add broth, lemongrass and chicken; simmer 25 minutes and shred the chicken.",
+   "Serve with sprouts, cabbage, half a boiled egg and lime."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-shrimp-tom-yum",
+  "name": "Shrimp tom yum",
+  "cuisine": "Asian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Soup",
+  "minutes": 25,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 126,
+   "carbs": 5.4,
+   "fiber": 1.1,
+   "protein": 25.3,
+   "fat": 1.4,
+   "net_carbs": 4.3
+  },
+  "ingredients": [
+   "400 g raw shrimp, peeled",
+   "200 g mushrooms",
+   "150 g tomatoes",
+   "20 g fish sauce",
+   "30 g lemon or lime juice",
+   "15 g chili garlic paste",
+   "1200 g low-sodium chicken broth"
+  ],
+  "seasoning": "lemongrass, galangal, lime leaves",
+  "steps": [
+   "Simmer broth with aromatics 10 minutes.",
+   "Add mushrooms, tomato and shrimp for 4 minutes.",
+   "Season with fish sauce, chili paste and lime."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "asian-sesame-tuna-poke-bowl",
+  "name": "Sesame tuna poke bowl",
+  "cuisine": "Asian",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 20,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 420,
+   "carbs": 36.1,
+   "fiber": 8.6,
+   "protein": 42.9,
+   "fat": 12.7,
+   "net_carbs": 27.5
+  },
+  "ingredients": [
+   "250 g sushi-grade tuna",
+   "150 g brown rice, cooked",
+   "200 g riced cauliflower",
+   "100 g edamame, shelled",
+   "120 g cucumber",
+   "70 g avocado",
+   "20 g low-sodium soy sauce",
+   "6 g toasted sesame oil",
+   "40 g wakame seaweed, rehydrated"
+  ],
+  "seasoning": "sesame seeds, chili, spring onion",
+  "steps": [
+   "Cube tuna and toss with soy sauce and sesame oil.",
+   "Mix rice with warmed cauliflower rice as the base.",
+   "Top with tuna, edamame, cucumber, avocado and seaweed."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "mediterranean-greek-salad-with-chickpeas",
+  "name": "Greek salad with chickpeas",
+  "cuisine": "Mediterranean",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Salad",
+  "minutes": 15,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 352,
+   "carbs": 36.8,
+   "fiber": 9.8,
+   "protein": 13.7,
+   "fat": 18.5,
+   "net_carbs": 27.0
+  },
+  "ingredients": [
+   "250 g tomatoes",
+   "200 g cucumber",
+   "100 g bell pepper",
+   "50 g onion",
+   "40 g olives",
+   "60 g feta",
+   "150 g chickpeas, cooked",
+   "15 g olive oil"
+  ],
+  "seasoning": "oregano, red wine vinegar, salt, pepper",
+  "steps": [
+   "Cut vegetables into chunks.",
+   "Toss with chickpeas, olives, oil, vinegar and oregano.",
+   "Top with a slab of feta."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "mediterranean-shakshuka",
+  "name": "Shakshuka",
+  "cuisine": "Mediterranean",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": true,
+  "meal": "Breakfast",
+  "minutes": 30,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 299,
+   "carbs": 18.8,
+   "fiber": 4.7,
+   "protein": 17.8,
+   "fat": 18.0,
+   "net_carbs": 14.1
+  },
+  "ingredients": [
+   "300 g eggs",
+   "400 g canned crushed tomatoes",
+   "200 g bell pepper",
+   "120 g onion",
+   "40 g feta",
+   "15 g olive oil",
+   "10 g fresh herbs (cilantro, parsley, mint, basil)"
+  ],
+  "seasoning": "garlic, cumin, smoked paprika, chili flakes, salt",
+  "steps": [
+   "Sauté onion and peppers in oil 8 minutes; add garlic and spices.",
+   "Add tomatoes and simmer 10 minutes.",
+   "Make wells, crack in eggs, cover and cook 6 minutes. Top with feta and herbs."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "mediterranean-baked-falafel-bowl-with-tahini",
+  "name": "Baked falafel bowl with tahini",
+  "cuisine": "Mediterranean",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 40,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 314,
+   "carbs": 40.2,
+   "fiber": 11.3,
+   "protein": 13.7,
+   "fat": 12.5,
+   "net_carbs": 28.9
+  },
+  "ingredients": [
+   "400 g chickpeas, cooked",
+   "60 g onion",
+   "40 g fresh herbs (cilantro, parsley, mint, basil)",
+   "30 g chickpea flour (besan)",
+   "150 g mixed salad greens",
+   "150 g cucumber",
+   "150 g tomatoes",
+   "40 g tahini",
+   "30 g lemon or lime juice",
+   "15 g olive oil"
+  ],
+  "seasoning": "garlic, cumin, coriander, baking powder, salt",
+  "steps": [
+   "Pulse chickpeas, onion, garlic, herbs, besan and spices to a coarse paste.",
+   "Shape 16 patties, brush with oil and bake at 200°C (400°F) for 25 minutes, turning once.",
+   "Serve over greens and vegetables with lemon-tahini sauce."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "mediterranean-hummus-and-crudit-plate",
+  "name": "Hummus and crudité plate",
+  "cuisine": "Mediterranean",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Snack or side",
+  "minutes": 10,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 172,
+   "carbs": 20.3,
+   "fiber": 7.2,
+   "protein": 6.5,
+   "fat": 8.7,
+   "net_carbs": 13.1
+  },
+  "ingredients": [
+   "120 g hummus",
+   "100 g carrot",
+   "120 g cucumber",
+   "120 g bell pepper",
+   "80 g celery",
+   "5 g olive oil"
+  ],
+  "seasoning": "paprika, sumac",
+  "steps": [
+   "Spread hummus on a plate, drizzle with oil and sprinkle paprika.",
+   "Serve with vegetable sticks."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "mediterranean-bulgur-mujaddara",
+  "name": "Bulgur mujaddara",
+  "cuisine": "Mediterranean",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 40,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 258,
+   "carbs": 38.2,
+   "fiber": 11.5,
+   "protein": 11.8,
+   "fat": 7.7,
+   "net_carbs": 26.7
+  },
+  "ingredients": [
+   "350 g brown or green lentils, cooked",
+   "250 g bulgur, cooked",
+   "300 g onion",
+   "25 g olive oil",
+   "100 g mixed salad greens",
+   "100 g plain yogurt (curd)"
+  ],
+  "seasoning": "cumin, allspice, salt",
+  "steps": [
+   "Slowly fry sliced onions in oil until deeply caramelized, about 20 minutes.",
+   "Mix lentils and bulgur with cumin, allspice and half the onions.",
+   "Top with the remaining onions; serve with salad and yogurt."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "mediterranean-quinoa-tabbouleh",
+  "name": "Quinoa tabbouleh",
+  "cuisine": "Mediterranean",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Salad",
+  "minutes": 20,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 175,
+   "carbs": 22.6,
+   "fiber": 4.1,
+   "protein": 5.0,
+   "fat": 8.0,
+   "net_carbs": 18.5
+  },
+  "ingredients": [
+   "300 g quinoa, cooked",
+   "100 g fresh herbs (cilantro, parsley, mint, basil)",
+   "250 g tomatoes",
+   "200 g cucumber",
+   "40 g spring onions",
+   "40 g lemon or lime juice",
+   "25 g olive oil"
+  ],
+  "seasoning": "allspice, salt, pepper",
+  "steps": [
+   "Finely chop parsley, mint, tomato, cucumber and scallions.",
+   "Toss with quinoa, lemon juice and oil.",
+   "Rest 10 minutes before serving."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "mediterranean-spinach-and-feta-bake",
+  "name": "Spinach and feta bake",
+  "cuisine": "Mediterranean",
+  "diet": "Vegetarian",
+  "contains_egg": true,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 45,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 237,
+   "carbs": 10.3,
+   "fiber": 3.8,
+   "protein": 17.2,
+   "fat": 15.2,
+   "net_carbs": 6.5
+  },
+  "ingredients": [
+   "600 g spinach",
+   "120 g feta",
+   "180 g eggs",
+   "100 g onion",
+   "15 g fresh herbs (cilantro, parsley, mint, basil)",
+   "15 g olive oil",
+   "100 g plain nonfat Greek yogurt"
+  ],
+  "seasoning": "dill, nutmeg, pepper",
+  "steps": [
+   "Sauté onion and wilt spinach; squeeze dry.",
+   "Mix with eggs, yogurt, feta and herbs.",
+   "Bake in an oiled dish at 190°C (375°F) for 30 minutes."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "mediterranean-fasolada-greek-white-bean-soup",
+  "name": "Fasolada (Greek white bean soup)",
+  "cuisine": "Mediterranean",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Soup",
+  "minutes": 40,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 274,
+   "carbs": 42.2,
+   "fiber": 10.2,
+   "protein": 13.2,
+   "fat": 7.0,
+   "net_carbs": 32.0
+  },
+  "ingredients": [
+   "450 g white beans, cooked",
+   "150 g carrot",
+   "100 g celery",
+   "120 g onion",
+   "250 g canned crushed tomatoes",
+   "25 g olive oil",
+   "900 g low-sodium vegetable broth"
+  ],
+  "seasoning": "bay leaf, oregano, lemon, salt",
+  "steps": [
+   "Sauté onion, carrot and celery in oil.",
+   "Add tomatoes, broth, beans and bay leaf; simmer 25 minutes.",
+   "Finish with lemon and a drizzle of oil."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "mediterranean-briam-greek-roasted-vegetables",
+  "name": "Briam (Greek roasted vegetables)",
+  "cuisine": "Mediterranean",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 60,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 220,
+   "carbs": 26.0,
+   "fiber": 6.5,
+   "protein": 6.8,
+   "fat": 11.5,
+   "net_carbs": 19.5
+  },
+  "ingredients": [
+   "400 g zucchini",
+   "300 g eggplant",
+   "200 g potato",
+   "150 g onion",
+   "300 g canned crushed tomatoes",
+   "30 g olive oil",
+   "15 g fresh herbs (cilantro, parsley, mint, basil)",
+   "60 g feta"
+  ],
+  "seasoning": "garlic, oregano, salt",
+  "steps": [
+   "Slice vegetables and toss with tomatoes, garlic, oil and oregano.",
+   "Roast at 190°C (375°F) for 50 minutes, stirring once.",
+   "Top with herbs and crumbled feta."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "mediterranean-imam-bayildi-stuffed-eggplant",
+  "name": "Imam bayildi (stuffed eggplant)",
+  "cuisine": "Mediterranean",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 60,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 151,
+   "carbs": 19.5,
+   "fiber": 7.9,
+   "protein": 3.3,
+   "fat": 8.1,
+   "net_carbs": 11.6
+  },
+  "ingredients": [
+   "800 g eggplant",
+   "200 g onion",
+   "300 g tomatoes",
+   "30 g olive oil",
+   "15 g fresh herbs (cilantro, parsley, mint, basil)"
+  ],
+  "seasoning": "garlic, cinnamon, allspice, salt",
+  "steps": [
+   "Halve eggplants, score and roast at 200°C (400°F) for 25 minutes.",
+   "Cook onion, garlic and tomato with spices until soft.",
+   "Spoon onto eggplants and bake 20 minutes more. Serve at room temperature."
+  ],
+  "serving_tip": "Make it a full meal with a protein side or half a cup of a whole grain (about 20 g more carbs)."
+ },
+ {
+  "id": "mediterranean-moroccan-chickpea-vegetable-tagine",
+  "name": "Moroccan chickpea vegetable tagine",
+  "cuisine": "Mediterranean",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 45,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 281,
+   "carbs": 44.2,
+   "fiber": 11.4,
+   "protein": 11.1,
+   "fat": 8.8,
+   "net_carbs": 32.8
+  },
+  "ingredients": [
+   "300 g chickpeas, cooked",
+   "300 g butternut squash",
+   "250 g zucchini",
+   "150 g carrot",
+   "120 g onion",
+   "300 g canned crushed tomatoes",
+   "15 g olive oil",
+   "20 g almonds"
+  ],
+  "seasoning": "ras el hanout, cinnamon, ginger, lemon, cilantro",
+  "steps": [
+   "Sauté onion with spices in oil.",
+   "Add squash, carrot, tomatoes and 300 ml water; simmer 15 minutes.",
+   "Add zucchini and chickpeas; simmer 10 minutes and top with almonds and cilantro."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "mediterranean-gigantes-plaki-baked-giant-beans",
+  "name": "Gigantes plaki (baked giant beans)",
+  "cuisine": "Mediterranean",
+  "diet": "Vegan",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 50,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 282,
+   "carbs": 43.5,
+   "fiber": 11.0,
+   "protein": 14.3,
+   "fat": 7.1,
+   "net_carbs": 32.5
+  },
+  "ingredients": [
+   "500 g white beans, cooked",
+   "400 g canned crushed tomatoes",
+   "120 g onion",
+   "80 g carrot",
+   "25 g olive oil",
+   "15 g fresh herbs (cilantro, parsley, mint, basil)"
+  ],
+  "seasoning": "garlic, dill, oregano, salt",
+  "steps": [
+   "Sauté onion, carrot and garlic in oil.",
+   "Add tomatoes and herbs; simmer 10 minutes.",
+   "Mix with beans and bake at 180°C (350°F) for 30 minutes."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "mediterranean-lentil-feta-and-herb-salad",
+  "name": "Lentil, feta and herb salad",
+  "cuisine": "Mediterranean",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Salad",
+  "minutes": 15,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 252,
+   "carbs": 28.8,
+   "fiber": 10.3,
+   "protein": 14.3,
+   "fat": 9.9,
+   "net_carbs": 18.5
+  },
+  "ingredients": [
+   "350 g brown or green lentils, cooked",
+   "60 g feta",
+   "150 g tomatoes",
+   "150 g cucumber",
+   "20 g fresh herbs (cilantro, parsley, mint, basil)",
+   "25 g lemon or lime juice",
+   "15 g olive oil"
+  ],
+  "seasoning": "cumin, sumac, salt",
+  "steps": [
+   "Toss lentils with chopped vegetables and herbs.",
+   "Dress with lemon, oil and spices; crumble feta on top."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "mediterranean-halloumi-and-vegetable-skewers",
+  "name": "Halloumi and vegetable skewers",
+  "cuisine": "Mediterranean",
+  "diet": "Vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 299,
+   "carbs": 12.9,
+   "fiber": 2.8,
+   "protein": 18.3,
+   "fat": 20.0,
+   "net_carbs": 10.1
+  },
+  "ingredients": [
+   "250 g halloumi",
+   "300 g zucchini",
+   "250 g bell pepper",
+   "150 g onion",
+   "15 g olive oil",
+   "120 g plain nonfat Greek yogurt",
+   "100 g cucumber"
+  ],
+  "seasoning": "oregano, lemon, garlic, mint",
+  "steps": [
+   "Thread halloumi and vegetable chunks onto skewers; brush with oil and oregano.",
+   "Grill 8 to 10 minutes, turning.",
+   "Serve with a quick tzatziki of yogurt, grated cucumber, garlic and mint."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "mediterranean-chicken-souvlaki-with-tzatziki",
+  "name": "Chicken souvlaki with tzatziki",
+  "cuisine": "Mediterranean",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 40,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 307,
+   "carbs": 22.9,
+   "fiber": 3.3,
+   "protein": 35.8,
+   "fat": 8.1,
+   "net_carbs": 19.6
+  },
+  "ingredients": [
+   "500 g boneless skinless chicken breast",
+   "150 g plain nonfat Greek yogurt",
+   "150 g cucumber",
+   "200 g tomatoes",
+   "60 g onion",
+   "120 g whole wheat pita",
+   "15 g olive oil",
+   "20 g lemon or lime juice"
+  ],
+  "seasoning": "oregano, garlic, dill, salt",
+  "steps": [
+   "Marinate chicken cubes in oil, lemon, garlic and oregano.",
+   "Grill on skewers 10 to 12 minutes.",
+   "Serve with tzatziki, tomato, onion and half a pita each."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "mediterranean-lemon-herb-grilled-sea-bass",
+  "name": "Lemon herb grilled sea bass",
+  "cuisine": "Mediterranean",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 25,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 274,
+   "carbs": 7.7,
+   "fiber": 2.3,
+   "protein": 34.5,
+   "fat": 11.6,
+   "net_carbs": 5.4
+  },
+  "ingredients": [
+   "350 g sea bass fillet",
+   "250 g zucchini",
+   "150 g tomatoes",
+   "15 g olive oil",
+   "20 g lemon or lime juice",
+   "10 g fresh herbs (cilantro, parsley, mint, basil)"
+  ],
+  "seasoning": "garlic, oregano, salt, pepper",
+  "steps": [
+   "Season fish with oil, lemon and herbs.",
+   "Grill 3 to 4 minutes per side.",
+   "Serve with grilled zucchini and tomatoes."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "mediterranean-shrimp-saganaki",
+  "name": "Shrimp saganaki",
+  "cuisine": "Mediterranean",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 25,
+  "servings": 3,
+  "per_serving": {
+   "kcal": 259,
+   "carbs": 11.9,
+   "fiber": 2.8,
+   "protein": 31.9,
+   "fat": 10.3,
+   "net_carbs": 9.1
+  },
+  "ingredients": [
+   "400 g raw shrimp, peeled",
+   "350 g canned crushed tomatoes",
+   "60 g feta",
+   "80 g onion",
+   "15 g olive oil",
+   "10 g fresh herbs (cilantro, parsley, mint, basil)"
+  ],
+  "seasoning": "garlic, chili flakes, oregano",
+  "steps": [
+   "Sauté onion and garlic in oil; add tomatoes and simmer 10 minutes.",
+   "Add shrimp and cook 3 minutes.",
+   "Crumble feta over, cover 2 minutes, and finish with herbs."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "mediterranean-lamb-kofta-with-salad",
+  "name": "Lamb kofta with salad",
+  "cuisine": "Mediterranean",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": true,
+  "meal": "Main",
+  "minutes": 30,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 270,
+   "carbs": 7.5,
+   "fiber": 2.1,
+   "protein": 25.4,
+   "fat": 15.3,
+   "net_carbs": 5.4
+  },
+  "ingredients": [
+   "450 g lean ground lamb",
+   "80 g onion",
+   "20 g fresh herbs (cilantro, parsley, mint, basil)",
+   "150 g mixed salad greens",
+   "200 g tomatoes",
+   "150 g cucumber",
+   "100 g plain nonfat Greek yogurt",
+   "10 g olive oil"
+  ],
+  "seasoning": "cumin, coriander, cinnamon, garlic, salt",
+  "steps": [
+   "Mix lamb with grated onion, herbs and spices; shape onto skewers.",
+   "Grill 8 to 10 minutes.",
+   "Serve with salad and garlic yogurt."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "mediterranean-chicken-shawarma-bowl",
+  "name": "Chicken shawarma bowl",
+  "cuisine": "Mediterranean",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 35,
+  "servings": 4,
+  "per_serving": {
+   "kcal": 358,
+   "carbs": 20.1,
+   "fiber": 6.2,
+   "protein": 31.8,
+   "fat": 17.9,
+   "net_carbs": 13.9
+  },
+  "ingredients": [
+   "500 g boneless skinless chicken thigh",
+   "400 g riced cauliflower",
+   "150 g chickpeas, cooked",
+   "150 g cucumber",
+   "150 g tomatoes",
+   "30 g tahini",
+   "25 g lemon or lime juice",
+   "15 g olive oil"
+  ],
+  "seasoning": "shawarma spice (cumin, paprika, turmeric, cinnamon), garlic, salt",
+  "steps": [
+   "Marinate chicken in spices, oil and lemon; roast at 220°C (425°F) for 25 minutes and slice.",
+   "Sauté cauliflower rice with a pinch of turmeric.",
+   "Assemble with chickpeas, vegetables and lemon-tahini sauce."
+  ],
+  "serving_tip": null
+ },
+ {
+  "id": "mediterranean-sardines-with-white-beans-and-greens",
+  "name": "Sardines with white beans and greens",
+  "cuisine": "Mediterranean",
+  "diet": "Non-vegetarian",
+  "contains_egg": false,
+  "contains_dairy": false,
+  "meal": "Main",
+  "minutes": 10,
+  "servings": 2,
+  "per_serving": {
+   "kcal": 401,
+   "carbs": 31.8,
+   "fiber": 8.5,
+   "protein": 33.3,
+   "fat": 16.1,
+   "net_carbs": 23.3
+  },
+  "ingredients": [
+   "180 g canned sardines, drained",
+   "200 g white beans, cooked",
+   "100 g mixed salad greens",
+   "150 g tomatoes",
+   "30 g onion",
+   "20 g lemon or lime juice",
+   "10 g olive oil"
+  ],
+  "seasoning": "parsley, chili flakes, salt",
+  "steps": [
+   "Toss beans with sliced onion, tomato, lemon and oil.",
+   "Arrange over greens and top with sardines and parsley."
+  ],
+  "serving_tip": null
+ }
+]

@@ -1,0 +1,193 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-02T21:25:00Z"
+ },
+ "title": "GlucoLife — iPhone and Android screens",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "iPhone · Today",
+   "is_interactive": true,
+   "radius": 44
+  },
+  "IosLogMeal.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "iPhone · Log meal",
+   "is_interactive": true,
+   "radius": 44
+  },
+  "IosFood.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "iPhone · Food",
+   "is_interactive": true,
+   "radius": 44
+  },
+  "IosMove.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "iPhone · Move",
+   "is_interactive": true,
+   "radius": 44
+  },
+  "IosCoach.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "iPhone · Coach",
+   "is_interactive": true,
+   "radius": 44
+  },
+  "IosMeds.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "iPhone · Medications",
+   "is_interactive": true,
+   "radius": 44
+  },
+  "AndroidToday.dc.html": {
+   "x": 0,
+   "y": 1244,
+   "w": 390,
+   "h": 844,
+   "title": "Android · Today",
+   "is_interactive": true,
+   "radius": 28
+  },
+  "AndroidLogMeal.dc.html": {
+   "x": 470,
+   "y": 1244,
+   "w": 390,
+   "h": 844,
+   "title": "Android · Log meal",
+   "is_interactive": true,
+   "radius": 28
+  },
+  "AndroidFood.dc.html": {
+   "x": 940,
+   "y": 1244,
+   "w": 390,
+   "h": 844,
+   "title": "Android · Food",
+   "is_interactive": true,
+   "radius": 28
+  },
+  "AndroidMove.dc.html": {
+   "x": 1410,
+   "y": 1244,
+   "w": 390,
+   "h": 844,
+   "title": "Android · Move",
+   "is_interactive": true,
+   "radius": 28
+  },
+  "AndroidCoach.dc.html": {
+   "x": 1880,
+   "y": 1244,
+   "w": 390,
+   "h": 844,
+   "title": "Android · Coach",
+   "is_interactive": true,
+   "radius": 28
+  },
+  "AndroidMeds.dc.html": {
+   "x": 2350,
+   "y": 1244,
+   "w": 390,
+   "h": 844,
+   "title": "Android · Medications",
+   "is_interactive": true,
+   "radius": 28
+  },
+  "IosCoaches.dc.html": {
+   "x": 2820,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "iPhone · Coaches",
+   "is_interactive": true,
+   "radius": 44
+  },
+  "IosBook.dc.html": {
+   "x": 3290,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "iPhone · Book a coach",
+   "is_interactive": true,
+   "radius": 44
+  },
+  "AndroidCoaches.dc.html": {
+   "x": 2820,
+   "y": 1244,
+   "w": 390,
+   "h": 844,
+   "title": "Android · Coaches",
+   "is_interactive": true,
+   "radius": 28
+  },
+  "AndroidBook.dc.html": {
+   "x": 3290,
+   "y": 1244,
+   "w": 390,
+   "h": 844,
+   "title": "Android · Book a coach",
+   "is_interactive": true,
+   "radius": 28
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "IosLogMeal.dc.html",
+  "IosFood.dc.html",
+  "IosMove.dc.html",
+  "IosCoach.dc.html",
+  "IosMeds.dc.html",
+  "AndroidToday.dc.html",
+  "AndroidLogMeal.dc.html",
+  "AndroidFood.dc.html",
+  "AndroidMove.dc.html",
+  "AndroidCoach.dc.html",
+  "AndroidMeds.dc.html",
+  "IosCoaches.dc.html",
+  "IosBook.dc.html",
+  "AndroidCoaches.dc.html",
+  "AndroidBook.dc.html"
+ ],
+ "notes": {
+  "iosTitle": {
+   "x": 0,
+   "y": -300,
+   "text": "iPhone (iOS)",
+   "kind": "title1",
+   "maxW": 3680
+  },
+  "androidTitle": {
+   "x": 0,
+   "y": 944,
+   "text": "Android (Material 3)",
+   "kind": "title1",
+   "maxW": 3680
+  }
+ },
+ "designSystems": []
+}

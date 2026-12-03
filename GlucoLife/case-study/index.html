@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GlucoLife: product concept case study · Dhaval Khamar</title>
+<meta name="description" content="GlucoLife is a self-initiated 0→1 product concept: a lifestyle-first diabetes companion taken from spec to a working prototype with AI in 3 days.">
+<style>
+:root{--ink:#14201f;--muted:#5a6564;--line:#e2e7e5;--bg:#fbfcfb;--accent:#0f6b67;--soft:#eaf3f1;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}a:hover{color:#0a4f4c}
+.col{max-width:720px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;padding:22px 0 0;font-size:15px}
+nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--ink)}
+header{padding:56px 0 40px;border-bottom:1px solid var(--line)}
+.tag{font:500 13px/1 var(--mono);color:var(--accent);letter-spacing:.03em}
+h1{font-size:clamp(34px,5.4vw,52px);line-height:1.1;letter-spacing:-.02em;margin:14px 0 16px}
+h1 em{font-style:italic;color:var(--accent)}
+.lede{font-size:20px;color:var(--muted);margin:0 0 24px}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;font-size:16px;padding:12px 20px;border-radius:999px}
+.btn:hover{background:#0a4f4c;color:#fff}
+.fine{font-size:14px;color:var(--muted);margin:14px 0 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:36px}
+.stats div{padding-right:16px}
+.stats div+div{padding-left:16px;border-left:1px solid var(--line)}
+.stats b{display:block;font-size:clamp(24px,3.6vw,32px);line-height:1.15;letter-spacing:-.02em;white-space:nowrap}
+.stats span{display:block;font-size:14px;color:var(--muted);margin-top:4px;line-height:1.4}
+section{padding:44px 0;border-bottom:1px solid var(--line)}
+.label{font:500 13px/1 var(--mono);color:var(--muted);letter-spacing:.04em;margin:0 0 12px}
+h2{font-size:clamp(24px,3.2vw,30px);line-height:1.2;letter-spacing:-.01em;margin:0 0 14px}
+p{margin:0 0 14px}
+ul{margin:0;padding:0;list-style:none}
+li{padding:12px 0;border-top:1px solid var(--line)}
+li:first-child{border-top:0;padding-top:4px}
+li b{display:block}
+li span{color:var(--muted);font-size:16px}
+.fig{display:flex;align-items:baseline;gap:12px;margin-top:6px}
+.fig b{display:inline;font-size:24px;color:var(--accent);letter-spacing:-.01em;white-space:nowrap}
+.fig span{font-size:15px}
+.note{background:var(--soft);border-radius:12px;padding:18px 20px;font-size:16px}
+.note p:last-child{margin:0}
+footer{padding:28px 0 48px;font-size:14px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:var(--muted)}
+@media (max-width:560px){.stats{grid-template-columns:1fr}.stats div,.stats div+div{padding:12px 0;border-left:0;border-top:1px solid var(--line)}.fig{flex-direction:column;gap:0}}
+</style>
+</head>
+<body>
+<div class="col">
+<nav aria-label="Site"><a href="/">Dhaval Khamar</a><a href="/#work">← Selected work</a></nav>
+
+<header>
+<div class="tag">Product concept · Health AI</div>
+<h1>A diabetes app that tells you <em>what to do next.</em></h1>
+<p class="lede">GlucoLife is a lifestyle-first companion for US adults with type 2 diabetes. I took it from a blank page to a product spec, a working prototype and iPhone and Android designs in three days, building with Claude.</p>
+<a class="btn" href="./app/">Try the prototype →</a>
+<p class="fine">A self-initiated concept, not a launched product or a medical device. The prototype uses sample data.</p>
+<div class="stats">
+<div><b>3 days</b><span>spec to working prototype</span></div>
+<div><b>60s→5–10s</b><span>meal-photo estimate after redesign (target)</span></div>
+<div><b>16 screens</b><span>iPhone and Android designs</span></div>
+</div>
+</header>
+
+<section>
+<div class="label">01 · Problem</div>
+<h2>Glucose apps show the number, then leave you on your own.</h2>
+<p>A glucose sensor gives a reading every five minutes. What people need is the next decision: what to eat, whether to walk, whether poor sleep explains this morning.</p>
+<p>That help is scattered across a glucose app, a fitness tracker and a food logger. Food logging is the weakest link: it's slow, so people stop, and the glucose curve loses its explanation.</p>
+</section>
+
+<section>
+<div class="label">02 · Approach</div>
+<h2>One daily flow: glucose, food, movement and coaching.</h2>
+<ul>
+<li><b>Today timeline</b><span>Live glucose with meals, doses, workouts and sleep on one chart, plus 30- and 90-day stats against clinical targets.</span></li>
+<li><b>Meal logging in one step</b><span>A photo or a typed "2 rotis and dal" becomes editable carbs, protein and fat per item.</span></li>
+<li><b>AI coach</b><span>Knows the person's day and answers with a practical plan. It never gives medication or insulin doses.</span></li>
+<li><b>Food and movement libraries</b><span>200 recipes (70% vegetarian or vegan, four cuisines) and 100 exercises, each with diabetes safety tips.</span></li>
+</ul>
+</section>
+
+<section>
+<div class="label">03 · Key decisions</div>
+<h2>Most of the work was deciding what not to build.</h2>
+<ul>
+<li><b>A wellness product that never doses.</b><span>Recommending insulin or medication amounts would make it a regulated medical device, so every feature explains and records but never prescribes.</span></li>
+<li><b>US only, one unit system.</b><span>One market, one set of privacy rules, one launch plan.</span></li>
+<li><b>Coach marketplace moved to Phase 2.</b><span>Booking, payments and vetting are a second business. Prove the daily habit first.</span></li>
+<li><b>Dexcom and Libre only.</b><span>They cover the type 2 market. Libre has no public API, so it's the integration risk to test first.</span></li>
+</ul>
+</section>
+
+<section>
+<div class="label">04 · AI and data trust</div>
+<h2>Fast enough to use, honest enough to trust.</h2>
+<ul>
+<li><b>Meal estimates in seconds, not a minute.</b><span>A faster model, photos shrunk on the phone (4.4 MB to 247 KB) and results streamed food by food.</span>
+<div class="fig"><b>60s→5–10s</b><span>target for 9 of 10 photos</span></div></li>
+<li><b>Guardrails on both sides of the coach.</b><span>Rules catch emergencies, lows and dose questions before the model runs. A second check blocks any reply that touches dosing.</span>
+<div class="fig"><b>56 tests</b><span>on the meal estimator and coach</span></div></li>
+<li><b>Old data is labeled, not shown as live.</b><span>If the sensor goes quiet for 15 minutes, the number greys out and suggestions pause. The same idea as my essay <a href="https://dhavalkhamar.substack.com/p/the-model-isnt-the-bottleneck-your">The model isn't the bottleneck. Your data's reputation is</a>.</span></li>
+</ul>
+</section>
+
+<section>
+<div class="label">05 · Next</div>
+<h2>From concept to a closed beta.</h2>
+<p>I sized the production build so the concept ends in a decision. One cross-platform app needs about 40% less code than two native apps. Built with AI and one senior engineer, it's roughly $150K–300K instead of about $1M with a traditional team.</p>
+<p>The real schedule risks aren't code: Dexcom partner approval, Apple's approval for urgent-low alerts, and US health-data privacy review. Next step: a closed beta with 20–50 people, measuring whether they still log meals in week four.</p>
+</section>
+
+<section style="border-bottom:0">
+<div class="note">
+<p><b><a href="./app/">Open the prototype</a></b>. It works best at phone width, with buttons beside it to simulate a low, a post-meal spike or a lost sensor signal. Live AI replies run only inside Claude; here the coach shows sample replies. Nothing you enter leaves your browser, and nothing here is medical advice.</p>
+</div>
+</section>
+
+<footer><span>© Dhaval Khamar</span><a href="/#contact">Get in touch →</a></footer>
+</div>
+</body>
+</html>
